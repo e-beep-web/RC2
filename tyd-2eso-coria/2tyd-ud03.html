@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UD3. Programamos el control del pit lane · 2.º ESO</title>
+<meta name="description" content="Que el pit lane piense por sí solo">
+<meta name="author" content="Emilio Rubio">
+<meta name="license" content="CC BY-NC-SA 4.0">
+<link rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es">
+<link rel="stylesheet" href="estilos.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><text y='19' font-size='19'>&#9881;</text></svg>">
+</head>
+<body>
+<a class="salta" href="#contenido">Saltar al contenido</a>
+<header class="barra">
+  <div class="barra-int">
+    <a class="marca" href="index.html">
+      <span class="sello">TYD·2</span>
+      <span>Tecnología y Digitalización<small>2.º ESO · Coria del Río (Sevilla)</small></span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="index.html">2.º ESO</a><a href="2tyd-situaciones.html">Situaciones</a><a href="2tyd-curriculo.html">Currículo</a><a href="2tyd-concrecion.html">Concreción</a><a href="2tyd-rubricas.html">Rúbricas</a><a href="2tyd-presentacion.html">Presentación</a><a href="2tyd-diagnostico.html">¿Qué sé ya?</a><a href="glosario.html">Glosario</a><a href="accesibilidad.html">Accesibilidad</a>
+      <span class="ctrl-lectura" role="group" aria-label="Preferencias de lectura">
+        <button type="button" data-tema-bt aria-pressed="false" title="Cambiar entre modo claro y oscuro">Tema</button>
+        <button type="button" data-texto-bt aria-pressed="false" title="Aumentar el tamaño del texto">A+</button>
+        <button type="button" data-letra-bt aria-pressed="false" title="Tipografía más legible, con más espacio entre letras y líneas">Letra</button>
+      </span>
+    </nav>
+  </div>
+</header>
+<main id="contenido">
+<div class="cabecera-ud">
+<p class="eyebrow">2.º ESO · Unidad 3 · 1.ª vuelta</p>
+<h1>Programamos el control del pit lane</h1>
+<p class="subtitulo">Que el pit lane piense por sí solo</p>
+<p>Programar no es escribir código: es <strong>pensar con tanto orden</strong> que una máquina pueda
+seguirte. El código viene después, y es la parte fácil.</p>
+<p>En esta unidad vas a describir tareas paso a paso, dibujarlas como diagramas, programarlas en bloques y
+conectar tu programa con un sensor y un actuador para que el semáforo del pit lane funcione solo.</p>
+<div class="ficha">
+  <span class="dato"><b>10</b> sesiones</span>
+  <span class="dato"><b>6</b> apartados de teoría</span>
+  <span class="dato"><b>2</b> ejercicios evaluables</span>
+  <span class="dato"><b>2</b> dinámicas de clase</span>
+</div>
+<div class="ficha" style="margin-top:.6rem"><span class="dato">Criterios</span><a class="chip" href="2tyd-curriculo.html#c5-1" title="Describir, interpretar y diseñar soluciones a problemas informáticos sencillos mediante el análisis de algoritmos y diagramas de flujo, aplicando los elementos y técnicas de programación elementales de manera creativa.">5.1</a> <a class="chip" href="2tyd-curriculo.html#c5-2" title="Programar aplicaciones sencillas para distintos dispositivos como por ejemplo ordenadores y dispositivos móviles, empleando, los elementos de programación básicos de manera apropiada y aplicando herramientas de edición e introducción a módulos de inteligencia artificial que añadan funcionalidades a la solución.">5.2</a> <a class="chip" href="2tyd-curriculo.html#c5-3" title="Automatizar procesos, máquinas y objetos simples de manera autónoma, con conexión a internet, mediante el análisis, construcción y programación de robots y sistemas de control básicos.">5.3</a></div>
+<div class="ficha" style="margin-top:.4rem"><span class="dato">Saberes</span><a class="chip s" href="2tyd-curriculo.html#sC-1" title="Algorítmica y diagramas de flujo.">C.1</a> <a class="chip s" href="2tyd-curriculo.html#sC-2" title="Aplicaciones informáticas sencillas para ordenador y dispositivos móviles e introducción a la inteligencia artificial.">C.2</a> <a class="chip s" href="2tyd-curriculo.html#sC-3" title="Sistemas sencillos de control programado: montaje físico y uso de simuladores y programación sencilla de dispositivos elementales. Internet de las cosas.">C.3</a> <a class="chip s" href="2tyd-curriculo.html#sC-4" title="Autoconfianza e iniciativa: el error, la reevaluación y la depuración de errores como parte del proceso de aprendizaje.">C.4</a></div>
+<p class="reto">¿Cómo se le explica a una máquina que no entiende nada de lo que das por supuesto cómo debe controlar un pit lane?</p>
+</div>
+<section class="mc" aria-labelledby="mc-tit-3">
+  <h2 id="mc-tit-3">Mapa conceptual de la unidad</h2>
+  <p class="pista">Léelo de arriba abajo: cada línea se lee como una frase (<em>concepto · enlace · concepto</em>).
+  Toca un concepto para ir a su apartado. Vuelve aquí al terminar la unidad y comprueba si sabrías explicar cada frase.</p>
+  <div class="mc-lienzo" aria-hidden="true"><svg viewBox="0 0 960 442" focusable="false"><path class="mc-l" d="M 480.0 80 C 480.0 120 129.0 118 129.0 158"/><path class="mc-l2" d="M 34.0 288 H 52.0"/><path class="mc-l2" d="M 34.0 221 V 288.5"/><path class="mc-l" d="M 480.0 80 C 480.0 120 363.0 118 363.0 158"/><path class="mc-l2" d="M 268.0 290 H 286.0"/><path class="mc-l2" d="M 268.0 388 H 286.0"/><path class="mc-l2" d="M 268.0 221 V 388.5"/><path class="mc-l" d="M 480.0 80 C 480.0 120 597.0 118 597.0 158"/><path class="mc-l2" d="M 502.0 281 H 520.0"/><path class="mc-l2" d="M 502.0 221 V 281.5"/><path class="mc-l" d="M 480.0 80 C 480.0 120 831.0 118 831.0 158"/><text class="mc-e" x="129.0" y="148" text-anchor="middle">empieza por un</text><text class="mc-e" x="363.0" y="148" text-anchor="middle">se escribe con</text><text class="mc-e" x="597.0" y="148" text-anchor="middle">actúa con un</text><text class="mc-e" x="831.0" y="148" text-anchor="middle">se arregla con la</text><g class="mc-n mc-raiz"><rect x="290.0" y="14" width="380" height="66" rx="6"/><text class="mc-t" x="480.0" y="42" text-anchor="middle">Controlar el pit lane</text><text class="mc-s" x="480.0" y="64" text-anchor="middle">con un programa</text></g><g class="mc-n mc-r1" tabindex="0" role="link" data-destino="t1"><rect x="20.0" y="158" width="218.0" height="63" rx="5"/><g transform="translate(32.0 170) scale(.9)"><path class="mc-ico" d="M8 6 h13 M8 12 h13 M8 18 h13 M3 6 h.01 M3 12 h.01 M3 18 h.01"/></g><text class="mc-t" x="62.0" y="184.0">Algoritmo</text><text class="mc-s" x="32.0" y="206.0">pasos precisos y finitos</text></g><text class="mc-e" x="54.0" y="247">se dibuja en un</text><g class="mc-n mc-r2" tabindex="0" role="link" data-destino="t2"><rect x="52.0" y="255" width="186.0" height="67" rx="4"/><text class="mc-t2" x="62.0" y="275.0">Diagrama de flujo</text><text class="mc-s" x="62.0" y="293.0">óvalo · rectángulo · rombo ·</text><text class="mc-s" x="62.0" y="307.0">romboide</text></g><g class="mc-n mc-r1" tabindex="0" role="link" data-destino="t3"><rect x="254.0" y="158" width="218.0" height="63" rx="5"/><g transform="translate(266.0 170) scale(.9)"><path class="mc-ico" d="M8 7 L3 12 l5 5 M16 7 l5 5 l-5 5 M13 4 l-2 16"/></g><text class="mc-t" x="296.0" y="184.0">Programa</text><text class="mc-s" x="266.0" y="206.0">en bloques</text></g><text class="mc-e" x="288.0" y="247">usa</text><g class="mc-n mc-r2" tabindex="0" role="link" data-destino="t3"><rect x="286.0" y="255" width="186.0" height="70" rx="4"/><text class="mc-t2" x="296.0" y="275.0">Variables,</text><text class="mc-t2" x="296.0" y="292.0">condicionales y bucles</text><text class="mc-s" x="296.0" y="310.0">guardar · decidir · repetir</text></g><text class="mc-e" x="288.0" y="347">puede llevar</text><g class="mc-n mc-r2" tabindex="0" role="link" data-destino="t4"><rect x="286.0" y="355" width="186.0" height="67" rx="4"/><text class="mc-t2" x="296.0" y="375.0">IA</text><text class="mc-s" x="296.0" y="393.0">aprende de ejemplos y hereda</text><text class="mc-s" x="296.0" y="407.0">sus fallos</text></g><g class="mc-n mc-r1" tabindex="0" role="link" data-destino="t5"><rect x="488.0" y="158" width="218.0" height="63" rx="5"/><g transform="translate(500.0 170) scale(.9)"><path class="mc-ico" d="M12 4 A8 8 0 0 1 20 12 M12 8 A4 4 0 0 1 16 12 M12 12 h.01 M4 20 h16"/></g><text class="mc-t" x="530.0" y="184.0">Sistema de control</text><text class="mc-s" x="500.0" y="206.0">mide · decide · actúa</text></g><text class="mc-e" x="522.0" y="247">usa</text><g class="mc-n mc-r2" tabindex="0" role="link" data-destino="t5"><rect x="520.0" y="255" width="186.0" height="53" rx="4"/><text class="mc-t2" x="530.0" y="275.0">Sensores y actuadores</text><text class="mc-s" x="530.0" y="293.0">lazo abierto o cerrado</text></g><g class="mc-n mc-r1" tabindex="0" role="link" data-destino="t6"><rect x="722.0" y="158" width="218.0" height="63" rx="5"/><g transform="translate(734.0 170) scale(.9)"><path class="mc-ico" d="M9 6 A3 3 0 0 1 15 6 M6 10 h12 v5 a6 6 0 0 1 -12 0 z M3 11 h3 M18 11 h3 M4 17 h2 M18 17 h2"/></g><text class="mc-t" x="764.0" y="184.0">Depuración</text><text class="mc-s" x="734.0" y="206.0">el error es parte del trabajo</text></g></svg></div>
+  <details class="mc-frases"><summary>Leer el mapa en frases</summary><ul><li><strong>Controlar el pit lane</strong> <em>empieza por un</em> <a href="#t1" data-destino="t1">Algoritmo</a> <span class="mc-nota">(pasos precisos y finitos)</span><ul><li><strong>Algoritmo</strong> <em>se dibuja en un</em> <a href="#t2" data-destino="t2">Diagrama de flujo</a> <span class="mc-nota">(óvalo · rectángulo · rombo · romboide)</span></li></ul></li><li><strong>Controlar el pit lane</strong> <em>se escribe con</em> <a href="#t3" data-destino="t3">Programa</a> <span class="mc-nota">(en bloques)</span><ul><li><strong>Programa</strong> <em>usa</em> <a href="#t3" data-destino="t3">Variables, condicionales y bucles</a> <span class="mc-nota">(guardar · decidir · repetir)</span></li><li><strong>Programa</strong> <em>puede llevar</em> <a href="#t4" data-destino="t4">IA</a> <span class="mc-nota">(aprende de ejemplos y hereda sus fallos)</span></li></ul></li><li><strong>Controlar el pit lane</strong> <em>actúa con un</em> <a href="#t5" data-destino="t5">Sistema de control</a> <span class="mc-nota">(mide · decide · actúa)</span><ul><li><strong>Sistema de control</strong> <em>usa</em> <a href="#t5" data-destino="t5">Sensores y actuadores</a> <span class="mc-nota">(lazo abierto o cerrado)</span></li></ul></li><li><strong>Controlar el pit lane</strong> <em>se arregla con la</em> <a href="#t6" data-destino="t6">Depuración</a> <span class="mc-nota">(el error es parte del trabajo)</span></li></ul></details>
+</section>
+<section class="producto">
+<span class="et">Para qué sirve esta unidad</span>
+<p class="sda">Forma parte de la situación de aprendizaje <strong>1. Pit Lane &amp; Meta: la infraestructura de la carrera</strong>, junto con la UD1, la UD2, la UD4 ·
+<a href="2tyd-situaciones.html#s1">ver la situación completa</a></p>
+<p class="prod"><span class="rotulo">Producto final</span>Un prototipo de pit lane (estructura, mecanismo y circuito) con su control programado, y el dosier técnico publicado que permite reproducirlo.</p>
+</section>
+<details class="ruta-ud"><summary>Ruta de la unidad: qué apartado sostiene cada tarea</summary><section class="mapa">
+  
+  <p class="pista">Línea continua: teoría. Línea discontinua y borde de trazos: ejercicio evaluable y
+  la teoría de la que depende. Toca cualquier nodo para ir a su contenido.</p>
+  <div class="mapa-lienzo"><svg viewBox="0 0 900 530" role="img" aria-label="Mapa conceptual de la unidad 3"><path class="enlace" data-enlace-de="t1" d="M 248 265.0 C 290 265.0 290 65.0 330 65.0"/><path class="enlace" data-enlace-de="t2" d="M 248 265.0 C 290 265.0 290 145.0 330 145.0"/><path class="enlace" data-enlace-de="t3" d="M 248 265.0 C 290 265.0 290 225.0 330 225.0"/><path class="enlace" data-enlace-de="t4" d="M 248 265.0 C 290 265.0 290 305.0 330 305.0"/><path class="enlace" data-enlace-de="t5" d="M 248 265.0 C 290 265.0 290 385.0 330 385.0"/><path class="enlace" data-enlace-de="t6" d="M 248 265.0 C 290 265.0 290 465.0 330 465.0"/><path class="enlace dep" data-enlace-de="e1" d="M 556 65.0 C 600 65.0 600 219.0 642 219.0"/><path class="enlace dep" data-enlace-de="e1" d="M 556 145.0 C 600 145.0 600 219.0 642 219.0"/><path class="enlace dep" data-enlace-de="e1" d="M 556 225.0 C 600 225.0 600 219.0 642 219.0"/><path class="enlace dep" data-enlace-de="e1" d="M 556 305.0 C 600 305.0 600 219.0 642 219.0"/><path class="enlace dep" data-enlace-de="e1" d="M 556 465.0 C 600 465.0 600 219.0 642 219.0"/><path class="enlace dep" data-enlace-de="e2" d="M 556 385.0 C 600 385.0 600 311.0 642 311.0"/><path class="enlace dep" data-enlace-de="e2" d="M 556 465.0 C 600 465.0 600 311.0 642 311.0"/><g class="nodo centro"><rect class="caja" x="16" y="229.0" width="232" height="72" rx="5"/><text x="132" y="259.0" text-anchor="middle">UD3</text><text x="132" y="279.0" text-anchor="middle" font-size="11.5" font-weight="500">Programamos el control del pit</text></g><g class="nodo teoria" tabindex="0" role="link" data-destino="t1"><rect class="caja" x="330" y="36.0" width="226" height="58" rx="4"/><text x="443" y="55.5" text-anchor="middle">Algoritmos: pensar paso</text><text x="443" y="70.5" text-anchor="middle">a paso</text></g><g class="nodo teoria" tabindex="0" role="link" data-destino="t2"><rect class="caja" x="330" y="116.0" width="226" height="58" rx="4"/><text x="443" y="135.5" text-anchor="middle">Diagramas de flujo y</text><text x="443" y="150.5" text-anchor="middle">pseudocódigo</text></g><g class="nodo teoria" tabindex="0" role="link" data-destino="t3"><rect class="caja" x="330" y="196.0" width="226" height="58" rx="4"/><text x="443" y="215.5" text-anchor="middle">Programar: variables,</text><text x="443" y="230.5" text-anchor="middle">condicionales y bucles</text></g><g class="nodo teoria" tabindex="0" role="link" data-destino="t4"><rect class="caja" x="330" y="276.0" width="226" height="58" rx="4"/><text x="443" y="288.0" text-anchor="middle">La inteligencia</text><text x="443" y="303.0" text-anchor="middle">artificial como una</text><text x="443" y="318.0" text-anchor="middle">pieza más</text></g><g class="nodo teoria" tabindex="0" role="link" data-destino="t5"><rect class="caja" x="330" y="356.0" width="226" height="58" rx="4"/><text x="443" y="375.5" text-anchor="middle">Sensores, actuadores e</text><text x="443" y="390.5" text-anchor="middle">Internet de las cosas</text></g><g class="nodo teoria" tabindex="0" role="link" data-destino="t6"><rect class="caja" x="330" y="436.0" width="226" height="58" rx="4"/><text x="443" y="455.5" text-anchor="middle">El error forma parte del</text><text x="443" y="470.5" text-anchor="middle">trabajo</text></g><g class="nodo tarea" tabindex="0" role="link" data-destino="e1"><rect class="caja" x="642" y="186.0" width="240" height="66" rx="4"/><text class="cod" x="762" y="202.0" text-anchor="middle">CRITERIOS 5.1 · 5.2</text><text x="762" y="214.5" text-anchor="middle">Del algoritmo a la</text><text x="762" y="229.5" text-anchor="middle">aplicación del pit lane</text></g><g class="nodo tarea" tabindex="0" role="link" data-destino="e2"><rect class="caja" x="642" y="278.0" width="240" height="66" rx="4"/><text class="cod" x="762" y="294.0" text-anchor="middle">CRITERIO 5.3</text><text x="762" y="299.0" text-anchor="middle">Automatización del pit</text><text x="762" y="314.0" text-anchor="middle">lane con sensor y</text><text x="762" y="329.0" text-anchor="middle">actuador</text></g></svg></div>
+  <ul class="mapa-lista"><li><a href="#t1" data-destino="t1"><span class="cod">TEORÍA</span>Algoritmos: pensar paso a paso</a></li><li><a href="#t2" data-destino="t2"><span class="cod">TEORÍA</span>Diagramas de flujo y pseudocódigo</a></li><li><a href="#t3" data-destino="t3"><span class="cod">TEORÍA</span>Programar: variables, condicionales y bucles</a></li><li><a href="#t4" data-destino="t4"><span class="cod">TEORÍA</span>La inteligencia artificial como una pieza más</a></li><li><a href="#t5" data-destino="t5"><span class="cod">TEORÍA</span>Sensores, actuadores e Internet de las cosas</a></li><li><a href="#t6" data-destino="t6"><span class="cod">TEORÍA</span>El error forma parte del trabajo</a></li><li class="tarea"><a href="#e1" data-destino="e1"><span class="cod">EJERCICIO · CRITERIOS 5.1 · 5.2</span>Del algoritmo a la aplicación del pit lane</a></li><li class="tarea"><a href="#e2" data-destino="e2"><span class="cod">EJERCICIO · CRITERIO 5.3</span>Automatización del pit lane con sensor y actuador</a></li></ul>
+</section></details>
+<section class="progreso" data-progreso-ud="2tyd3">
+<strong>Tu progreso en esta unidad</strong>
+<div class="barra-p"><div class="relleno"></div></div>
+<span data-progreso-txt style="font-size:.88rem;color:var(--tinta-2)"></span>
+<p class="aviso">Las marcas se guardan solo en este navegador y en este dispositivo: no las ve el
+profesorado y no sustituyen a la entrega real. Si usas un ordenador compartido del aula, es normal que
+no aparezcan. <button type="button" class="bt" data-reset>Desmarcar todo</button></p>
+</section>
+<div class="bloque-titulo"><h2>Teoría</h2><span class="et">6 apartados</span><button type="button" class="bt" data-abrir-todo data-abierto="0" style="margin-left:auto">Desplegar todo</button></div>
+<details class="seccion" id="t1" open><summary><h3 class="sec-tit"><span class="num">1</span>Algoritmos: pensar paso a paso</h3><span class="flecha"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M9 5 l7 7 l-7 7"/></svg></span></summary><div class="cuerpo"><p>Un <a class="termino" href="glosario.html#algoritmo" title="Algoritmo: Secuencia ordenada y finita de pasos que resuelve un problema. Una receta de cocina es un algoritmo.">algoritmo</a> es una secuencia de pasos <strong>ordenados, precisos y finitos</strong> que
+resuelve un problema. Si un paso se puede entender de dos formas, está mal escrito.</p>
+<p>La dificultad: los humanos damos por supuestas montones de cosas y una máquina no supone nada. «Cambia la
+rueda» no le dice a un robot cuál, con qué, ni en qué orden.</p><div class="caja caja-vida"><span class="et"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="var(--tinta-3)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 4 A7 7 0 1 0 11 18 A7 7 0 1 0 11 4 M16 16 L21 21"/></svg> En tu vida diaria</span><p>Una receta es un algoritmo. Si pone «echa sal» y no cuánta, cada cocinero hará un guiso distinto.
+Un programa necesita la cantidad exacta.</p></div><div class="caja caja-act"><span class="et"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="var(--ambar-txt)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6 h13 M8 12 h13 M8 18 h13 M3 6 h.01 M3 12 h.01 M3 18 h.01"/></svg> Actividad 1 · no evaluable</span><p>Escribe los pasos para que un robot haga un <strong>cambio de rueda</strong> en un coche de juguete.
+Intercambia tu lista con otra pareja: quien la lee la ejecuta <strong>al pie de la letra</strong>, sin deducir nada. Anota cada
+paso que no se pudo cumplir y reescríbelo.</p></div></div></details>
+<details class="seccion" id="t2"><summary><h3 class="sec-tit"><span class="num">2</span>Diagramas de flujo y pseudocódigo</h3><span class="flecha"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M9 5 l7 7 l-7 7"/></svg></span></summary><div class="cuerpo"><p>Un <a class="termino" href="glosario.html#diagrama-flujo" title="Diagrama de flujo: Representación gráfica de un algoritmo mediante símbolos normalizados unidos por flechas.">diagrama de flujo</a> dibuja el algoritmo con símbolos unidos por flechas:
+<strong>óvalo</strong> (inicio y fin), <strong>rectángulo</strong> (hacer algo), <strong>rombo</strong>
+(decidir: sí o no) y <strong>romboide</strong> (entrada o salida de datos).</p>
+<p>El <a class="termino" href="glosario.html#pseudocodigo" title="Pseudocódigo: Escritura de un algoritmo en lenguaje natural ordenado, sin las reglas estrictas de un lenguaje de programación.">pseudocódigo</a> es lo mismo escrito: pasos en lenguaje normal pero ordenados y con sangría. Úsalo
+cuando el dibujo sería gigante.</p><figure class="esquema"><div class="esquema-lienzo"><svg viewBox="0 0 800 372" role="img" aria-label="A la izquierda los cuatro símbolos básicos; a la derecha, un algoritmo real de control." xmlns="http://www.w3.org/2000/svg">
+<text x="140" y="30" text-anchor="middle" class="svg-lbl-b" fill="var(--verde-txt)">LOS SÍMBOLOS</text>
+<g stroke="var(--tinta)" stroke-width="2" fill="var(--papel-2)">
+<rect x="60" y="50" width="160" height="38" rx="19"/>
+<rect x="60" y="108" width="160" height="38"/>
+<path d="M 140 166 L 220 194 L 140 222 L 60 194 Z"/>
+<path d="M 78 242 h 160 l -18 38 h -160 z"/>
+</g>
+<text x="140" y="74" text-anchor="middle" class="svg-lbl">Inicio / Fin</text>
+<text x="140" y="132" text-anchor="middle" class="svg-lbl">Proceso</text>
+<text x="140" y="199" text-anchor="middle" class="svg-lbl">¿Decisión?</text>
+<text x="146" y="266" text-anchor="middle" class="svg-lbl">Entrada / Salida</text>
+<line x1="288" y1="15" x2="288" y2="350" stroke="var(--linea)" stroke-dasharray="6 4"/>
+<text x="552" y="30" text-anchor="middle" class="svg-lbl-b" fill="var(--verde-txt)">EJEMPLO: RIEGO AUTOMÁTICO DE UN ARROZAL</text>
+<g stroke="var(--tinta)" stroke-width="2" fill="var(--papel-2)">
+<rect x="477" y="46" width="150" height="34" rx="17"/>
+<path d="M 452 102 h 218 l -18 34 h -218 z"/>
+<path d="M 552 150 L 660 186 L 552 222 L 444 186 Z" fill="var(--verde-suave)"/>
+<rect x="316" y="240" width="128" height="36"/>
+<rect x="660" y="240" width="128" height="36"/>
+<rect x="477" y="300" width="150" height="34" rx="17"/>
+</g>
+<text x="552" y="68" text-anchor="middle" class="svg-lbl">INICIO</text>
+<text x="556" y="124" text-anchor="middle" class="svg-lbl">Leer sensor de humedad</text>
+<text x="552" y="182" text-anchor="middle" class="svg-lbl">¿Humedad</text>
+<text x="552" y="198" text-anchor="middle" class="svg-lbl">menor del 60 %?</text>
+<text x="380" y="263" text-anchor="middle" class="svg-lbl">Abrir válvula</text>
+<text x="724" y="263" text-anchor="middle" class="svg-lbl">Cerrar válvula</text>
+<text x="552" y="322" text-anchor="middle" class="svg-lbl">Esperar 10 min</text>
+<g stroke="var(--linea)" stroke-width="2" fill="none" marker-end="url(#df)">
+<line x1="552" y1="80" x2="552" y2="98"/>
+<line x1="552" y1="136" x2="552" y2="146"/>
+<path d="M 444 186 H 380 V 236"/>
+<path d="M 660 186 H 724 V 236"/>
+<path d="M 380 276 V 317 H 473"/>
+<path d="M 724 276 V 317 H 631"/>
+<path d="M 552 334 V 356 H 306 V 119 H 448" stroke-dasharray="5 4"/>
+</g>
+<text x="398" y="178" class="svg-lbl-b" fill="var(--verde-txt)">Sí</text>
+<text x="676" y="178" class="svg-lbl-b" fill="var(--ambar-txt)">No</text>
+<defs><marker id="df" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="var(--linea)"/></marker></defs>
+</svg></div><figcaption>A la izquierda los cuatro símbolos básicos; a la derecha, un algoritmo real de control.</figcaption><details class="desc-esq"><summary>Descripción del esquema en texto</summary><p>A la izquierda, los cuatro símbolos básicos: un óvalo para inicio y fin, un rectángulo para un proceso, un rombo para una decisión y un romboide para entrada o salida de datos. A la derecha, un algoritmo completo de riego automático de un arrozal. Empieza en un óvalo de inicio. Baja a un romboide que lee el sensor de humedad. De ahí pasa a un rombo que pregunta si la humedad es menor del 60 por ciento. Si la respuesta es sí, el camino va hacia la izquierda a un rectángulo que abre la válvula; si es no, va hacia la derecha a otro que la cierra. Ambos caminos se juntan abajo en un óvalo que espera diez minutos, y desde ahí una línea discontinua vuelve arriba, al paso de leer el sensor, para repetir el ciclo indefinidamente.</p></details></figure><div class="caja caja-act"><span class="et"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="var(--ambar-txt)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6 h13 M8 12 h13 M8 18 h13 M3 6 h.01 M3 12 h.01 M3 18 h.01"/></svg> Actividad 2 · no evaluable</span><p>Dibuja el diagrama de flujo de un <strong>semáforo de boxes</strong>: si el coche está en su sitio y la
+rueda cambiada, luz verde; si no, luz roja. Incluye qué pasa si el sensor falla.</p></div><div class="caja caja-act caja-din"><span class="et"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="var(--ambar-txt)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6 h13 M8 12 h13 M8 18 h13 M3 6 h.01 M3 12 h.01 M3 18 h.01"/></svg> Dinámica 1 · en clase · no evaluable</span><p class="din-tit">El robot de boxes</p><p>Por parejas. Una persona hace de <strong>robot</strong>: solo puede ejecutar instrucciones literales de un menú
+(«avanza 1 paso», «gira 90° a la derecha», «coge», «suelta»). La otra es la <strong>programadora</strong> y escribe el
+algoritmo para que el robot lleve un objeto de un punto del aula a otro.</p>
+<p>El robot <strong>no puede deducir nada</strong>: si el paso es ambiguo, se queda parado.</p><p class="din-meta"><strong>Duración:</strong> 20 minutos · <strong>Material:</strong> cuaderno y un objeto escondido para cada pareja</p><p class="din-corr"><strong>Cómo se corrige en clase:</strong> Se pide a una pareja que dicte su algoritmo a otro robot en la pizarra. Cada vez que el robot se para, se anota el supuesto que faltaba. Se rehace el algoritmo con un bucle («avanza 1 paso, 5 veces») y se hace el diagrama.</p></div></div></details>
+<details class="seccion" id="t3"><summary><h3 class="sec-tit"><span class="num">3</span>Programar: variables, condicionales y bucles</h3><span class="flecha"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M9 5 l7 7 l-7 7"/></svg></span></summary><div class="cuerpo"><p>Con tres piezas se programa casi todo:</p>
+<ul>
+<li>Una <a class="termino" href="glosario.html#variable-prog" title="Variable (programación): Espacio con nombre donde el programa guarda un dato que puede cambiar durante la ejecución.">variable (programación)</a> es una caja con nombre donde guardas un dato que puede cambiar:
+<code>tiempo</code>, <code>vueltas</code>.</li>
+<li>Un <a class="termino" href="glosario.html#condicional" title="Condicional: Instrucción que hace que el programa elija entre dos caminos según se cumpla o no una condición.">condicional</a> elige camino: <em>si</em> pasa esto, haz aquello; <em>si no</em>, lo otro.</li>
+<li>Un <a class="termino" href="glosario.html#bucle" title="Bucle: Instrucción que repite un bloque de código un número de veces o mientras se cumpla una condición.">bucle</a> repite. Cuidado con el que nunca acaba (<a class="termino" href="glosario.html#bucle-infinito" title="Bucle infinito: Repetición cuya condición de salida no se cumple nunca, por lo que el programa se queda dando vueltas y deja de responder.">bucle infinito</a>).</li>
+</ul>
+<p>En clase programamos con un <strong>lenguaje de bloques</strong>: se encajan como piezas de Lego, pero
+funcionan igual que el código escrito.</p><div class="caja caja-vida"><span class="et"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="var(--tinta-3)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 4 A7 7 0 1 0 11 18 A7 7 0 1 0 11 4 M16 16 L21 21"/></svg> En tu vida diaria</span><p>El microondas usa las tres: una variable (el tiempo), un bucle (cuenta atrás) y un condicional
+(si abres la puerta, para).</p></div><div class="caja caja-act"><span class="et"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="var(--ambar-txt)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6 h13 M8 12 h13 M8 18 h13 M3 6 h.01 M3 12 h.01 M3 18 h.01"/></svg> Actividad 3 · no evaluable</span><p>Programa en bloques un <strong>cronómetro de pit stop</strong>: pulsa para empezar, cuenta los segundos y
+al pulsar otra vez muestra el tiempo. Si es menor que 5 segundos, di «¡récord!».</p></div></div></details>
+<details class="seccion" id="t4"><summary><h3 class="sec-tit"><span class="num">4</span>La inteligencia artificial como una pieza más</h3><span class="flecha"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M9 5 l7 7 l-7 7"/></svg></span></summary><div class="cuerpo"><p>La <a class="termino" href="glosario.html#ia" title="Inteligencia artificial: Conjunto de técnicas que permiten a un programa realizar tareas que asociamos a la inteligencia humana, como reconocer imágenes o generar texto.">inteligencia artificial</a> no es magia: es un programa que ha aprendido de miles de ejemplos
+(<a class="termino" href="glosario.html#modelo-entrenado" title="Modelo entrenado: Programa de IA que ha aprendido a partir de muchos ejemplos. Lo que aprende depende por completo de los ejemplos que se le dieron.">modelo entrenado</a>). Si le enseñas cientos de fotos de conos, aprende a reconocer conos.</p>
+<p>Pero hereda los fallos de sus datos: el <a class="termino" href="glosario.html#sesgo-algoritmico" title="Sesgo algorítmico: Error sistemático de un sistema de IA que perjudica a un grupo de personas porque los datos de entrenamiento estaban desequilibrados.">sesgo algorítmico</a>. Si todas las fotos son de día, de noche fallará.</p>
+<p>Para ti, la IA es un bloque más: le das una entrada (una imagen) y te devuelve una salida (cono / no cono).
+Tú sigues siendo responsable de lo que el programa haga con esa respuesta.</p><div class="caja caja-act"><span class="et"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="var(--ambar-txt)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6 h13 M8 12 h13 M8 18 h13 M3 6 h.01 M3 12 h.01 M3 18 h.01"/></svg> Actividad 4 · no evaluable</span><p>Entrena un clasificador de imágenes con dos categorías (cono / no cono) con solo 10 fotos por categoría y
+prueba su acierto. Súbelas a 30 y vuelve a probar. Anota qué cambia y qué fotos sigue fallando.</p></div></div></details>
+<details class="seccion" id="t5"><summary><h3 class="sec-tit"><span class="num">5</span>Sensores, actuadores e Internet de las cosas</h3><span class="flecha"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M9 5 l7 7 l-7 7"/></svg></span></summary><div class="cuerpo"><p>Un <a class="termino" href="glosario.html#sistema-control" title="Sistema de control: Conjunto formado por sensores, un controlador y actuadores que hace que una máquina funcione sola.">sistema de control</a> saca el programa al mundo real con tres piezas:
+<a class="termino" href="glosario.html#sensor" title="Sensor: Componente que capta una magnitud del entorno (luz, temperatura, distancia, humedad) y la convierte en una señal eléctrica.">sensor</a>es que miden, un <a class="termino" href="glosario.html#microcontrolador" title="Microcontrolador: Ordenador diminuto dentro de un único chip, que ejecuta el programa de un robot o de un electrodoméstico.">microcontrolador</a> que decide y <a class="termino" href="glosario.html#actuador" title="Actuador: Componente que actúa sobre el entorno: un motor, una bombilla, una electroválvula, un altavoz.">actuador</a>es que actúan.</p>
+<p>Si el sistema actúa a ciegas es de lazo abierto (una lavadora que centrifuga cinco minutos esté llena o
+vacía). Si mide el resultado y se corrige es de <a class="termino" href="glosario.html#lazo-cerrado" title="Lazo cerrado: Sistema de control que mide el resultado de su propia acción y se corrige. El termostato de una casa funciona así.">lazo cerrado</a> (un termostato).</p>
+<p>Cuando además se conecta a internet, hablamos de <a class="termino" href="glosario.html#iot" title="Internet de las cosas: Conjunto de objetos cotidianos con sensores y conexión a la red, capaces de enviar datos y recibir órdenes a distancia.">internet de las cosas</a> (Internet de las cosas): tu pit lane
+podría avisarte al móvil si se acaba la batería.</p><figure class="esquema"><div class="esquema-lienzo"><svg viewBox="0 0 800 310" role="img" aria-label="Todo sistema automático se reduce a este esquema, desde un termostato hasta un robot." xmlns="http://www.w3.org/2000/svg">
+<g class="svg-caja">
+<rect x="40" y="90" width="150" height="80" rx="4" fill="var(--verde-suave)" stroke="var(--verde)" stroke-width="2.5"/>
+<rect x="315" y="90" width="170" height="80" rx="4" fill="var(--papel-2)" stroke="var(--tinta)" stroke-width="2.5"/>
+<rect x="596" y="90" width="178" height="80" rx="4" fill="var(--ambar-suave)" stroke="var(--ambar)" stroke-width="2.5"/>
+</g>
+<text x="115" y="124" text-anchor="middle" class="svg-lbl-b">SENSOR</text>
+<text x="115" y="146" text-anchor="middle" class="svg-lbl">mide el entorno</text>
+<text x="400" y="118" text-anchor="middle" class="svg-lbl-b">CONTROLADOR</text>
+<text x="400" y="140" text-anchor="middle" class="svg-lbl">decide según</text>
+<text x="400" y="157" text-anchor="middle" class="svg-lbl">el programa</text>
+<text x="685" y="124" text-anchor="middle" class="svg-lbl-b">ACTUADOR</text>
+<text x="685" y="146" text-anchor="middle" class="svg-lbl">actúa sobre el entorno</text>
+<g stroke="var(--linea)" stroke-width="2.5" marker-end="url(#sc)">
+<line x1="192" y1="130" x2="308" y2="130"/><line x1="487" y1="130" x2="589" y2="130"/>
+</g>
+<text x="250" y="118" text-anchor="middle" class="svg-lbl">señal</text>
+<text x="538" y="118" text-anchor="middle" class="svg-lbl">orden</text>
+<path d="M 685 175 v 55 H 115 v -52" fill="none" stroke="var(--verde)" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#sc2)"/>
+<text x="400" y="252" text-anchor="middle" class="svg-lbl-b" fill="var(--verde-txt)">REALIMENTACIÓN: el sensor vuelve a medir el efecto de la acción</text>
+<text x="400" y="278" text-anchor="middle" class="svg-lbl">Con este camino de vuelta, el sistema es de lazo cerrado y se corrige solo.</text>
+<text x="400" y="298" text-anchor="middle" class="svg-lbl">Sin él, sería de lazo abierto: actuaría a ciegas.</text>
+<text x="400" y="48" text-anchor="middle" class="svg-lbl-b">Ejemplo: aire acondicionado del aula</text>
+<text x="400" y="68" text-anchor="middle" class="svg-lbl">termómetro → placa de control → compresor</text>
+<defs>
+<marker id="sc" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="var(--linea)"/></marker>
+<marker id="sc2" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="var(--verde)"/></marker>
+</defs>
+</svg></div><figcaption>Todo sistema automático se reduce a este esquema, desde un termostato hasta un robot.</figcaption><details class="desc-esq"><summary>Descripción del esquema en texto</summary><p>Tres bloques en fila unidos por flechas. El primero, a la izquierda, es el sensor, que mide el entorno. Una flecha etiquetada «señal» lo une al segundo bloque, el controlador, que decide según el programa. Otra flecha etiquetada «orden» lleva al tercer bloque, el actuador, que actúa sobre el entorno. Desde el actuador sale una flecha discontinua que recorre toda la parte inferior y vuelve hasta el sensor: es la realimentación, el camino de vuelta por el que el sensor mide el efecto de la acción. Con ese camino de vuelta el sistema es de lazo cerrado y se corrige solo; sin él sería de lazo abierto y actuaría a ciegas. El ejemplo que acompaña al esquema es el aire acondicionado del aula: termómetro, placa de control y compresor.</p></details></figure><div class="caja caja-act"><span class="et"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="var(--ambar-txt)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6 h13 M8 12 h13 M8 18 h13 M3 6 h.01 M3 12 h.01 M3 18 h.01"/></svg> Actividad 5 · no evaluable</span><p>Identifica tres sistemas automáticos del instituto (puerta, timbre, grifo, luz…). Para cada uno di cuál es el
+sensor, cuál el actuador y si es de lazo abierto o cerrado.</p></div></div></details>
+<details class="seccion" id="t6"><summary><h3 class="sec-tit"><span class="num">6</span>El error forma parte del trabajo</h3><span class="flecha"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M9 5 l7 7 l-7 7"/></svg></span></summary><div class="cuerpo"><p>Ningún programa sale bien a la primera. La <a class="termino" href="glosario.html#depuracion" title="Depuración: Proceso de buscar y corregir errores en un programa. En inglés, debugging.">depuración</a> es buscar y corregir errores, y es
+una parte central de programar.</p>
+<ol>
+<li>Reproduce el error de forma fiable.</li>
+<li>Reduce el programa hasta el trozo mínimo que falla.</li>
+<li>Comprueba tus suposiciones (¿qué valor tiene la variable?).</li>
+<li>Cambia <strong>una sola cosa</strong> cada vez.</li>
+</ol>
+<p>Y no te frustres: perseverar ante un error es una habilidad, y se entrena.</p><div class="caja caja-vida"><span class="et"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="var(--tinta-3)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 4 A7 7 0 1 0 11 18 A7 7 0 1 0 11 4 M16 16 L21 21"/></svg> En tu vida diaria</span><p>Si el wifi no va, no cambias router, cable y móvil a la vez: pruebas de uno en uno.</p></div><div class="caja caja-act caja-din"><span class="et"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="var(--ambar-txt)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6 h13 M8 12 h13 M8 18 h13 M3 6 h.01 M3 12 h.01 M3 18 h.01"/></svg> Dinámica 2 · en clase · no evaluable</span><p class="din-tit">Encuentra el fallo</p><p>Equipos de tres reciben el diagrama de un programa de semáforo que <strong>tiene tres errores</strong> (una
+condición al revés, un bucle que no acaba, una variable sin dar valor inicial). Deben localizarlos aplicando el método:
+reproducir, reducir, comprobar y cambiar una sola cosa.</p><p class="din-meta"><strong>Duración:</strong> 15 minutos · <strong>Material:</strong> una hoja con un programa con tres errores, que reparte el profesorado</p><p class="din-corr"><strong>Cómo se corrige en clase:</strong> Cada equipo explica qué error encontró primero y cómo lo supo. Se resalta que el bucle infinito se detecta simulando a mano un par de vueltas con valores reales.</p></div></div></details>
+<div class="bloque-titulo"><h2>Ejercicios evaluables</h2><span class="et">cada uno con su criterio y su rúbrica</span></div>
+<article class="ejercicio" id="e1">
+<h3>Del algoritmo a la aplicación del pit lane <a class="chip" href="2tyd-curriculo.html#c5-1" title="Describir, interpretar y diseñar soluciones a problemas informáticos sencillos mediante el análisis de algoritmos y diagramas de flujo, aplicando los elementos y técnicas de programación elementales de manera creativa.">Criterio 5.1</a> <a class="chip" href="2tyd-curriculo.html#c5-2" title="Programar aplicaciones sencillas para distintos dispositivos como por ejemplo ordenadores y dispositivos móviles, empleando, los elementos de programación básicos de manera apropiada y aplicando herramientas de edición e introducción a módulos de inteligencia artificial que añadan funcionalidades a la solución.">Criterio 5.2</a></h3>
+<p class="criterio-txt"><strong>Se evalúan estos criterios con un solo trabajo:</strong></p><p class="criterio-txt"><strong>Criterio 5.1.</strong> Describir, interpretar y diseñar soluciones a problemas informáticos sencillos mediante el análisis de algoritmos y diagramas de flujo, aplicando los elementos y técnicas de programación elementales de manera creativa.</p><p class="criterio-txt"><strong>Criterio 5.2.</strong> Programar aplicaciones sencillas para distintos dispositivos como por ejemplo ordenadores y dispositivos móviles, empleando, los elementos de programación básicos de manera apropiada y aplicando herramientas de edición e introducción a módulos de inteligencia artificial que añadan funcionalidades a la solución.</p>
+<p>Elige un proceso del pit lane (semáforo de boxes, cuenta atrás de salida, aviso de neumático gastado, puerta
+de acceso). Entrega en dos partes.</p>
+<p><strong>Parte 1 · El diseño.</strong></p>
+<ol>
+<li>El algoritmo en pseudocódigo, con sus entradas y salidas.</li>
+<li>El diagrama de flujo, con los cuatro símbolos y al menos una decisión.</li>
+<li>Qué pasa si falla una entrada. Represéntalo también.</li>
+</ol>
+<p><strong>Parte 2 · La aplicación.</strong> Prográmala en bloques para ordenador o móvil. Debe usar al menos una variable, un
+condicional y un bucle, y puede incluir un módulo de IA. Entrega además un <strong>registro de depuración</strong>:
+dos errores que encontraste y cómo los resolviste.</p><details class="ayuda op"><summary>No sé qué elegir: dame ideas</summary><div class="cuerpo"><p>Puedes proponer la tuya, que casi siempre sale mejor. Si no se te ocurre ninguna, cualquiera de estas sirve:</p><ul><li>Semáforo de boxes</li><li>Cuenta atrás de salida</li><li>Aviso de neumático gastado</li><li>Puerta de acceso al pit lane</li></ul></div></details><details class="ayuda ej"><summary>Ver un ejemplo ya resuelto</summary><div class="cuerpo"><p class="aviso-ej">Es <strong>otro</strong> problema distinto, resuelto al nivel que se espera. No lo copies: úsalo para ver qué se pide.</p><p><strong>Proceso distinto:</strong> riego de una maceta.</p>
+<p><strong>Pseudocódigo:</strong> INICIO · leer humedad · SI humedad &lt; 30 % ENTONCES abrir válvula 5 s SI NO esperar · si el sensor no responde, no regar y encender aviso · FIN.</p>
+<p><strong>Depuración:</strong> error 1: la válvula no cerraba porque el bucle no tenía condición de salida → añadí «hasta que humedad ≥ 30 %». Error 2: sensor a 0 % siempre
+→ estaba mal conectado. Regla: mirar los cables antes que el código.</p></div></details>
+<p class="entrega"><strong>Entrega:</strong> Documento con el diagrama + proyecto ejecutable + registro de depuración, individual o por parejas.</p>
+<details class="entrega-alt"><summary>¿Te viene mejor entregarlo de otra forma?</summary>
+<div class="cuerpo-alt"><p>Lo que se evalúa es el criterio, no el formato. Puedes elegir cualquiera
+de estas opciones sin pedir permiso; solo avísame antes de entregar:</p><ul><li>Grabar un <strong>vídeo o un audio</strong> explicando lo mismo que pedía la entrega escrita.</li><li><strong>Explicármelo en persona</strong>, en lugar de entregarlo por escrito.</li><li>Presentarlo como <strong>esquema, póster o mapa conceptual</strong>, si recoge toda la información.</li><li>Entregarlo <strong>a mano o en digital</strong>, como prefieras.</li></ul>
+<p>Si ninguna te sirve, propón tú otra: si demuestra lo mismo, vale.</p></div></details>
+<details class="rub"><summary>Ver la rúbrica con la que se corrige</summary><div class="tabla-env"><table><thead><tr><th>Indicador</th><th>En inicio (1–4)</th><th>Adecuado (5–6)</th><th>Notable (7–8)</th><th>Excelente (9–10)</th></tr></thead><tbody><tr><th>5.1 · Algoritmo correcto</th><td>Pasos ambiguos o el proceso no termina.</td><td>Funciona en el caso normal pero no en los demás.</td><td>Algoritmo preciso, finito y correcto.</td><td>Además es eficiente, sin pasos innecesarios.</td></tr><tr><th>5.1 · Diagrama de flujo</th><td>Símbolos mal usados.</td><td>Símbolos con algunos errores y la decisión poco clara.</td><td>Cuatro símbolos bien usados con decisión y repetición bien representadas.</td><td>Además se lee sin explicación y prevé el fallo de una entrada.</td></tr><tr><th>5.2 · Funcionamiento y elementos de programación</th><td>No se ejecuta o faltan elementos básicos.</td><td>Funciona parcialmente con alguno de los tres elementos mal usado.</td><td>Funciona en los casos previstos con variable, condicional y bucle bien usados.</td><td>Además es legible, con nombres claros.</td></tr><tr><th>5.2 · Depuración e IA</th><td>No hay registro de errores.</td><td>Registra errores sin explicar cómo los resolvió.</td><td>Registra dos errores y cómo los resolvió.</td><td>Además extrae una regla para la próxima vez o explica una limitación de la IA usada.</td></tr></tbody></table></div></details>
+<label class="marcar"><input type="checkbox" data-tarea="e1"> Marcar como entregado</label>
+</article>
+<article class="ejercicio" id="e2">
+<h3>Automatización del pit lane con sensor y actuador <a class="chip" href="2tyd-curriculo.html#c5-3" title="Automatizar procesos, máquinas y objetos simples de manera autónoma, con conexión a internet, mediante el análisis, construcción y programación de robots y sistemas de control básicos.">Criterio 5.3</a></h3>
+<p class="criterio-txt"><strong>Se evalúa:</strong> Automatizar procesos, máquinas y objetos simples de manera autónoma, con conexión a internet, mediante el análisis, construcción y programación de robots y sistemas de control básicos.</p>
+<p>Monta y programa un sistema de <strong>lazo cerrado</strong> para el pit lane, con una placa
+controladora o con el simulador. Debe tener al menos un sensor y un actuador, y corregirse en función de lo que
+mida (por ejemplo, una barrera que se abre si detecta un coche, o una luz que se enciende al oscurecer).</p>
+<p>Entrega el montaje, el programa comentado y una tabla de pruebas con al menos cuatro situaciones.</p><details class="ayuda ej"><summary>Ver un ejemplo ya resuelto</summary><div class="cuerpo"><p class="aviso-ej">Es <strong>otro</strong> problema distinto, resuelto al nivel que se espera. No lo copies: úsalo para ver qué se pide.</p><p><strong>Sistema distinto:</strong> luz de pasillo.</p>
+<p><strong>Sensor:</strong> LDR (luz) y PIR (movimiento). <strong>Actuador:</strong> LED. <strong>Lazo cerrado:</strong> si el LDR mide poca luz y el PIR detecta
+movimiento, enciende 10 s; si la luz ya es suficiente, no enciende.</p>
+<p><strong>Tabla de pruebas:</strong> día + movimiento → apagada ✓ · noche + movimiento → encendida ✓ · noche sin movimiento → apagada ✓ ·
+noche con una linterna en el sensor → falló (se encendía mal) → se añadió un umbral.</p></div></details>
+<p class="entrega"><strong>Entrega:</strong> Montaje o simulación + programa + tabla de pruebas, por equipos.</p>
+<details class="entrega-alt"><summary>¿Te viene mejor entregarlo de otra forma?</summary>
+<div class="cuerpo-alt"><p>Lo que se evalúa es el criterio, no el formato. Puedes elegir cualquiera
+de estas opciones sin pedir permiso; solo avísame antes de entregar:</p><ul><li>Grabar un <strong>vídeo o un audio</strong> explicando lo mismo que pedía la entrega escrita.</li><li><strong>Explicármelo en persona</strong>, en lugar de entregarlo por escrito.</li><li>Presentarlo como <strong>esquema, póster o mapa conceptual</strong>, si recoge toda la información.</li><li>Entregarlo <strong>a mano o en digital</strong>, como prefieras.</li></ul>
+<p>Si ninguna te sirve, propón tú otra: si demuestra lo mismo, vale.</p></div></details>
+<details class="rub"><summary>Ver la rúbrica con la que se corrige</summary><div class="tabla-env"><table><thead><tr><th>Indicador</th><th>En inicio (1–4)</th><th>Adecuado (5–6)</th><th>Notable (7–8)</th><th>Excelente (9–10)</th></tr></thead><tbody><tr><th>Montaje</th><td>El montaje no funciona.</td><td>Funciona con fallos frecuentes.</td><td>Montaje correcto y estable.</td><td>Montaje ordenado con el cableado identificado.</td></tr><tr><th>Programación del control</th><td>No controla el sistema.</td><td>Controla solo en condiciones ideales.</td><td>Control correcto con realimentación.</td><td>Control correcto con respuesta prevista ante un valor extremo.</td></tr><tr><th>Lazo cerrado</th><td>No distingue abierto de cerrado.</td><td>Los distingue en teoría pero no en su montaje.</td><td>Identifica la realimentación de su sistema.</td><td>Además justifica por qué el lazo abierto no serviría.</td></tr><tr><th>Pruebas</th><td>No hay pruebas.</td><td>Pocas o poco significativas.</td><td>Cuatro pruebas significativas con el resultado.</td><td>Además incluye casos límite y conclusiones.</td></tr></tbody></table></div></details>
+<label class="marcar"><input type="checkbox" data-tarea="e2"> Marcar como entregado</label>
+</article>
+<section class="resumen"><h2>Lo esencial de esta unidad</h2><ul><li>Un algoritmo es una secuencia ordenada, precisa y finita de pasos.</li><li>Diagramas de flujo: los cuatro símbolos básicos, y el pseudocódigo como alternativa.</li><li>Variables, condicionales y bucles como base de cualquier programa.</li><li>La IA como módulo, y el sesgo que hereda de sus datos.</li><li>Sensores, actuadores, lazo abierto y cerrado, e Internet de las cosas.</li><li>La depuración como método: reproducir, reducir, comprobar y cambiar una cosa cada vez.</li></ul></section>
+<nav class="nav-ud"><a href="2tyd-ud02.html"><small>← Unidad anterior</small>UD2. Diseñamos y construimos el pit lane</a><a href="2tyd-ud04.html" style="text-align:right"><small>Unidad siguiente →</small>UD4. Documentamos, difundimos y protegemos</a></nav>
+</main>
+<footer>
+  <div class="pie-int">
+    <span>Tecnología y Digitalización · 2.º ESO · Coria del Río (Sevilla)</span>
+    <span><a href="index.html">Inicio</a> · <a href="glosario.html">Glosario</a></span>
+  </div>
+  <div class="pie-lic">
+<p><strong>Tecnología y Digitalización · 2.º ESO</strong>, de Emilio Rubio, está bajo licencia
+<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" rel="license">CC BY-NC-SA 4.0</a>. Puedes copiarlo, distribuirlo y adaptarlo
+<strong>sin fines comerciales</strong>, siempre que cites la autoría y compartas el resultado con
+esta misma licencia.</p>
+<p class="lic-nota">Quedan fuera de esta licencia los textos literales del currículo oficial, que
+proceden de la normativa de la Junta de Andalucía, y cualquier material de terceros que aparezca
+citado con su propia licencia.</p>
+</div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

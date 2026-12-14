@@ -1,0 +1,335 @@
+/* ==========================================================================
+   Estilo «vivo» · solo para las webs cuyo curso tiene META["estilo"] = "vivo"
+   (hoy, 3.º ESO). Se carga DESPUÉS de estilos.css y solo actúa dentro de
+   body.vivo, así que no cambia nada del resto de webs.
+   Cada unidad tiene un color y un icono según su tema (UD1 y UD6 diseño,
+   UD2 y UD7 electricidad, UD3 y UD8 robótica, UD4 y UD9 redes, UD5 y UD10
+   sostenibilidad). Todos los textos blancos sobre color cumplen AA (≥ 4,5:1).
+   ========================================================================== */
+
+body.vivo{
+  --t:#5B34D6; --t2:#0B62A4; --t-suave:#EEE8FD; --t-txt:#4A28B8;
+  --c1:#5B34D6; --c2:#B23C0A; --c3:#0B62A4; --c4:#B0175A; --c5:#13753A;
+  --radio:16px; --radio-s:11px;
+  --sombra-v:0 1px 2px rgba(22,40,61,.06),0 6px 20px rgba(22,40,61,.07);
+  background-image:
+    radial-gradient(1100px 420px at 8% -120px,color-mix(in srgb,var(--t) 16%,transparent),transparent 70%),
+    radial-gradient(900px 380px at 100% -60px,color-mix(in srgb,var(--t2) 13%,transparent),transparent 70%),
+    radial-gradient(var(--rejilla) 1.2px,transparent 1.3px);
+  background-size:auto,auto,22px 22px;
+  background-repeat:no-repeat,no-repeat,repeat;
+}
+body.vivo[data-color="1"]{--t:#5B34D6;--t2:#8B3FD9;--t-suave:#EEE8FD;--t-txt:#4A28B8}
+body.vivo[data-color="2"]{--t:#B23C0A;--t2:#D1480A;--t-suave:#FDEBDD;--t-txt:#9A3308}
+body.vivo[data-color="3"]{--t:#0B62A4;--t2:#0A7FA8;--t-suave:#E0F1FA;--t-txt:#0A5590}
+body.vivo[data-color="4"]{--t:#B0175A;--t2:#D0246E;--t-suave:#FCE4EE;--t-txt:#9C1450}
+body.vivo[data-color="5"]{--t:#13753A;--t2:#0F7B6C;--t-suave:#DFF5E6;--t-txt:#11663A}
+.vivo [data-color="1"]{--t:#5B34D6;--t2:#8B3FD9;--t-suave:#EEE8FD;--t-txt:#4A28B8}
+.vivo [data-color="2"]{--t:#B23C0A;--t2:#D1480A;--t-suave:#FDEBDD;--t-txt:#9A3308}
+.vivo [data-color="3"]{--t:#0B62A4;--t2:#0A7FA8;--t-suave:#E0F1FA;--t-txt:#0A5590}
+.vivo [data-color="4"]{--t:#B0175A;--t2:#D0246E;--t-suave:#FCE4EE;--t-txt:#9C1450}
+.vivo [data-color="5"]{--t:#13753A;--t2:#0F7B6C;--t-suave:#DFF5E6;--t-txt:#11663A}
+
+/* Modo oscuro: los degradados se mantienen (texto blanco); los tonos suaves y
+   los textos de color pasan a versiones claras sobre fondo oscuro. */
+@media (prefers-color-scheme:dark){
+  :root:not([data-tema="claro"]) body.vivo{--sombra-v:0 6px 22px rgba(0,0,0,.35)}
+  :root:not([data-tema="claro"]) body.vivo,
+  :root:not([data-tema="claro"]) .vivo [data-color]{--t-suave:color-mix(in srgb,var(--t) 24%,#1D2630)}
+  :root:not([data-tema="claro"]) body.vivo,
+  :root:not([data-tema="claro"]) body.vivo[data-color="1"],
+  :root:not([data-tema="claro"]) .vivo [data-color="1"]{--t-txt:#B9A4FF}
+  :root:not([data-tema="claro"]) body.vivo[data-color="2"],
+  :root:not([data-tema="claro"]) .vivo [data-color="2"]{--t-txt:#FFAE7A}
+  :root:not([data-tema="claro"]) body.vivo[data-color="3"],
+  :root:not([data-tema="claro"]) .vivo [data-color="3"]{--t-txt:#7CC8F5}
+  :root:not([data-tema="claro"]) body.vivo[data-color="4"],
+  :root:not([data-tema="claro"]) .vivo [data-color="4"]{--t-txt:#FF8DBA}
+  :root:not([data-tema="claro"]) body.vivo[data-color="5"],
+  :root:not([data-tema="claro"]) .vivo [data-color="5"]{--t-txt:#7EDDA0}
+}
+:root[data-tema="oscuro"] body.vivo{--sombra-v:0 6px 22px rgba(0,0,0,.35)}
+:root[data-tema="oscuro"] body.vivo,
+:root[data-tema="oscuro"] .vivo [data-color]{--t-suave:color-mix(in srgb,var(--t) 24%,#1D2630)}
+:root[data-tema="oscuro"] body.vivo,
+:root[data-tema="oscuro"] body.vivo[data-color="1"],
+:root[data-tema="oscuro"] .vivo [data-color="1"]{--t-txt:#B9A4FF}
+:root[data-tema="oscuro"] body.vivo[data-color="2"],
+:root[data-tema="oscuro"] .vivo [data-color="2"]{--t-txt:#FFAE7A}
+:root[data-tema="oscuro"] body.vivo[data-color="3"],
+:root[data-tema="oscuro"] .vivo [data-color="3"]{--t-txt:#7CC8F5}
+:root[data-tema="oscuro"] body.vivo[data-color="4"],
+:root[data-tema="oscuro"] .vivo [data-color="4"]{--t-txt:#FF8DBA}
+:root[data-tema="oscuro"] body.vivo[data-color="5"],
+:root[data-tema="oscuro"] .vivo [data-color="5"]{--t-txt:#7EDDA0}
+
+.vivo h1,.vivo h2{letter-spacing:-.025em}
+.vivo h1{font-weight:800}
+.vivo a{color:var(--t-txt)}
+.vivo .termino{border-bottom-color:var(--t)}
+.vivo .termino:hover{background:var(--t-suave)}
+
+/* --- Cabecera fija: franja de colores de los cinco temas ------------------ */
+.vivo .barra{border-bottom:0;box-shadow:0 2px 14px var(--sombra);
+  background:color-mix(in srgb,var(--papel-2) 90%,transparent);backdrop-filter:blur(8px)}
+.vivo .barra::after{content:"";display:block;height:4px;
+  background:linear-gradient(90deg,var(--c1) 0 20%,var(--c2) 20% 40%,var(--c3) 40% 60%,var(--c4) 60% 80%,var(--c5) 80%)}
+.vivo .marca .sello{border:0;color:#fff;background:linear-gradient(135deg,var(--t),var(--t2));
+  padding:.28rem .5rem;border-radius:8px}
+.vivo .nav a,.vivo .nav button{border-radius:999px}
+.vivo .nav a[aria-current="page"]{background:var(--t);border-color:var(--t);color:#fff}
+.vivo .nav a:focus-visible,.vivo .nav button:focus-visible{outline-color:var(--t)}
+.vivo .ctrl-lectura button[aria-pressed="true"]{background:var(--t);border-color:var(--t);color:#fff}
+
+/* --- Portada del curso ---------------------------------------------------- */
+.vivo .hero{position:relative;overflow:hidden;border:0;border-radius:22px;color:#fff;
+  padding:2rem 2rem 1.7rem;box-shadow:var(--sombra-v);
+  background:
+    radial-gradient(260px 260px at 92% 18%,rgba(255,255,255,.16),transparent 70%),
+    radial-gradient(180px 180px at 78% 105%,rgba(255,255,255,.12),transparent 70%),
+    linear-gradient(120deg,#4A28B8 0%,#0B62A4 45%,#0F6B62 100%)}
+.vivo .hero::after{content:"";position:absolute;right:-40px;top:-40px;width:230px;height:230px;
+  border-radius:50%;border:26px solid rgba(255,255,255,.08);pointer-events:none}
+.vivo .hero h1{font-size:clamp(2.2rem,6vw,3.3rem);color:#fff}
+.vivo .hero .eyebrow{color:rgba(255,255,255,.88);font-family:var(--sans);letter-spacing:.14em}
+.vivo .hero .subtitulo{color:rgba(255,255,255,.9)}
+.vivo .hero p{color:#fff}
+.vivo .hero strong{color:#fff;text-decoration:underline;text-decoration-color:rgba(255,255,255,.55);
+  text-decoration-thickness:3px;text-underline-offset:4px}
+.vivo .hero .dato{border:0;background:rgba(255,255,255,.17);color:#fff;border-radius:999px;
+  font-family:var(--sans);font-size:.8rem;padding:.3rem .75rem}
+.vivo .hero .dato b{color:#fff}
+
+/* Bloques de título: subrayado de color corto en lugar de la línea gris */
+.vivo .bloque-titulo{border-bottom:0;position:relative;padding-bottom:.6rem}
+.vivo .bloque-titulo::after{content:"";position:absolute;left:0;bottom:0;width:64px;height:5px;
+  border-radius:99px;background:linear-gradient(90deg,var(--t),var(--t2))}
+.vivo .bloque-titulo h2{font-weight:800}
+.vivo .bloque-titulo .et{font-family:var(--sans);font-weight:600;letter-spacing:.06em}
+
+/* Tarjetas de unidad: cabecera de color con número grande e icono */
+.vivo .rejilla{gap:1.1rem;grid-template-columns:repeat(auto-fill,minmax(270px,1fr))}
+.vivo .tarjeta.t-vivo{display:flex;flex-direction:column;padding:0;border:0;border-radius:var(--radio);
+  overflow:hidden;background:var(--papel-2);box-shadow:var(--sombra-v);
+  transition:transform .18s cubic-bezier(.3,1.4,.6,1),box-shadow .18s}
+.vivo .tarjeta.t-vivo:hover,.vivo .tarjeta.t-vivo:focus-visible{transform:translateY(-4px) rotate(-.4deg);
+  box-shadow:0 14px 30px color-mix(in srgb,var(--t) 28%,transparent)}
+.vivo .tarjeta.t-vivo:focus-visible{outline:3px solid var(--t);outline-offset:3px}
+.vivo .t-cab{position:relative;display:flex;align-items:center;gap:.6rem;color:#fff;
+  padding:.85rem 1rem;min-height:84px;background:linear-gradient(130deg,var(--t),var(--t2))}
+.vivo .t-num{font-size:2.6rem;font-weight:900;line-height:1;letter-spacing:-.04em;
+  font-variant-numeric:tabular-nums}
+.vivo .t-cab .ico-tema{width:40px;height:40px;margin-left:auto;opacity:.95;
+  transition:transform .3s cubic-bezier(.3,1.6,.5,1)}
+.vivo .tarjeta.t-vivo:hover .ico-tema{transform:scale(1.18) rotate(-8deg)}
+.vivo .t-tema{position:absolute;left:1rem;bottom:.45rem;font-size:.68rem;font-weight:700;
+  letter-spacing:.12em;text-transform:uppercase;opacity:.9}
+.vivo .t-num{margin-bottom:.7rem}
+.vivo .t-cuerpo{display:flex;flex-direction:column;flex:1;padding:.85rem 1rem 1rem}
+.vivo .t-cuerpo .cod{color:var(--t-txt);font-family:var(--sans);letter-spacing:.03em}
+.vivo .tarjeta.t-vivo h3{font-size:1.15rem;font-weight:800}
+.vivo .tarjeta .chip{border-color:var(--t);color:var(--t-txt);background:var(--t-suave);border-radius:999px}
+.vivo .t-avance{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.8rem;
+  font-size:.78rem;color:var(--tinta-3);font-weight:600}
+.vivo .t-barra{flex:1;height:7px;border-radius:99px;background:var(--papel-3);overflow:hidden}
+.vivo .t-barra>span{display:block;height:100%;width:0;border-radius:99px;
+  background:linear-gradient(90deg,var(--t),var(--t2));transition:width .6s ease}
+.vivo .t-avance.hecho .t-pct{color:var(--t-txt)}
+.vivo .tarjeta.v2 .t-cab::before{content:"2.ª vuelta";position:absolute;right:.7rem;bottom:.45rem;
+  font-size:.62rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;
+  background:rgba(255,255,255,.2);border-radius:99px;padding:.1rem .45rem}
+.vivo .tarjeta.v2 .ico-tema{margin-bottom:.6rem}
+
+/* Enlaces rápidos */
+.vivo .enlaces-rapidos a{border:0;border-radius:var(--radio-s);background:var(--papel-2);
+  box-shadow:var(--sombra-v);border-left:5px solid var(--t);transition:transform .15s}
+.vivo .enlaces-rapidos a:hover{transform:translateY(-2px);background:var(--papel-2)}
+.vivo .enlaces-rapidos a:nth-child(5n+1){--t:var(--c1)}
+.vivo .enlaces-rapidos a:nth-child(5n+2){--t:var(--c2)}
+.vivo .enlaces-rapidos a:nth-child(5n+3){--t:var(--c3)}
+.vivo .enlaces-rapidos a:nth-child(5n+4){--t:var(--c4)}
+.vivo .enlaces-rapidos a:nth-child(5n+5){--t:var(--c5)}
+
+/* --- Progreso y medallas -------------------------------------------------- */
+.vivo .progreso{border:0;border-radius:var(--radio);box-shadow:var(--sombra-v);padding:1.1rem 1.3rem}
+.vivo .progreso>strong{font-size:1.08rem}
+.vivo .progreso .barra-p{height:14px;background:var(--papel-3)}
+.vivo .progreso .relleno{background:linear-gradient(90deg,var(--t),var(--t2));border-radius:99px;
+  transition:width .6s cubic-bezier(.3,1.3,.6,1);position:relative}
+.vivo .progreso .relleno::after{content:"";position:absolute;inset:0;
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.35),transparent);
+  background-size:200% 100%;animation:brillo 2.4s linear infinite}
+@keyframes brillo{from{background-position:200% 0}to{background-position:-200% 0}}
+.vivo [data-progreso-global] .relleno{background:linear-gradient(90deg,var(--c1),var(--c3),var(--c5))}
+.vivo .nivel{display:inline-block;font-weight:800;font-size:.85rem;border-radius:999px;
+  padding:.15rem .65rem;margin-right:.45rem;background:var(--t-suave);color:var(--t-txt)}
+.vivo .medallero{list-style:none;display:flex;flex-wrap:wrap;gap:.55rem;margin:.9rem 0 .4rem;padding:0}
+.vivo .medallero li{position:relative;display:flex;flex-direction:column;align-items:center;margin:0;
+  width:58px;font-size:.66rem;font-weight:700;color:var(--tinta-3)}
+.vivo .medallero li::before{content:"";width:48px;height:48px;border-radius:50%;
+  background:conic-gradient(var(--t) calc(var(--p,0)*1%),var(--papel-3) 0)}
+.vivo .medallero .m-ico{position:absolute;top:7px;width:34px;height:34px;padding:7px;border-radius:50%;
+  background:var(--papel-2);color:var(--tinta-3);opacity:.75}
+.vivo .medallero .m-n{margin-top:.25rem}
+.vivo .medallero li.ganada::before{background:linear-gradient(135deg,var(--t),var(--t2));
+  box-shadow:0 4px 12px color-mix(in srgb,var(--t) 45%,transparent)}
+.vivo .medallero li.ganada .m-ico{background:transparent;color:#fff;opacity:1}
+.vivo .medallero li.ganada .m-n{color:var(--t-txt)}
+.vivo .medallero li.nueva{animation:pop .7s cubic-bezier(.3,1.8,.5,1)}
+@keyframes pop{0%{transform:scale(.4)}100%{transform:scale(1)}}
+
+/* --- Portada de unidad ---------------------------------------------------- */
+.vivo .cabecera-ud{position:relative;overflow:hidden;border:0;border-radius:22px;color:#fff;
+  padding:1.6rem 1.7rem 1.5rem;box-shadow:0 12px 34px color-mix(in srgb,var(--t) 30%,transparent);
+  background:
+    radial-gradient(300px 300px at 100% 0,rgba(255,255,255,.15),transparent 70%),
+    linear-gradient(125deg,var(--t),var(--t2))}
+.vivo .cabecera-ud>*{position:relative}
+.vivo .ud-deco{position:absolute;right:1rem;top:.4rem;display:flex;align-items:flex-start;gap:.2rem;
+  pointer-events:none;color:#fff}
+.vivo .ud-num{font-size:clamp(4.5rem,13vw,8.5rem);font-weight:900;line-height:.9;letter-spacing:-.06em;
+  opacity:.16;font-variant-numeric:tabular-nums}
+.vivo .ud-deco .ico-tema{width:64px;height:64px;margin-top:1rem;opacity:.9;
+  animation:flota 5s ease-in-out infinite}
+@keyframes flota{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-6px) rotate(-5deg)}}
+.vivo .cabecera-ud h1{color:#fff;font-size:clamp(1.9rem,5vw,2.9rem);max-width:calc(100% - 110px)}
+.vivo .cabecera-ud .eyebrow{color:rgba(255,255,255,.9);font-family:var(--sans);letter-spacing:.14em;
+  max-width:calc(100% - 110px)}
+.vivo .cabecera-ud .subtitulo{color:rgba(255,255,255,.92);font-size:1.15rem;font-weight:600}
+.vivo .cabecera-ud p{color:#fff}
+.vivo .cabecera-ud a{color:#fff}
+.vivo .cabecera-ud .termino{border-bottom-color:rgba(255,255,255,.7)}
+.vivo .cabecera-ud .termino:hover{background:rgba(255,255,255,.18)}
+.vivo .cabecera-ud .dato{border:0;background:rgba(255,255,255,.17);color:#fff;border-radius:999px;
+  font-family:var(--sans);font-size:.8rem;padding:.28rem .72rem}
+.vivo .cabecera-ud .dato b{color:#fff}
+.vivo .cabecera-ud .chip{border:1.5px solid rgba(255,255,255,.55);background:rgba(255,255,255,.12);
+  color:#fff;border-radius:999px;padding:.2rem .6rem}
+.vivo .cabecera-ud a.chip:hover{background:#fff;color:var(--t-txt)}
+.vivo .cabecera-ud .reto{border-top:0;margin-top:1rem;padding:.85rem 1rem;border-radius:14px;
+  background:rgba(255,255,255,.14);color:#fff;font-style:normal;font-weight:600;font-size:1.06rem}
+.vivo .reto-et{display:inline-block;margin-right:.55rem;padding:.1rem .6rem;border-radius:999px;
+  background:#fff;color:var(--t-txt);font-size:.72rem;font-weight:800;letter-spacing:.1em;
+  text-transform:uppercase;vertical-align:.12em}
+
+/* Mapa, ruta, producto y lectura fácil: misma familia de formas */
+.vivo .mc{border:0;border-radius:var(--radio);box-shadow:var(--sombra-v);
+  outline:2px solid color-mix(in srgb,var(--t) 35%,transparent);outline-offset:-2px}
+.vivo .mc-raiz rect{fill:var(--t);stroke:var(--t)}
+.vivo .mc-raiz .mc-t,.vivo .mc-raiz .mc-s{fill:#fff}
+.vivo .mc-n rect{stroke:var(--t)}
+.vivo .mc-r1 rect{fill:var(--t-suave)}
+.vivo .mc-l{stroke:var(--t)}
+.vivo .mc-e{fill:var(--t-txt)}
+.vivo .mc-ico{stroke:var(--t-txt)}
+.vivo .mc-foco .et,.vivo .mc-frases summary,.vivo .mc-frases em{color:var(--t-txt)}
+.vivo .mapa{border:0;border-radius:var(--radio);box-shadow:var(--sombra-v)}
+.vivo .producto,.vivo .facil,.vivo .resumen,.vivo .prod-caja{border-radius:var(--radio)}
+.vivo .facil{border-color:var(--t);background:var(--t-suave)}
+.vivo .facil .et{color:var(--t-txt)}
+.vivo .resumen{border:0;border-radius:var(--radio);background:var(--t-suave);
+  box-shadow:inset 0 0 0 2px color-mix(in srgb,var(--t) 40%,transparent)}
+.vivo .resumen h2{color:var(--t-txt);font-weight:800}
+.vivo .resumen li::marker{color:var(--t)}
+
+/* --- Teoría --------------------------------------------------------------- */
+.vivo .seccion{border:0;border-radius:var(--radio);box-shadow:var(--sombra-v);margin-bottom:.9rem;
+  transition:box-shadow .2s}
+.vivo .seccion>summary{padding:.95rem 1.15rem;border-radius:var(--radio)}
+.vivo .seccion[open]>summary{border-bottom:0;background:var(--t-suave);border-radius:var(--radio) var(--radio) 0 0}
+.vivo .seccion>summary:hover{background:var(--t-suave)}
+.vivo .seccion .num,.vivo .seccion.v2 .num{width:2rem;height:2rem;border-radius:50%;padding:0;
+  display:inline-flex;align-items:center;justify-content:center;font-family:var(--sans);font-size:.9rem;
+  background:linear-gradient(135deg,var(--t),var(--t2));color:#fff}
+.vivo .seccion[open]{box-shadow:0 10px 28px color-mix(in srgb,var(--t) 18%,transparent)}
+.vivo .seccion>summary .flecha{width:30px;height:30px;border-radius:50%;display:inline-flex;
+  align-items:center;justify-content:center;background:var(--papel-3);color:var(--t-txt)}
+.vivo .seccion>summary:focus-visible{outline-color:var(--t)}
+.vivo h4{color:var(--t-txt)}
+.vivo .caja{border-radius:var(--radio-s)}
+.vivo .caja-formula{border-color:var(--t)}
+.vivo .caja-formula .f{color:var(--t-txt)}
+.vivo .esquema{border-radius:var(--radio-s)}
+.vivo details.ayuda,.vivo details.entrega-alt,.vivo details.rub{border-radius:var(--radio-s)}
+.vivo details.ayuda>summary,.vivo details.entrega-alt>summary,.vivo details.rub>summary{border-radius:var(--radio-s)}
+
+/* --- Leer y razonar ------------------------------------------------------- */
+.vivo .plan{border:0;border-radius:var(--radio);box-shadow:var(--sombra-v);border-left:0;position:relative;
+  padding-left:1.5rem}
+.vivo .plan::before{content:"";position:absolute;left:0;top:0;bottom:0;width:7px;
+  border-radius:var(--radio) 0 0 var(--radio);background:linear-gradient(180deg,var(--t),var(--t2))}
+.vivo .plan>.et{color:var(--t-txt)}
+.vivo .plan .mom{background:var(--t);border-radius:999px;padding:.12rem .6rem}
+.vivo .plan .tp{border-color:var(--t);color:var(--t-txt);border-radius:999px}
+.vivo .plan .plan-texto{border-radius:var(--radio-s)}
+
+/* --- Ejercicios ----------------------------------------------------------- */
+.vivo .ejercicio{border:0;border-radius:var(--radio);box-shadow:var(--sombra-v);position:relative;
+  overflow:hidden;padding-top:1.4rem}
+.vivo .ejercicio::before{content:"";position:absolute;left:0;right:0;top:0;height:6px;
+  background:linear-gradient(90deg,var(--t),var(--t2))}
+.vivo .ejercicio .chip{border-color:var(--t);color:var(--t-txt);background:var(--t-suave);border-radius:999px}
+.vivo .criterio-txt,.vivo .ejercicio.v2 .criterio-txt{border-left-color:var(--t);border-radius:0 8px 8px 0}
+.vivo .marcar{border:2px solid var(--t);border-radius:999px;padding:.5rem 1rem .5rem .8rem;font-weight:700;
+  color:var(--t-txt);background:var(--papel);transition:background .2s,color .2s,transform .15s}
+.vivo .marcar:hover{background:var(--t-suave);transform:translateY(-1px)}
+.vivo .marcar input{width:20px;height:20px;accent-color:var(--t)}
+.vivo .marcar:has(input:checked){background:linear-gradient(135deg,var(--t),var(--t2));color:#fff;
+  border-color:transparent}
+.vivo .marcar:has(input:checked) input{accent-color:#fff}
+.vivo .marcar:has(input:focus-visible){outline:3px solid var(--t);outline-offset:3px}
+.vivo .bt{border-radius:999px;padding:.32rem .8rem}
+
+/* Aviso de unidad completada (lo crea vivo.js) */
+.vivo .logro{display:none;align-items:center;gap:.8rem;margin-top:.8rem;padding:.75rem 1rem;
+  border-radius:14px;color:#fff;font-weight:700;background:linear-gradient(120deg,var(--t),var(--t2))}
+.vivo .logro.si{display:flex;animation:pop .6s cubic-bezier(.3,1.8,.5,1)}
+.vivo .logro .ico-tema{width:34px;height:34px;flex:none}
+.vivo .logro small{display:block;font-weight:500;opacity:.92}
+.vivo .confeti{position:fixed;top:-12px;width:9px;height:14px;border-radius:2px;z-index:200;
+  pointer-events:none;animation:cae 1.9s cubic-bezier(.3,.5,.6,1) forwards}
+@keyframes cae{to{transform:translateY(105vh) rotate(720deg);opacity:.2}}
+
+/* --- Navegación entre unidades -------------------------------------------- */
+.vivo .nav-ud{border-top:0}
+.vivo .nav-ud a{border:0;border-radius:var(--radio-s);box-shadow:var(--sombra-v);padding:.8rem 1.1rem;
+  font-weight:700;transition:transform .15s}
+.vivo .nav-ud a:hover{transform:translateY(-2px);background:var(--t-suave)}
+.vivo .nav-ud small{color:var(--t-txt);font-family:var(--sans);font-weight:700;letter-spacing:.04em}
+
+/* Resto de páginas (currículo, rúbricas, glosario, cuestionario…) */
+.vivo .preg,.vivo .dia,.vivo .resultado{border:0;border-radius:var(--radio);box-shadow:var(--sombra-v)}
+.vivo .opc{border-radius:var(--radio-s)}
+.vivo .opc input{accent-color:var(--t)}
+.vivo .buscador{border-radius:999px;padding:.7rem 1.1rem;border-color:var(--t)}
+.vivo .glos-nav a{border-radius:8px}
+.vivo .glos-nav a:hover{background:var(--t);color:#fff}
+.vivo .glos-grupo h2{color:var(--t-txt)}
+
+/* --- Móvil ---------------------------------------------------------------- */
+@media (max-width:760px){
+  .vivo .hero,.vivo .cabecera-ud{border-radius:18px;padding:1.3rem 1.15rem 1.2rem}
+  .vivo .ud-num{display:none}
+  .vivo .ud-deco{top:1rem;right:.9rem}
+  .vivo .ud-deco .ico-tema{width:40px;height:40px;margin-top:0}
+  .vivo .cabecera-ud h1,.vivo .cabecera-ud .eyebrow{max-width:calc(100% - 64px)}
+  .vivo .medallero{gap:.4rem}
+  .vivo .medallero li{width:50px}
+  .vivo .medallero li::before{width:42px;height:42px}
+  .vivo .medallero .m-ico{top:6px;width:30px;height:30px;padding:6px}
+}
+
+/* --- Menos movimiento ----------------------------------------------------- */
+@media (prefers-reduced-motion:reduce){
+  .vivo *,.vivo *::before,.vivo *::after{animation:none!important;transition:none!important}
+  .vivo .confeti{display:none}
+}
+
+/* --- Impresión: vuelve al aspecto sobrio, sin fondos de color ------------- */
+@media print{
+  body.vivo{background:none}
+  .vivo .hero,.vivo .cabecera-ud{background:none;color:#000;box-shadow:none;border:1.5px solid #999}
+  .vivo .hero *,.vivo .cabecera-ud *{color:#000!important;background:none!important}
+  .vivo .ud-deco,.vivo .medallero,.vivo .logro,.vivo .confeti,.vivo .t-avance{display:none!important}
+  .vivo .seccion,.vivo .ejercicio,.vivo .plan,.vivo .mc{box-shadow:none;border:1.5px solid #999}
+}

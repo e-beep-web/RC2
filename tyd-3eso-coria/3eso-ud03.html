@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UD3. Programación y robótica · 3.º ESO</title>
+<meta name="description" content="Ordenar las ideas para que una máquina las ejecute">
+<meta name="author" content="Emilio Rubio">
+<meta name="license" content="CC BY-NC-SA 4.0">
+<link rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es">
+<link rel="stylesheet" href="estilos.css">
+<link rel="stylesheet" href="vivo.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><text y='19' font-size='19'>&#9881;</text></svg>">
+</head>
+<body class="vivo" data-color="3">
+<a class="salta" href="#contenido">Saltar al contenido</a>
+<header class="barra">
+  <div class="barra-int">
+    <a class="marca" href="index.html">
+      <span class="sello">TYD·3</span>
+      <span>Tecnología y Digitalización<small>3.º ESO · Coria del Río (Sevilla)</small></span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="index.html">3.º ESO</a><a href="3eso-situaciones.html">Situaciones</a><a href="3eso-curriculo.html">Currículo</a><a href="3eso-concrecion.html">Concreción</a><a href="3eso-rubricas.html">Rúbricas</a><a href="3eso-presentacion.html">Presentación</a><a href="3eso-diagnostico.html">¿Qué sé ya?</a><a href="glosario.html">Glosario</a><a href="accesibilidad.html">Accesibilidad</a>
+      <span class="ctrl-lectura" role="group" aria-label="Preferencias de lectura">
+        <button type="button" data-tema-bt aria-pressed="false" title="Cambiar entre modo claro y oscuro">Tema</button>
+        <button type="button" data-texto-bt aria-pressed="false" title="Aumentar el tamaño del texto">A+</button>
+        <button type="button" data-letra-bt aria-pressed="false" title="Tipografía más legible, con más espacio entre letras y líneas">Letra</button>
+      </span>
+    </nav>
+  </div>
+</header>
+<main id="contenido">
+<div class="cabecera-ud"><div class="ud-deco" aria-hidden="true"><span class="ud-num">03</span><svg class="ico-tema" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="8" width="14" height="11" rx="2.5"/><path d="M12 4v4M9 13h.01M15 13h.01M9.5 16.5h5M2.5 12v3M21.5 12v3"/><circle cx="12" cy="3.5" r="1"/></svg></div>
+<p class="eyebrow">3.º ESO · Unidad 3 · 1.ª vuelta</p>
+<h1>Programación y robótica</h1>
+<p class="subtitulo">Ordenar las ideas para que una máquina las ejecute</p>
+<p>Programar no es escribir código: es pensar con un orden tan estricto que una máquina
+pueda seguirlo. El código viene después, y es la parte fácil.</p>
+<p>En esta unidad pasarás de describir tareas cotidianas paso a paso, a dibujarlas como diagramas, a
+programarlas y finalmente a conectarlas con el mundo real mediante sensores y actuadores.</p>
+<div class="ficha">
+  <span class="dato"><b>6</b> sesiones</span>
+  <span class="dato"><b>8</b> apartados de teoría</span>
+  <span class="dato"><b>2</b> ejercicios evaluables</span>
+  <span class="dato"><b>5</b> dinámicas de clase</span>
+</div>
+<div class="ficha" style="margin-top:.6rem"><span class="dato">Criterios</span><a class="chip" href="3eso-curriculo.html#c5-1" title="Describir, interpretar y diseñar soluciones a problemas informáticos a través de algoritmos y diagramas de flujo, aplicando los elementos y técnicas de programación de manera creativa.">5.1</a> <a class="chip" href="3eso-curriculo.html#c5-2" title="Programar aplicaciones sencillas para distintos dispositivos como por ejemplo ordenadores, dispositivos y móviles, empleando los elementos de programación de manera apropiada y aplicando herramientas de edición, así como módulos de inteligencia artificial que añadan funcionalidades a la solución.">5.2</a> <a class="chip" href="3eso-curriculo.html#c5-3" title="Automatizar procesos, máquinas y objetos de manera autónoma, con conexión a internet, mediante el análisis, construcción y programación de robots y sistemas de control.">5.3</a></div>
+<div class="ficha" style="margin-top:.4rem"><span class="dato">Saberes</span><a class="chip s" href="3eso-curriculo.html#sC-1" title="Aplicaciones informáticas sencillas para ordenador y dispositivos móviles e introducción a la inteligencia artificial.">C.1</a> <a class="chip s" href="3eso-curriculo.html#sC-2" title="Fundamentos de la robótica: montaje y control programado de robots simples de manera física o por medio de simuladores.">C.2</a> <a class="chip s" href="3eso-curriculo.html#sC-3" title="Autoconfianza e iniciativa: el error, la reevaluación y la depuración de errores como parte del proceso de aprendizaje.">C.3</a></div>
+<p class="reto"><span class="reto-et">Tu reto</span>¿Cómo se le explica una tarea a una máquina que no entiende nada de lo que das por supuesto?</p>
+</div>
+<section class="mc" aria-labelledby="mc-tit-3">
+  <h2 id="mc-tit-3">Mapa conceptual de la unidad</h2>
+  <p class="pista">Léelo de arriba abajo: cada línea se lee como una frase (<em>concepto · enlace · concepto</em>).
+  Toca un concepto para ir a su apartado. Vuelve aquí al terminar la unidad y comprueba si sabrías explicar cada frase.</p>
+  <div class="mc-lienzo" aria-hidden="true"><svg viewBox="0 0 960 622" focusable="false"><path class="mc-l" d="M 480.0 80 C 480.0 120 105.6 118 105.6 158"/><path class="mc-l2" d="M 34.0 312 H 52.0"/><path class="mc-l2" d="M 34.0 417 H 52.0"/><path class="mc-l2" d="M 34.0 236 V 417.5"/><path class="mc-l" d="M 480.0 80 C 480.0 120 292.8 118 292.8 158"/><path class="mc-l2" d="M 221.2 281 H 239.2"/><path class="mc-l2" d="M 221.2 373 H 239.2"/><path class="mc-l2" d="M 221.2 471 H 239.2"/><path class="mc-l2" d="M 221.2 568 H 239.2"/><path class="mc-l2" d="M 221.2 221 V 568.5"/><path class="mc-l" d="M 480.0 80 C 480.0 120 480.0 118 480.0 158"/><path class="mc-l2" d="M 408.4 322 H 426.4"/><path class="mc-l2" d="M 408.4 450 H 426.4"/><path class="mc-l2" d="M 408.4 239 V 450.0"/><path class="mc-l" d="M 480.0 80 C 480.0 120 667.2 118 667.2 158"/><path class="mc-l2" d="M 595.6 318 H 613.6"/><path class="mc-l2" d="M 595.6 251 V 318.5"/><path class="mc-l" d="M 480.0 80 C 480.0 120 854.4 118 854.4 158"/><path class="mc-l2" d="M 782.8 310 H 800.8"/><path class="mc-l2" d="M 782.8 236 V 310.5"/><text class="mc-e" x="105.6" y="148" text-anchor="middle">empieza por un</text><text class="mc-e" x="292.8" y="148" text-anchor="middle">se escribe con</text><text class="mc-e" x="480.0" y="148" text-anchor="middle">sale al mundo con un</text><text class="mc-e" x="667.2" y="148" text-anchor="middle">se ejecuta en una</text><text class="mc-e" x="854.4" y="148" text-anchor="middle">se mejora con la</text><g class="mc-n mc-raiz"><rect x="290.0" y="14" width="380" height="66" rx="6"/><text class="mc-t" x="480.0" y="42" text-anchor="middle">Programar una máquina</text><text class="mc-s" x="480.0" y="64" text-anchor="middle">que no supone nada</text></g><g class="mc-n mc-r1" tabindex="0" role="link" data-destino="t1"><rect x="20.0" y="158" width="171.2" height="78" rx="5"/><g transform="translate(32.0 170) scale(.9)"><path class="mc-ico" d="M8 6 h13 M8 12 h13 M8 18 h13 M3 6 h.01 M3 12 h.01 M3 18 h.01"/></g><text class="mc-t" x="62.0" y="184.0">Algoritmo</text><text class="mc-s" x="32.0" y="206.0">preciso · ordenado ·</text><text class="mc-s" x="32.0" y="221.0">finito</text></g><text class="mc-e" x="54.0" y="262">se dibuja como</text><g class="mc-n mc-r2" tabindex="0" role="link" data-destino="t2"><rect x="52.0" y="270" width="139.2" height="84" rx="4"/><text class="mc-t2" x="62.0" y="290.0">Diagrama de</text><text class="mc-t2" x="62.0" y="307.0">flujo</text><text class="mc-s" x="62.0" y="325.0">óvalo · rectángulo ·</text><text class="mc-s" x="62.0" y="339.0">rombo · romboide</text></g><text class="mc-e" x="54.0" y="376">o se escribe en</text><g class="mc-n mc-r2" tabindex="0" role="link" data-destino="t2"><rect x="52.0" y="384" width="139.2" height="67" rx="4"/><text class="mc-t2" x="62.0" y="404.0">Pseudocódigo</text><text class="mc-s" x="62.0" y="422.0">pasos en lenguaje</text><text class="mc-s" x="62.0" y="436.0">casi natural</text></g><g class="mc-n mc-r1" tabindex="0" role="link" data-destino="t3"><rect x="207.2" y="158" width="171.2" height="63" rx="5"/><g transform="translate(219.2 170) scale(.9)"><path class="mc-ico" d="M8 7 L3 12 l5 5 M16 7 l5 5 l-5 5 M13 4 l-2 16"/></g><text class="mc-t" x="249.2" y="184.0">Programa</text><text class="mc-s" x="219.2" y="206.0">en bloques</text></g><text class="mc-e" x="241.2" y="247">guarda datos en</text><g class="mc-n mc-r2" tabindex="0" role="link" data-destino="t3"><rect x="239.2" y="255" width="139.2" height="53" rx="4"/><text class="mc-t2" x="249.2" y="275.0">Variables</text><text class="mc-s" x="249.2" y="293.0">cajas con nombre</text></g><text class="mc-e" x="241.2" y="330">decide con</text><g class="mc-n mc-r2" tabindex="0" role="link" data-destino="t3"><rect x="239.2" y="338" width="139.2" height="70" rx="4"/><text class="mc-t2" x="249.2" y="358.0">Condiciones y</text><text class="mc-t2" x="249.2" y="375.0">operadores</text><text class="mc-s" x="249.2" y="393.0">si… · y · o · no</text></g><text class="mc-e" x="241.2" y="430">repite con</text><g class="mc-n mc-r2" tabindex="0" role="link" data-destino="t3"><rect x="239.2" y="438" width="139.2" height="67" rx="4"/><text class="mc-t2" x="249.2" y="458.0">Bucles</text><text class="mc-s" x="249.2" y="476.0">un número de veces o</text><text class="mc-s" x="249.2" y="490.0">hasta que…</text></g><text class="mc-e" x="241.2" y="527">puede incluir</text><g class="mc-n mc-r2" tabindex="0" role="link" data-destino="t4"><rect x="239.2" y="535" width="139.2" height="67" rx="4"/><text class="mc-t2" x="249.2" y="555.0">Un módulo de IA</text><text class="mc-s" x="249.2" y="573.0">un modelo entrenado</text><text class="mc-s" x="249.2" y="587.0">con ejemplos</text></g><g class="mc-n mc-r1" tabindex="0" role="link" data-destino="t5"><rect x="394.4" y="158" width="171.2" height="81" rx="5"/><g transform="translate(406.4 170) scale(.9)"><path class="mc-ico" d="M12 4 A8 8 0 0 1 20 12 M12 8 A4 4 0 0 1 16 12 M12 12 h.01 M4 20 h16"/></g><text class="mc-t" x="436.4" y="184.0">Sistema de</text><text class="mc-t" x="436.4" y="202.0">control</text><text class="mc-s" x="406.4" y="224.0">mide · decide · actúa</text></g><text class="mc-e" x="428.4" y="265">usa</text><g class="mc-n mc-r2" tabindex="0" role="link" data-destino="t5"><rect x="426.4" y="273" width="139.2" height="98" rx="4"/><text class="mc-t2" x="436.4" y="293.0">Sensores y</text><text class="mc-t2" x="436.4" y="310.0">actuadores</text><text class="mc-s" x="436.4" y="328.0">con un</text><text class="mc-s" x="436.4" y="342.0">microcontrolador en</text><text class="mc-s" x="436.4" y="356.0">medio</text></g><text class="mc-e" x="428.4" y="393">puede ser de</text><g class="mc-n mc-r2" tabindex="0" role="link" data-destino="t5"><rect x="426.4" y="401" width="139.2" height="98" rx="4"/><text class="mc-t2" x="436.4" y="421.0">Lazo abierto o</text><text class="mc-t2" x="436.4" y="438.0">cerrado</text><text class="mc-s" x="436.4" y="456.0">a ciegas o</text><text class="mc-s" x="436.4" y="470.0">comprobando el</text><text class="mc-s" x="436.4" y="484.0">resultado</text></g><g class="mc-n mc-r1" tabindex="0" role="link" data-destino="t7"><rect x="581.6" y="158" width="171.2" height="93" rx="5"/><g transform="translate(593.6 170) scale(.9)"><path class="mc-ico" d="M7 7 h10 v10 H7 z M10 2 v5 M14 2 v5 M10 17 v5 M14 17 v5 M2 10 h5 M2 14 h5 M17 10 h5 M17 14 h5"/></g><text class="mc-t" x="623.6" y="184.0">Placa Arduino</text><text class="mc-s" x="593.6" y="206.0">pines digitales y</text><text class="mc-s" x="593.6" y="221.0">analógicos · al iniciar</text><text class="mc-s" x="593.6" y="236.0">y repetir</text></g><text class="mc-e" x="615.6" y="277">mueve un</text><g class="mc-n mc-r2" tabindex="0" role="link" data-destino="t8"><rect x="613.6" y="285" width="139.2" height="67" rx="4"/><text class="mc-t2" x="623.6" y="305.0">Robot sencillo</text><text class="mc-s" x="623.6" y="323.0">motores · servo ·</text><text class="mc-s" x="623.6" y="337.0">ultrasonidos</text></g><g class="mc-n mc-r1" tabindex="0" role="link" data-destino="t6"><rect x="768.8" y="158" width="171.2" height="78" rx="5"/><g transform="translate(780.8 170) scale(.9)"><path class="mc-ico" d="M9 6 A3 3 0 0 1 15 6 M6 10 h12 v5 a6 6 0 0 1 -12 0 z M3 11 h3 M18 11 h3 M4 17 h2 M18 17 h2"/></g><text class="mc-t" x="810.8" y="184.0">Depuración</text><text class="mc-s" x="780.8" y="206.0">el error es parte del</text><text class="mc-s" x="780.8" y="221.0">trabajo</text></g><text class="mc-e" x="802.8" y="262">sigue un</text><g class="mc-n mc-r2" tabindex="0" role="link" data-destino="t6"><rect x="800.8" y="270" width="139.2" height="81" rx="4"/><text class="mc-t2" x="810.8" y="290.0">Método</text><text class="mc-s" x="810.8" y="308.0">reproducir · reducir</text><text class="mc-s" x="810.8" y="322.0">· comprobar · cambiar</text><text class="mc-s" x="810.8" y="336.0">una sola cosa</text></g></svg></div>
+  <details class="mc-frases"><summary>Leer el mapa en frases</summary><ul><li><strong>Programar una máquina</strong> <em>empieza por un</em> <a href="#t1" data-destino="t1">Algoritmo</a> <span class="mc-nota">(preciso · ordenado · finito)</span><ul><li><strong>Algoritmo</strong> <em>se dibuja como</em> <a href="#t2" data-destino="t2">Diagrama de flujo</a> <span class="mc-nota">(óvalo · rectángulo · rombo · romboide)</span></li><li><strong>Algoritmo</strong> <em>o se escribe en</em> <a href="#t2" data-destino="t2">Pseudocódigo</a> <span class="mc-nota">(pasos en lenguaje casi natural)</span></li></ul></li><li><strong>Programar una máquina</strong> <em>se escribe con</em> <a href="#t3" data-destino="t3">Programa</a> <span class="mc-nota">(en bloques)</span><ul><li><strong>Programa</strong> <em>guarda datos en</em> <a href="#t3" data-destino="t3">Variables</a> <span class="mc-nota">(cajas con nombre)</span></li><li><strong>Programa</strong> <em>decide con</em> <a href="#t3" data-destino="t3">Condiciones y operadores</a> <span class="mc-nota">(si… · y · o · no)</span></li><li><strong>Programa</strong> <em>repite con</em> <a href="#t3" data-destino="t3">Bucles</a> <span class="mc-nota">(un número de veces o hasta que…)</span></li><li><strong>Programa</strong> <em>puede incluir</em> <a href="#t4" data-destino="t4">Un módulo de IA</a> <span class="mc-nota">(un modelo entrenado con ejemplos)</span></li></ul></li><li><strong>Programar una máquina</strong> <em>sale al mundo con un</em> <a href="#t5" data-destino="t5">Sistema de control</a> <span class="mc-nota">(mide · decide · actúa)</span><ul><li><strong>Sistema de control</strong> <em>usa</em> <a href="#t5" data-destino="t5">Sensores y actuadores</a> <span class="mc-nota">(con un microcontrolador en medio)</span></li><li><strong>Sistema de control</strong> <em>puede ser de</em> <a href="#t5" data-destino="t5">Lazo abierto o cerrado</a> <span class="mc-nota">(a ciegas o comprobando el resultado)</span></li></ul></li><li><strong>Programar una máquina</strong> <em>se ejecuta en una</em> <a href="#t7" data-destino="t7">Placa Arduino</a> <span class="mc-nota">(pines digitales y analógicos · al iniciar y repetir)</span><ul><li><strong>Placa Arduino</strong> <em>mueve un</em> <a href="#t8" data-destino="t8">Robot sencillo</a> <span class="mc-nota">(motores · servo · ultrasonidos)</span></li></ul></li><li><strong>Programar una máquina</strong> <em>se mejora con la</em> <a href="#t6" data-destino="t6">Depuración</a> <span class="mc-nota">(el error es parte del trabajo)</span><ul><li><strong>Depuración</strong> <em>sigue un</em> <a href="#t6" data-destino="t6">Método</a> <span class="mc-nota">(reproducir · reducir · comprobar · cambiar una sola cosa)</span></li></ul></li></ul></details>
+</section>
+<section class="producto">
+<span class="et">Para qué sirve esta unidad</span>
+<p class="sda">Forma parte de la situación de aprendizaje <strong>2. Que funcione solo</strong> ·
+<a href="3eso-situaciones.html#s2">ver la situación completa</a></p>
+<p class="prod"><span class="rotulo">Producto final</span>Un sistema automático que mide algo del mundo y reacciona sin que nadie lo maneje, con su algoritmo documentado y una aplicación que lo acompaña.</p>
+</section>
+<section class="facil" aria-label="Resumen en lectura fácil"><span class="et">En pocas palabras</span><p>Esta unidad va de <strong>dar órdenes a una máquina</strong>.</p><p>Un programa es una lista de pasos muy precisos.</p><p>Aprenderás a ordenarlos y a dibujarlos como diagrama.</p><p>Programarás una aplicación con un módulo de inteligencia artificial.</p><p>Y harás que un sistema funcione solo con sensores.</p><p><strong>Entregas tres cosas:</strong> un algoritmo, una aplicación y un sistema automático.</p></section>
+<details class="ruta-ud"><summary>Ruta de la unidad: qué apartado sostiene cada tarea</summary><section class="mapa">
+  
+  <p class="pista">Línea continua: teoría. Línea discontinua y borde de trazos: ejercicio evaluable y
+  la teoría de la que depende. Toca cualquier nodo para ir a su contenido.</p>
+  <div class="mapa-lienzo"><svg viewBox="0 0 900 690" role="img" aria-label="Mapa conceptual de la unidad 3"><path class="enlace" data-enlace-de="t1" d="M 248 345.0 C 290 345.0 290 65.0 330 65.0"/><path class="enlace" data-enlace-de="t2" d="M 248 345.0 C 290 345.0 290 145.0 330 145.0"/><path class="enlace" data-enlace-de="t3" d="M 248 345.0 C 290 345.0 290 225.0 330 225.0"/><path class="enlace" data-enlace-de="t4" d="M 248 345.0 C 290 345.0 290 305.0 330 305.0"/><path class="enlace" data-enlace-de="t5" d="M 248 345.0 C 290 345.0 290 385.0 330 385.0"/><path class="enlace" data-enlace-de="t7" d="M 248 345.0 C 290 345.0 290 465.0 330 465.0"/><path class="enlace" data-enlace-de="t8" d="M 248 345.0 C 290 345.0 290 545.0 330 545.0"/><path class="enlace" data-enlace-de="t6" d="M 248 345.0 C 290 345.0 290 625.0 330 625.0"/><path class="enlace dep" data-enlace-de="e1" d="M 556 65.0 C 600 65.0 600 299.0 642 299.0"/><path class="enlace dep" data-enlace-de="e1" d="M 556 145.0 C 600 145.0 600 299.0 642 299.0"/><path class="enlace dep" data-enlace-de="e1" d="M 556 225.0 C 600 225.0 600 299.0 642 299.0"/><path class="enlace dep" data-enlace-de="e1" d="M 556 305.0 C 600 305.0 600 299.0 642 299.0"/><path class="enlace dep" data-enlace-de="e1" d="M 556 625.0 C 600 625.0 600 299.0 642 299.0"/><path class="enlace dep" data-enlace-de="e2" d="M 556 385.0 C 600 385.0 600 391.0 642 391.0"/><path class="enlace dep" data-enlace-de="e2" d="M 556 465.0 C 600 465.0 600 391.0 642 391.0"/><path class="enlace dep" data-enlace-de="e2" d="M 556 545.0 C 600 545.0 600 391.0 642 391.0"/><path class="enlace dep" data-enlace-de="e2" d="M 556 625.0 C 600 625.0 600 391.0 642 391.0"/><g class="nodo centro"><rect class="caja" x="16" y="309.0" width="232" height="72" rx="5"/><text x="132" y="339.0" text-anchor="middle">UD3</text><text x="132" y="359.0" text-anchor="middle" font-size="11.5" font-weight="500">Programación y robótica</text></g><g class="nodo teoria" tabindex="0" role="link" data-destino="t1"><rect class="caja" x="330" y="36.0" width="226" height="58" rx="4"/><text x="443" y="55.5" text-anchor="middle">Algoritmos: pensar paso</text><text x="443" y="70.5" text-anchor="middle">a paso</text></g><g class="nodo teoria" tabindex="0" role="link" data-destino="t2"><rect class="caja" x="330" y="116.0" width="226" height="58" rx="4"/><text x="443" y="135.5" text-anchor="middle">Diagramas de flujo y</text><text x="443" y="150.5" text-anchor="middle">pseudocódigo</text></g><g class="nodo teoria" tabindex="0" role="link" data-destino="t3"><rect class="caja" x="330" y="196.0" width="226" height="58" rx="4"/><text x="443" y="215.5" text-anchor="middle">Programar: variables,</text><text x="443" y="230.5" text-anchor="middle">condicionales y bucles</text></g><g class="nodo teoria" tabindex="0" role="link" data-destino="t4"><rect class="caja" x="330" y="276.0" width="226" height="58" rx="4"/><text x="443" y="288.0" text-anchor="middle">La inteligencia</text><text x="443" y="303.0" text-anchor="middle">artificial como una</text><text x="443" y="318.0" text-anchor="middle">pieza más</text></g><g class="nodo teoria" tabindex="0" role="link" data-destino="t5"><rect class="caja" x="330" y="356.0" width="226" height="58" rx="4"/><text x="443" y="375.5" text-anchor="middle">Sensores, actuadores y</text><text x="443" y="390.5" text-anchor="middle">sistemas de control</text></g><g class="nodo teoria" tabindex="0" role="link" data-destino="t7"><rect class="caja" x="330" y="436.0" width="226" height="58" rx="4"/><text x="443" y="455.5" text-anchor="middle">La placa controladora:</text><text x="443" y="470.5" text-anchor="middle">Arduino</text></g><g class="nodo teoria" tabindex="0" role="link" data-destino="t8"><rect class="caja" x="330" y="516.0" width="226" height="58" rx="4"/><text x="443" y="528.0" text-anchor="middle">Un robot sencillo:</text><text x="443" y="543.0" text-anchor="middle">motores, servo y</text><text x="443" y="558.0" text-anchor="middle">ultrasonidos</text></g><g class="nodo teoria" tabindex="0" role="link" data-destino="t6"><rect class="caja" x="330" y="596.0" width="226" height="58" rx="4"/><text x="443" y="615.5" text-anchor="middle">El error forma parte del</text><text x="443" y="630.5" text-anchor="middle">trabajo</text></g><g class="nodo tarea" tabindex="0" role="link" data-destino="e1"><rect class="caja" x="642" y="266.0" width="240" height="66" rx="4"/><text class="cod" x="762" y="282.0" text-anchor="middle">CRITERIOS 5.1 · 5.2</text><text x="762" y="287.0" text-anchor="middle">Del algoritmo a la</text><text x="762" y="302.0" text-anchor="middle">aplicación con un módulo</text><text x="762" y="317.0" text-anchor="middle">de IA</text></g><g class="nodo tarea" tabindex="0" role="link" data-destino="e2"><rect class="caja" x="642" y="358.0" width="240" height="66" rx="4"/><text class="cod" x="762" y="374.0" text-anchor="middle">CRITERIO 5.3</text><text x="762" y="386.5" text-anchor="middle">Automatización de un</text><text x="762" y="401.5" text-anchor="middle">sistema con sensores</text></g></svg></div>
+  <ul class="mapa-lista"><li><a href="#t1" data-destino="t1"><span class="cod">TEORÍA</span>Algoritmos: pensar paso a paso</a></li><li><a href="#t2" data-destino="t2"><span class="cod">TEORÍA</span>Diagramas de flujo y pseudocódigo</a></li><li><a href="#t3" data-destino="t3"><span class="cod">TEORÍA</span>Programar: variables, condicionales y bucles</a></li><li><a href="#t4" data-destino="t4"><span class="cod">TEORÍA</span>La inteligencia artificial como una pieza más</a></li><li><a href="#t5" data-destino="t5"><span class="cod">TEORÍA</span>Sensores, actuadores y sistemas de control</a></li><li><a href="#t7" data-destino="t7"><span class="cod">TEORÍA</span>La placa controladora: Arduino</a></li><li><a href="#t8" data-destino="t8"><span class="cod">TEORÍA</span>Un robot sencillo: motores, servo y ultrasonidos</a></li><li><a href="#t6" data-destino="t6"><span class="cod">TEORÍA</span>El error forma parte del trabajo</a></li><li class="tarea"><a href="#e1" data-destino="e1"><span class="cod">EJERCICIO · CRITERIOS 5.1 · 5.2</span>Del algoritmo a la aplicación con un módulo de IA</a></li><li class="tarea"><a href="#e2" data-destino="e2"><span class="cod">EJERCICIO · CRITERIO 5.3</span>Automatización de un sistema con sensores</a></li></ul>
+</section></details>
+<section class="progreso" data-progreso-ud="3eso3">
+<strong>Tu progreso en esta unidad</strong>
+<div class="barra-p"><div class="relleno"></div></div>
+<span data-progreso-txt style="font-size:.88rem;color:var(--tinta-2)"></span>
+<p class="aviso">Las marcas se guardan solo en este navegador y en este dispositivo: no las ve el
+profesorado y no sustituyen a la entrega real. Si usas un ordenador compartido del aula, es normal que
+no aparezcan. <button type="button" class="bt" data-reset>Desmarcar todo</button></p>
+</section>
+<div class="bloque-titulo"><h2>Teoría</h2><span class="et">8 apartados</span><button type="button" class="bt" data-abrir-todo data-abierto="0" style="margin-left:auto">Desplegar todo</button></div>
+<details class="seccion" id="t1" open><summary><h3 class="sec-tit"><span class="num">1</span>Algoritmos: pensar paso a paso</h3><span class="flecha"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M9 5 l7 7 l-7 7"/></svg></span></summary><div class="cuerpo"><p>Un <a class="termino" href="glosario.html#algoritmo" title="Algoritmo: Secuencia ordenada y finita de pasos que resuelve un problema. Una receta de cocina es un algoritmo.">algoritmo</a> es una secuencia ordenada y finita de pasos que resuelve un
+problema. Tiene que cumplir tres condiciones: que cada paso sea <strong>preciso</strong> (sin
+ambigüedad), que el orden importe y que <strong>termine</strong>.</p>
+<p>La dificultad real es que nosotros damos por supuestas montones de cosas y una máquina no supone
+nada. Si escribes «unta la tostada con mantequilla», un robot no sabe si abrir el bote, con qué,
+cuánta, ni por qué cara de la tostada.</p>
+<p>Antes de programar conviene descomponer: partir un problema grande en trozos pequeños que sepas
+resolver por separado. Es la misma idea que el despiece de una pieza en el taller.</p><div class="caja caja-vida"><span class="et"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="var(--tinta-3)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 4 A7 7 0 1 0 11 18 A7 7 0 1 0 11 4 M16 16 L21 21"/></svg> En tu vida diaria</span><p>Las instrucciones de montaje de un mueble de IKEA son un algoritmo: pasos
+numerados, sin palabras ambiguas y con el orden fijado. Si te saltas el paso 4, el 9 no encaja. Un
+programa se comporta exactamente igual.</p></div><div class="caja caja-act"><span class="et"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="var(--ambar-txt)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6 h13 M8 12 h13 M8 18 h13 M3 6 h.01 M3 12 h.01 M3 18 h.01"/></svg> Actividad 1 · no evaluable</span><p>Elige un objeto sencillo (unas tijeras, una taza, una llave) y, <strong>sin decir cuál es</strong>,
+escribe en tu cuaderno las instrucciones para que otra persona lo dibuje. Cada instrucción tiene que poder ejecutarse sin saber qué se
+está dibujando. Intercambia el cuaderno con un compañero y dibuja lo que te dicta, sin adivinar el objeto y sin corregir nada.</p>
+<p>Después, quienes hayan conseguido que su compañero dibuje el objeto correcto dictan sus instrucciones al profesor, que las sigue
+<strong>al pie de la letra</strong> en la pizarra, sin deducir qué objeto es. Cuenta cuántas inferencias ha tenido que hacer el profesor:
+cada una es algo que dabas por supuesto y no escribiste.</p></div></div></details>
+<details class="seccion" id="t2"><summary><h3 class="sec-tit"><span class="num">2</span>Diagramas de flujo y pseudocódigo</h3><span class="flecha"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M9 5 l7 7 l-7 7"/></svg></span></summary><div class="cuerpo"><p>Un <a class="termino" href="glosario.html#diagrama-flujo" title="Diagrama de flujo: Representación gráfica de un algoritmo mediante símbolos normalizados unidos por flechas.">diagrama de flujo</a> dibuja el algoritmo con símbolos normalizados unidos por
+flechas. Su ventaja es que las decisiones y las repeticiones se ven de un vistazo, cosa que en un texto
+se pierde.</p>
+<p>Cuatro símbolos bastan para casi todo: el óvalo para inicio y fin, el rectángulo para un proceso, el
+rombo para una decisión (con dos salidas, sí y no) y el romboide para entrada o salida de datos.</p>
+<p>El <a class="termino" href="glosario.html#pseudocodigo" title="Pseudocódigo: Escritura de un algoritmo en lenguaje natural ordenado, sin las reglas estrictas de un lenguaje de programación.">pseudocódigo</a> es la alternativa escrita: el algoritmo en lenguaje normal pero ordenado y con
+sangrías. Se usa cuando el diagrama sería demasiado grande.</p><figure class="esquema"><div class="esquema-lienzo"><svg viewBox="0 0 800 372" role="img" aria-label="A la izquierda los cuatro símbolos básicos; a la derecha, un algoritmo real de control." xmlns="http://www.w3.org/2000/svg">
+<text x="140" y="30" text-anchor="middle" class="svg-lbl-b" fill="var(--verde-txt)">LOS SÍMBOLOS</text>
+<g stroke="var(--tinta)" stroke-width="2" fill="var(--papel-2)">
+<rect x="60" y="50" width="160" height="38" rx="19"/>
+<rect x="60" y="108" width="160" height="38"/>
+<path d="M 140 166 L 220 194 L 140 222 L 60 194 Z"/>
+<path d="M 78 242 h 160 l -18 38 h -160 z"/>
+</g>
+<text x="140" y="74" text-anchor="middle" class="svg-lbl">Inicio / Fin</text>
+<text x="140" y="132" text-anchor="middle" class="svg-lbl">Proceso</text>
+<text x="140" y="199" text-anchor="middle" class="svg-lbl">¿Decisión?</text>
+<text x="146" y="266" text-anchor="middle" class="svg-lbl">Entrada / Salida</text>
+<line x1="288" y1="15" x2="288" y2="350" stroke="var(--linea)" stroke-dasharray="6 4"/>
+<text x="552" y="30" text-anchor="middle" class="svg-lbl-b" fill="var(--verde-txt)">EJEMPLO: RIEGO AUTOMÁTICO DE UN ARROZAL</text>
+<g stroke="var(--tinta)" stroke-width="2" fill="var(--papel-2)">
+<rect x="477" y="46" width="150" height="34" rx="17"/>
+<path d="M 452 102 h 218 l -18 34 h -218 z"/>
+<path d="M 552 150 L 660 186 L 552 222 L 444 186 Z" fill="var(--verde-suave)"/>
+<rect x="316" y="240" width="128" height="36"/>
+<rect x="660" y="240" width="128" height="36"/>
+<rect x="477" y="300" width="150" height="34" rx="17"/>
+</g>
+<text x="552" y="68" text-anchor="middle" class="svg-lbl">INICIO</text>
+<text x="556" y="124" text-anchor="middle" class="svg-lbl">Leer sensor de humedad</text>
+<text x="552" y="182" text-anchor="middle" class="svg-lbl">¿Humedad</text>
+<text x="552" y="198" text-anchor="middle" class="svg-lbl">menor del 60 %?</text>
+<text x="380" y="263" text-anchor="middle" class="svg-lbl">Abrir válvula</text>
+<text x="724" y="263" text-anchor="middle" class="svg-lbl">Cerrar válvula</text>
+<text x="552" y="322" text-anchor="middle" class="svg-lbl">Esperar 10 min</text>
+<g stroke="var(--linea)" stroke-width="2" fill="none" marker-end="url(#df)">
+<line x1="552" y1="80" x2="552" y2="98"/>
+<line x1="552" y1="136" x2="552" y2="146"/>
+<path d="M 444 186 H 380 V 236"/>
+<path d="M 660 186 H 724 V 236"/>
+<path d="M 380 276 V 317 H 473"/>
+<path d="M 724 276 V 317 H 631"/>
+<path d="M 552 334 V 356 H 306 V 119 H 448" stroke-dasharray="5 4"/>
+</g>
+<text x="398" y="178" class="svg-lbl-b" fill="var(--verde-txt)">Sí</text>
+<text x="676" y="178" class="svg-lbl-b" fill="var(--ambar-txt)">No</text>
+<defs><marker id="df" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="var(--linea)"/></marker></defs>
+</svg></div><figcaption>A la izquierda los cuatro símbolos básicos; a la derecha, un algoritmo real de control.</figcaption><details class="desc-esq"><summary>Descripción del esquema en texto</summary><p>A la izquierda, los cuatro símbolos básicos: un óvalo para inicio y fin, un rectángulo para un proceso, un rombo para una decisión y un romboide para entrada o salida de datos. A la derecha, un algoritmo completo de riego automático de un arrozal. Empieza en un óvalo de inicio. Baja a un romboide que lee el sensor de humedad. De ahí pasa a un rombo que pregunta si la humedad es menor del 60 por ciento. Si la respuesta es sí, el camino va hacia la izquierda a un rectángulo que abre la válvula; si es no, va hacia la derecha a otro que la cierra. Ambos caminos se juntan abajo en un óvalo que espera diez minutos, y desde ahí una línea discontinua vuelve arriba, al paso de leer el sensor, para repetir el ciclo indefinidamente.</p></details></figure><div class="caja caja-coria"><span class="et"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="var(--verde-txt)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6 l6 -3 l6 3 l6 -3 v15 l-6 3 l-6 -3 l-6 3 z M9 3 v15 M15 6 v15"/></svg> Aquí, en Coria del Río</span><p>El arroz de las marismas del Guadalquivir necesita que las parcelas mantengan una
+lámina de agua constante. Automatizar eso es un algoritmo de manual: leer el nivel, comparar con el
+valor deseado, abrir o cerrar la compuerta y volver a empezar. El diagrama de al lado es exactamente
+ese sistema. En Isla Mayor y La Puebla del Río, buena parte del riego se gestiona ya con lógicas de
+este tipo.</p></div><div class="caja caja-act"><span class="et"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="var(--ambar-txt)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6 h13 M8 12 h13 M8 18 h13 M3 6 h.01 M3 12 h.01 M3 18 h.01"/></svg> Actividad 2 · no evaluable</span><p>Dibuja el diagrama de flujo del funcionamiento de un
+torniquete de metro: lee la tarjeta, comprueba el saldo, abre o muestra un aviso. Incluye qué pasa si
+el saldo es insuficiente.</p></div><div class="caja caja-act caja-din"><span class="et"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="var(--ambar-txt)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6 h13 M8 12 h13 M8 18 h13 M3 6 h.01 M3 12 h.01 M3 18 h.01"/></svg> Dinámica 1 · en clase · no evaluable</span><p class="din-tit">El ordenador soy yo</p><p>Cada equipo de cuatro dibuja el <strong>diagrama de flujo de una tarea cotidiana</strong> (decidir qué
+desayunar según el tiempo que hay, cruzar un semáforo…). Después, una persona de otro equipo hace de ordenador y
+<strong>ejecuta el diagrama al pie de la letra</strong>, sin interpretar ni improvisar.</p>
+<p>Cuando el «ordenador» llega a un rombo, el equipo autor responde sí o no, como si fuera el mundo exterior. Si el
+diagrama no dice qué hacer, el ordenador se queda parado.</p><p class="din-meta"><strong>Duración:</strong> 20 minutos · <strong>Material:</strong> folios y rotuladores</p><p class="din-corr"><strong>Cómo se corrige en clase:</strong> Cada vez que el «ordenador» se bloquea o hace algo absurdo, el equipo autor señala en la pizarra el símbolo que falla. Se clasifican los fallos entre todos: falta una salida del rombo, falta el final, el bucle no termina…</p></div></div></details>
+<details class="seccion" id="t3"><summary><h3 class="sec-tit"><span class="num">3</span>Programar: variables, condicionales y bucles</h3><span class="flecha"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M9 5 l7 7 l-7 7"/></svg></span></summary><div class="cuerpo"><p>Con tres herramientas se puede programar prácticamente cualquier cosa.</p>
+<p>Una <a class="termino" href="glosario.html#variable-prog" title="Variable (programación): Espacio con nombre donde el programa guarda un dato que puede cambiar durante la ejecución.">variable (programación)</a> es una caja con nombre donde se guarda un dato que puede cambiar:
+<code>puntuacion</code>, <code>temperatura</code>, <code>intentos</code>. Ponerle un nombre que se
+entienda es la diferencia entre un programa que puedes arreglar dentro de un mes y uno que no.</p>
+<p>Un <a class="termino" href="glosario.html#condicional" title="Condicional: Instrucción que hace que el programa elija entre dos caminos según se cumpla o no una condición.">condicional</a> elige entre caminos: <em>si</em> se cumple algo, haz esto; <em>si no</em>, haz
+aquello. Es el rombo del diagrama de flujo.</p>
+<p>Un <a class="termino" href="glosario.html#bucle" title="Bucle: Instrucción que repite un bloque de código un número de veces o mientras se cumpla una condición.">bucle</a> repite. Los hay de dos tipos: repetir un número fijo de veces, o repetir
+<em>mientras</em> se cumpla una condición. El segundo es potente y peligroso: si la condición nunca deja
+de cumplirse, el programa se queda dando vueltas para siempre.</p>
+<h4>Comparar y combinar condiciones</h4>
+<p>Las condiciones se escriben con <strong>operadores de comparación</strong>: igual (=), distinto (≠),
+mayor (&gt;), menor (&lt;), mayor o igual (≥) y menor o igual (≤). El resultado siempre es verdadero
+o falso.</p>
+<p>Para unir varias condiciones están los <strong>operadores lógicos</strong>:</p>
+<ul>
+<li><strong>y</strong>: verdadero solo si se cumplen las dos. «Si hace calor <em>y</em> la ventana está
+cerrada, enciende el ventilador».</li>
+<li><strong>o</strong>: verdadero si se cumple al menos una. «Si pulsan el botón <em>o</em> detecta
+movimiento, enciende la luz».</li>
+<li><strong>no</strong>: invierte el resultado. «Si <em>no</em> hay luz, enciende la farola».</li>
+</ul>
+<h4>Bloques o texto</h4>
+<p>En clase programamos con bloques: cada instrucción es una pieza que encaja con otras, así que es
+imposible cometer errores de escritura y te concentras en la lógica. Los lenguajes de texto, como el
+que usa Arduino por dentro, hacen exactamente lo mismo escrito con palabras y signos: más rápido de
+escribir cuando el programa crece, pero un punto y coma olvidado basta para que no funcione. La lógica
+—variables, condiciones, bucles— es la misma en los dos; por eso lo que aprendes con bloques te sirve
+después con texto.</p>
+<h4>Programas para el móvil</h4>
+<p>Con entornos de bloques como MIT App Inventor puedes crear aplicaciones para el móvil. Funcionan
+por <strong>eventos</strong>: el programa no se ejecuta de arriba abajo, sino que espera a que pase algo
+(pulsar un botón, agitar el móvil, recibir un dato) y entonces ejecuta el bloque asociado. El móvil
+aporta además sus propios sensores: acelerómetro, GPS, micrófono y cámara.</p><div class="caja caja-vida"><span class="et"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="var(--tinta-3)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 4 A7 7 0 1 0 11 18 A7 7 0 1 0 11 4 M16 16 L21 21"/></svg> En tu vida diaria</span><p>El microondas es un programa entero: una variable (el tiempo), un bucle (cuenta
+atrás mientras quede tiempo) y un condicional (si abres la puerta, para). Y cuando termina, una
+salida: el pitido.</p></div><div class="caja caja-act"><span class="et"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="var(--ambar-txt)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6 h13 M8 12 h13 M8 18 h13 M3 6 h.01 M3 12 h.01 M3 18 h.01"/></svg> Actividad 3 · no evaluable</span><p>Programa un juego de adivinar un número del 1 al 100. El
+programa debe decir «más alto» o «más bajo», contar los intentos y terminar cuando se acierte. Después
+piensa: ¿cuál es el número máximo de intentos que necesitarías si eligieras siempre la mitad del
+intervalo?</p></div><div class="caja caja-act caja-din"><span class="et"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="var(--ambar-txt)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6 h13 M8 12 h13 M8 18 h13 M3 6 h.01 M3 12 h.01 M3 18 h.01"/></svg> Dinámica 2 · en clase · no evaluable</span><p class="din-tit">El robot de la cuadrícula</p><p>Equipos de tres. Hay que llevar a un «robot» hasta un tesoro esquivando tres obstáculos. Solo podéis usar
+estas órdenes: <code>avanzar</code>, <code>girar a la izquierda</code>, <code>girar a la derecha</code>,
+<code>repetir N veces</code> y <code>si hay obstáculo delante</code>.</p>
+<p>Una persona escribe el programa, otra lo ejecuta en la cuadrícula como si fuera el robot y la tercera observa y
+cuenta las líneas. El reto es llegar con el <strong>programa más corto</strong>.</p><p class="din-meta"><strong>Duración:</strong> 20 minutos · <strong>Material:</strong> una cuadrícula de 6 × 6 dibujada en el suelo o en un folio</p><p class="din-corr"><strong>Cómo se corrige en clase:</strong> Se ejecuta en directo el programa de cada equipo sobre la cuadrícula del suelo. Se cuentan las líneas y se comparan las soluciones con bucle y sin él. Se anotan los errores típicos, por ejemplo girar antes de tiempo.</p></div></div></details>
+<details class="seccion" id="t4"><summary><h3 class="sec-tit"><span class="num">4</span>La inteligencia artificial como una pieza más</h3><span class="flecha"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M9 5 l7 7 l-7 7"/></svg></span></summary><div class="cuerpo"><p>La <a class="termino" href="glosario.html#ia" title="Inteligencia artificial: Conjunto de técnicas que permiten a un programa realizar tareas que asociamos a la inteligencia humana, como reconocer imágenes o generar texto.">inteligencia artificial</a> no es magia ni un cerebro. Es un programa que ha aprendido a partir de
+muchos ejemplos; a eso se le llama <a class="termino" href="glosario.html#modelo-entrenado" title="Modelo entrenado: Programa de IA que ha aprendido a partir de muchos ejemplos. Lo que aprende depende por completo de los ejemplos que se le dieron.">modelo entrenado</a>. Si le enseñas diez mil fotos etiquetadas de
+cangrejos, aprenderá a reconocer un cangrejo. No sabe qué es un cangrejo: sabe qué patrones de píxeles
+aparecían en las fotos que le dijiste que lo eran.</p>
+<p>De ahí sale su mayor limitación, el <a class="termino" href="glosario.html#sesgo-algoritmico" title="Sesgo algorítmico: Error sistemático de un sistema de IA que perjudica a un grupo de personas porque los datos de entrenamiento estaban desequilibrados.">sesgo algorítmico</a>: el modelo hereda los desequilibrios de
+sus datos. Si todas las fotos de entrenamiento se tomaron con buena luz, fallará de noche. Y si un
+sistema que decide sobre personas se entrena con datos de un solo tipo de persona, perjudicará al
+resto.</p>
+<p>En tus proyectos la IA es un bloque más: le pasas una entrada (una imagen, una frase, un sonido) y te
+devuelve una salida (una clasificación, un texto). Tú sigues siendo responsable de lo que el programa
+haga con esa respuesta.</p><div class="caja caja-coria"><span class="et"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="var(--verde-txt)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6 l6 -3 l6 3 l6 -3 v15 l-6 3 l-6 -3 l-6 3 z M9 3 v15 M15 6 v15"/></svg> Aquí, en Coria del Río</span><p>En los arrozales y los caños del Guadalquivir, el cangrejo rojo americano es una
+<a class="termino" href="glosario.html#especie-invasora" title="Especie invasora: Especie introducida fuera de su área natural que se expande y desplaza a las especies autóctonas.">especie invasora</a> desde su introducción en los años setenta, y hoy sostiene una industria
+importante en Isla Mayor. Un clasificador de imágenes entrenado para distinguir cangrejo rojo de
+especies autóctonas es un ejemplo real de IA útil y cercana. Y también un buen banco de pruebas para el
+sesgo: si lo entrenas solo con fotos de ejemplares adultos, fallará con los pequeños.</p></div><div class="caja caja-act"><span class="et"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="var(--ambar-txt)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6 h13 M8 12 h13 M8 18 h13 M3 6 h.01 M3 12 h.01 M3 18 h.01"/></svg> Actividad 4 · no evaluable</span><p>Entrena un clasificador de imágenes con dos categorías usando
+una herramienta de entrenamiento en el navegador. Usa solo 10 fotos de cada una y prueba su acierto.
+Después súbelas a 50 y vuelve a probar. Anota qué cambia y qué tipo de fotos sigue fallando.</p></div><div class="caja caja-act caja-din"><span class="et"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="var(--ambar-txt)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6 h13 M8 12 h13 M8 18 h13 M3 6 h.01 M3 12 h.01 M3 18 h.01"/></svg> Dinámica 3 · en clase · no evaluable</span><p class="din-tit">Entrena a tu compañero</p><p>Equipos de tres: dos <strong>entrenadores</strong> y un <strong>modelo</strong>. Los entrenadores
+inventan dos tipos de criatura alienígena, los «zumbos» y los «plofs», con los rasgos que quieran, y dibujan diez
+ejemplos etiquetados <strong>sin explicar la regla</strong>.</p>
+<p>El modelo los mira un minuto y después clasifica seis dibujos nuevos que le enseñan sin etiqueta. En la segunda ronda
+los entrenadores repiten, pero los diez «zumbos» son todos del mismo color y del mismo tamaño.</p><p class="din-meta"><strong>Duración:</strong> 20 minutos · <strong>Material:</strong> folios para dibujar criaturas inventadas</p><p class="din-corr"><strong>Cómo se corrige en clase:</strong> Se cuenta el acierto de cada ronda. Cada equipo explica qué rasgo creyó aprender el modelo, que a veces no era el que importaba, y se relaciona con el sesgo del apartado: un conjunto de ejemplos poco variado produce un modelo que falla con lo diferente.</p></div></div></details>
+<details class="seccion" id="t5"><summary><h3 class="sec-tit"><span class="num">5</span>Sensores, actuadores y sistemas de control</h3><span class="flecha"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M9 5 l7 7 l-7 7"/></svg></span></summary><div class="cuerpo"><p>Hasta ahora el programa vivía dentro de la pantalla. Un <a class="termino" href="glosario.html#sistema-control" title="Sistema de control: Conjunto formado por sensores, un controlador y actuadores que hace que una máquina funcione sola.">sistema de control</a> lo
+saca al mundo real con tres piezas: <a class="termino" href="glosario.html#sensor" title="Sensor: Componente que capta una magnitud del entorno (luz, temperatura, distancia, humedad) y la convierte en una señal eléctrica.">sensor</a>es que miden, un <a class="termino" href="glosario.html#microcontrolador" title="Microcontrolador: Ordenador diminuto dentro de un único chip, que ejecuta el programa de un robot o de un electrodoméstico.">microcontrolador</a> que decide y
+<a class="termino" href="glosario.html#actuador" title="Actuador: Componente que actúa sobre el entorno: un motor, una bombilla, una electroválvula, un altavoz.">actuador</a>es que actúan.</p>
+<p>La distinción clave es entre lazo abierto y <a class="termino" href="glosario.html#lazo-cerrado" title="Lazo cerrado: Sistema de control que mide el resultado de su propia acción y se corrige. El termostato de una casa funciona así.">lazo cerrado</a>. Un sistema de lazo abierto actúa a
+ciegas: una lavadora que centrifuga cinco minutos los centrifuga llena o vacía. Uno de lazo cerrado
+mide el resultado de su propia acción y se corrige, como el termostato del aire acondicionado del
+aula.</p>
+<p>Casi todo lo interesante en automatización es de lazo cerrado, y todo sistema de lazo cerrado
+necesita realimentación: el camino de vuelta desde el actuador hasta el sensor.</p>
+<p>El último paso es conectar el sistema a internet, como los objetos del <a class="termino" href="glosario.html#iot" title="Internet de las cosas: Conjunto de objetos cotidianos con sensores y conexión a la red, capaces de enviar datos y recibir órdenes a distancia.">internet de las cosas</a>. Las placas del
+aula no llevan wifi: el Arduino envía sus lecturas por USB al ordenador, que hace de pasarela y las sube
+a una hoja o a un panel en la nube, desde donde también se pueden mandar órdenes. Un sistema conectado
+bien diseñado sigue funcionando si se corta la red: decide en la placa, y la conexión sirve para
+registrar y avisar.</p><figure class="esquema"><div class="esquema-lienzo"><svg viewBox="0 0 800 310" role="img" aria-label="Todo sistema automático se reduce a este esquema, desde un termostato hasta un robot." xmlns="http://www.w3.org/2000/svg">
+<g class="svg-caja">
+<rect x="40" y="90" width="150" height="80" rx="4" fill="var(--verde-suave)" stroke="var(--verde)" stroke-width="2.5"/>
+<rect x="315" y="90" width="170" height="80" rx="4" fill="var(--papel-2)" stroke="var(--tinta)" stroke-width="2.5"/>
+<rect x="596" y="90" width="178" height="80" rx="4" fill="var(--ambar-suave)" stroke="var(--ambar)" stroke-width="2.5"/>
+</g>
+<text x="115" y="124" text-anchor="middle" class="svg-lbl-b">SENSOR</text>
+<text x="115" y="146" text-anchor="middle" class="svg-lbl">mide el entorno</text>
+<text x="400" y="118" text-anchor="middle" class="svg-lbl-b">CONTROLADOR</text>
+<text x="400" y="140" text-anchor="middle" class="svg-lbl">decide según</text>
+<text x="400" y="157" text-anchor="middle" class="svg-lbl">el programa</text>
+<text x="685" y="124" text-anchor="middle" class="svg-lbl-b">ACTUADOR</text>
+<text x="685" y="146" text-anchor="middle" class="svg-lbl">actúa sobre el entorno</text>
+<g stroke="var(--linea)" stroke-width="2.5" marker-end="url(#sc)">
+<line x1="192" y1="130" x2="308" y2="130"/><line x1="487" y1="130" x2="589" y2="130"/>
+</g>
+<text x="250" y="118" text-anchor="middle" class="svg-lbl">señal</text>
+<text x="538" y="118" text-anchor="middle" class="svg-lbl">orden</text>
+<path d="M 685 175 v 55 H 115 v -52" fill="none" stroke="var(--verde)" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#sc2)"/>
+<text x="400" y="252" text-anchor="middle" class="svg-lbl-b" fill="var(--verde-txt)">REALIMENTACIÓN: el sensor vuelve a medir el efecto de la acción</text>
+<text x="400" y="278" text-anchor="middle" class="svg-lbl">Con este camino de vuelta, el sistema es de lazo cerrado y se corrige solo.</text>
+<text x="400" y="298" text-anchor="middle" class="svg-lbl">Sin él, sería de lazo abierto: actuaría a ciegas.</text>
+<text x="400" y="48" text-anchor="middle" class="svg-lbl-b">Ejemplo: aire acondicionado del aula</text>
+<text x="400" y="68" text-anchor="middle" class="svg-lbl">termómetro → placa de control → compresor</text>
+<defs>
+<marker id="sc" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="var(--linea)"/></marker>
+<marker id="sc2" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="var(--verde)"/></marker>
+</defs>
+</svg></div><figcaption>Todo sistema automático se reduce a este esquema, desde un termostato hasta un robot.</figcaption><details class="desc-esq"><summary>Descripción del esquema en texto</summary><p>Tres bloques en fila unidos por flechas. El primero, a la izquierda, es el sensor, que mide el entorno. Una flecha etiquetada «señal» lo une al segundo bloque, el controlador, que decide según el programa. Otra flecha etiquetada «orden» lleva al tercer bloque, el actuador, que actúa sobre el entorno. Desde el actuador sale una flecha discontinua que recorre toda la parte inferior y vuelve hasta el sensor: es la realimentación, el camino de vuelta por el que el sensor mide el efecto de la acción. Con ese camino de vuelta el sistema es de lazo cerrado y se corrige solo; sin él sería de lazo abierto y actuaría a ciegas. El ejemplo que acompaña al esquema es el aire acondicionado del aula: termómetro, placa de control y compresor.</p></details></figure><div class="caja caja-vida"><span class="et"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="var(--tinta-3)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 4 A7 7 0 1 0 11 18 A7 7 0 1 0 11 4 M16 16 L21 21"/></svg> En tu vida diaria</span><p>El grifo automático del baño es lazo abierto: detecta la mano y suelta agua un
+tiempo fijo. El horno de casa es lazo cerrado: mide la temperatura y enciende o apaga la resistencia
+para mantener los 180 °C. Por eso el horno acierta y el grifo a veces te deja con jabón.</p></div><div class="caja caja-act"><span class="et"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="var(--ambar-txt)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6 h13 M8 12 h13 M8 18 h13 M3 6 h.01 M3 12 h.01 M3 18 h.01"/></svg> Actividad 5 · no evaluable</span><p>Identifica en el instituto tres sistemas automáticos. Para cada
+uno, di cuál es el sensor, cuál el actuador y si es de lazo abierto o cerrado. Justifica la
+respuesta.</p></div><div class="caja caja-act caja-din"><span class="et"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="var(--ambar-txt)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6 h13 M8 12 h13 M8 18 h13 M3 6 h.01 M3 12 h.01 M3 18 h.01"/></svg> Dinámica 4 · en clase · no evaluable</span><p class="din-tit">De lazo abierto a lazo cerrado</p><p>Por parejas. Una persona camina con los ojos cerrados hacia una marca a seis metros, siempre
+<strong>acompañada de cerca</strong> por su pareja para evitar cualquier choque. Se hacen dos rondas:</p>
+<ol>
+<li>La pareja da una sola orden al principio («camina ocho pasos») y no puede decir nada más.</li>
+<li>La pareja va diciendo «más», «menos» o «para» después de cada paso.</li>
+</ol>
+<p>Se mide a cuántos centímetros de la marca se queda quien camina en cada ronda.</p><p class="din-meta"><strong>Duración:</strong> 15 minutos · <strong>Material:</strong> una zona despejada de obstáculos, una cinta métrica o marcas en el suelo</p><p class="din-corr"><strong>Cómo se corrige en clase:</strong> Se anotan las distancias en la pizarra. Cada pareja dibuja el esquema del sistema de control de cada ronda, indicando quién es el sensor, quién el controlador y quién el actuador, y dice cuál de las dos es de lazo cerrado y por qué.</p></div></div></details>
+<details class="seccion" id="t7"><summary><h3 class="sec-tit"><span class="num">6</span>La placa controladora: Arduino</h3><span class="flecha"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M9 5 l7 7 l-7 7"/></svg></span></summary><div class="cuerpo"><p>Un <a class="termino" href="glosario.html#microcontrolador" title="Microcontrolador: Ordenador diminuto dentro de un único chip, que ejecuta el programa de un robot o de un electrodoméstico.">microcontrolador</a> es un ordenador diminuto en un solo chip, pensado para controlar cosas.
+La placa Arduino lo monta junto a todo lo necesario para conectarle sensores y actuadores con cables.
+Estas son sus partes clave:</p>
+<ul>
+<li><strong>Pines digitales (0 a 13)</strong>: solo entienden dos estados, encendido (5 V, «alto», 1) o
+apagado (0 V, «bajo», 0). Cada uno se configura como <em>entrada</em>, para leer un pulsador, o como
+<em>salida</em>, para encender un LED. Los pines 0 y 1 se reservan para la comunicación con el
+ordenador.</li>
+<li><strong>Pines analógicos (A0 a A5)</strong>: leen una tensión entre 0 y 5 V y la convierten en un
+número de 0 a 1023. Ahí se conectan sensores que dan valores graduales, como una LDR o un
+potenciómetro.</li>
+<li><strong>Pines marcados con ~</strong> (3, 5, 6, 9, 10 y 11): pueden dar una salida «a medias», con
+valores de 0 a 255, para regular el brillo de un LED o la velocidad de un motor.</li>
+<li><strong>Alimentación</strong>: pines de 5 V, 3,3 V y GND (el negativo, común a todo el circuito).</li>
+</ul>
+<p>Todo programa de Arduino tiene dos partes. <strong>Al iniciar</strong> (setup) se ejecuta una sola vez
+y sirve para preparar: qué pines son entradas y cuáles salidas. <strong>Repetir siempre</strong> (loop)
+se ejecuta una y otra vez mientras la placa tenga corriente: ahí va el bucle de leer sensores, decidir
+y actuar.</p><div class="caja caja-seg"><span class="et"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="var(--rojo)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 l8 3 v6 c0 5 -4 8 -8 9 c-4 -1 -8 -4 -8 -9 V6 z"/></svg> Atención</span><p>Un pin de Arduino solo puede dar unos 20 mA de forma segura (40 mA como máximo absoluto).
+Basta para un LED con su resistencia, pero no para un motor: conectado directamente, el motor pide
+mucha más corriente y puede estropear la placa. Desconecta siempre el USB antes de cambiar
+conexiones.</p></div><div class="caja caja-act"><span class="et"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="var(--ambar-txt)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6 h13 M8 12 h13 M8 18 h13 M3 6 h.01 M3 12 h.01 M3 18 h.01"/></svg> Actividad 6 · no evaluable</span><p>En el simulador o con la placa del taller: (a) conecta un LED con su resistencia
+de 220 Ω al pin 13 y prográmalo para que parpadee una vez por segundo; (b) añade un pulsador en el pin 2
+y cambia el programa para que el LED solo se encienda mientras lo pulsas; (c) explica qué parte del
+programa has puesto en «al iniciar» y cuál en «repetir siempre», y por qué.</p></div></div></details>
+<details class="seccion" id="t8"><summary><h3 class="sec-tit"><span class="num">7</span>Un robot sencillo: motores, servo y ultrasonidos</h3><span class="flecha"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M9 5 l7 7 l-7 7"/></svg></span></summary><div class="cuerpo"><p>Un robot sencillo es un sistema de control con ruedas: sensores que perciben el entorno, la placa
+que decide y motores que actúan. Tres componentes bastan para el primero:</p>
+<ul>
+<li><strong>Motor de corriente continua</strong>: gira mientras recibe corriente, y si se invierte la
+polaridad gira al revés. Como pide más corriente de la que da un pin, se conecta a través de un
+<strong>controlador de motores</strong> (un circuito intermedio que recibe la orden de la placa y
+entrega la potencia de las pilas). Con dos motores, uno por rueda, el robot avanza, retrocede y gira
+haciendo que cada rueda vaya en un sentido.</li>
+<li><strong>Servomotor</strong>: no da vueltas sin fin; se coloca en el ángulo que le indicas, entre 0° y
+180°. Sirve para una barrera, una pinza o para orientar un sensor.</li>
+<li><strong>Sensor de ultrasonidos</strong>: emite un pitido que no oímos y mide cuánto tarda el eco en
+volver. Como el sonido recorre unos 343 metros por segundo, de ese tiempo se deduce la distancia al
+obstáculo.</li>
+</ul>
+<p>Con esas piezas, el programa típico de un robot que esquiva obstáculos es un bucle: mide la
+distancia; si es mayor de 20 cm, avanza; si no, para, gira un poco y vuelve a medir.</p><div class="caja caja-formula"><span class="et">Fórmula</span><p class="f">distancia = velocidad del sonido × tiempo del eco ÷ 2</p><p class="n">El ÷ 2 es porque el sonido va y vuelve. Si el eco tarda 0,00116 s: 343 × 0,00116 ÷ 2 ≈ 0,199 m ≈ 20 cm.</p></div><div class="caja caja-act"><span class="et"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="var(--ambar-txt)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6 h13 M8 12 h13 M8 18 h13 M3 6 h.01 M3 12 h.01 M3 18 h.01"/></svg> Actividad 7 · no evaluable</span><p>Diseña el diagrama de flujo de un robot que avanza mientras no haya obstáculo a
+menos de 20 cm y, cuando lo detecta, retrocede medio segundo y gira a la derecha. Después móntalo en el
+simulador (o con el kit del taller) y prueba qué ocurre con un obstáculo a 10, 20 y 30 cm. Calcula la
+distancia si el eco tarda 1.160 microsegundos en volver.</p></div></div></details>
+<details class="seccion" id="t6"><summary><h3 class="sec-tit"><span class="num">8</span>El error forma parte del trabajo</h3><span class="flecha"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M9 5 l7 7 l-7 7"/></svg></span></summary><div class="cuerpo"><p>Ningún programa sale bien a la primera. La <a class="termino" href="glosario.html#depuracion" title="Depuración: Proceso de buscar y corregir errores en un programa. En inglés, debugging.">depuración</a> —encontrar y corregir
+errores— no es lo que haces cuando fallas: es una parte central de programar, y los profesionales le
+dedican más tiempo que a escribir.</p>
+<p>Un método que funciona:</p>
+<ol>
+<li>Reproduce el error de forma fiable. Un fallo que aparece «a veces» es un fallo que aún no
+entiendes.</li>
+<li>Reduce el problema: quita todo lo que no sea imprescindible hasta quedarte con el trozo mínimo que
+falla.</li>
+<li>Comprueba tus suposiciones con mensajes que muestren el valor de las variables. Casi siempre el
+error está en algo que dabas por hecho.</li>
+<li>Cambia una sola cosa cada vez. Si cambias tres y funciona, no sabrás por qué.</li>
+</ol>
+<p>Eso último te sonará: es exactamente la regla del método científico de la UD1.</p><div class="caja caja-vida"><span class="et"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="var(--tinta-3)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 4 A7 7 0 1 0 11 18 A7 7 0 1 0 11 4 M16 16 L21 21"/></svg> En tu vida diaria</span><p>Cuando el wifi no va, no cambias el router, el cable y el móvil a la vez: vas
+probando de uno en uno. Depurar es eso mismo aplicado al código.</p></div><div class="caja caja-act caja-din"><span class="et"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="var(--ambar-txt)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6 h13 M8 12 h13 M8 18 h13 M3 6 h.01 M3 12 h.01 M3 18 h.01"/></svg> Dinámica 5 · en clase · no evaluable</span><p class="din-tit">Sabotaje amistoso</p><p>Por parejas. Cada persona escribe en pseudocódigo un programa de unas ocho líneas que haga algo sencillo
+(la media de tres notas, decir si un número es par…). Después <strong>intercambiáis los folios</strong> y cada una introduce
+un único error en el programa de la otra sin decirle cuál.</p>
+<p>Quien recibe su programa estropeado debe encontrar el error aplicando el método del apartado: reproducir, reducir,
+comprobar y cambiar una sola cosa cada vez. Se cronometra.</p><p class="din-meta"><strong>Duración:</strong> 20 minutos · <strong>Material:</strong> folios</p><p class="din-corr"><strong>Cómo se corrige en clase:</strong> Cada pareja nombra el error sembrado y cómo se localizó. En la pizarra se agrupan por tipo (de orden, de condición, de valor, de repetición) y se comenta cuál fue el más difícil de encontrar y por qué.</p></div></div></details>
+<div class="bloque-titulo" id="leer-razonar"><h2>Leer y razonar</h2><span class="et">plan de lectura y razonamiento matemático · sin nota · fuera de las sesiones de la unidad</span></div>
+<section class="plan plan-lee" id="lectura" data-tarea="lectura">
+<span class="et"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="var(--tinta)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4 h7 a2 2 0 0 1 2 2 v14 a2 2 0 0 0 -2 -2 H4 z M20 4 h-7 a2 2 0 0 0 -2 2 v14 a2 2 0 0 1 2 -2 h7 z"/></svg> Plan de lectura · lectura planificada · sin nota</span>
+<h3>Cómo aprende una máquina a separar papel y plástico</h3>
+<p class="plan-meta">Texto mixto: artículo explicativo (continuo) y tabla de resultados de pruebas (discontinuo) · se apoya en el <a href="#t4">apartado 4 · La inteligencia artificial como una pieza más</a></p>
+<p class="plan-meta"><strong>Cómo se trabaja:</strong> individual, en pareja o en grupo, como indique el profesorado.</p>
+<p class="plan-para"><strong>Para qué:</strong> Entender por qué un módulo de IA acierta o falla, antes de meter uno en tu aplicación.</p>
+<div class="plan-paso"><span class="mom">1 · Antes</span><p><strong>Antes de leer.</strong> Imagina que enseñas a un niño pequeño a distinguir papel de plástico solo con
+fotos. ¿Cuántas fotos le enseñarías? ¿Qué fotos le confundirían? Apunta dos ideas.</p></div>
+<div class="plan-texto"><h4>Cómo aprende una máquina a separar papel y plástico</h4>
+<p>Un clasificador de imágenes no «sabe» qué es el papel. Aprende a partir de <strong>ejemplos</strong>: se le enseñan
+muchas fotos etiquetadas («esto es papel», «esto es plástico») y el programa busca patrones de color, brillo y forma
+que separen un grupo del otro. A esa fase se le llama <strong>entrenamiento</strong>.</p>
+<p>Después hay que <strong>probarlo</strong> con fotos que no ha visto nunca. Solo así se sabe si ha aprendido lo que
+queríamos o algo distinto. Si todas las fotos de papel se hicieron sobre una mesa de madera y las de plástico sobre
+una mesa blanca, el modelo puede acabar fijándose en la mesa y no en el residuo.</p>
+<p>Un equipo de clase entrenó un modelo con 30 fotos de cada tipo y lo probó con 40 objetos nuevos. Estos fueron
+sus resultados (caso inventado):</p>
+<div class="ficha-amb" role="group" aria-label="Resultados de las pruebas del clasificador">
+<table><caption class="solo-lector">Resultados de las pruebas</caption>
+<thead><tr><th>Objeto real</th><th>Dijo «papel»</th><th>Dijo «plástico»</th><th>Total</th></tr></thead><tbody>
+<tr><td>Papel</td><td>18</td><td>2</td><td>20</td></tr>
+<tr><td>Plástico</td><td>8</td><td>12</td><td>20</td></tr>
+</tbody></table>
+<ul class="fa-datos"><li>Fallos con plástico: casi todos bolsas arrugadas y envases mates.</li>
+<li>Fallos con papel: dos folios plastificados.</li></ul>
+</div>
+<p>El modelo no es «tonto»: hace exactamente lo que le enseñaron. Los fallos dicen qué faltaba en los ejemplos.
+Por eso un programa que usa IA necesita siempre un plan para cuando se equivoca.</p></div>
+<div class="plan-paso"><span class="mom">2 · Durante</span><p><strong>Mientras lees.</strong> Lee el texto en voz alta. Si trabajáis en pareja o en grupo, un párrafo
+cada uno por turnos; si lo haces solo, primero en silencio y después un párrafo en voz alta.</p>
+<p>Después, rodea las palabras <em>entrenamiento</em>, <em>ejemplos</em> y <em>probar</em> y escribe al margen qué
+significan con tus palabras. En la tabla, marca las casillas donde el modelo se equivocó.</p></div>
+<div class="plan-paso"><span class="mom">3 · Después</span><p><strong>Responde en el cuaderno (no hace falta copiar la pregunta).</strong></p>
+<ol class="plan-preg"><li><span class="tp">Literal</span> ¿Con cuántas fotos se entrenó el modelo y con cuántos objetos se probó?</li><li><span class="tp">Literal</span> ¿Cuántos objetos de plástico clasificó mal?</li><li><span class="tp">Inferencial</span> ¿Por qué crees que fallaba con las bolsas arrugadas y los envases mates?</li><li><span class="tp">Inferencial</span> Según el ejemplo de las mesas, ¿qué puede aprender un modelo que no queríamos que aprendiera?</li><li><span class="tp">Crítica</span> Si este modelo se usara en una planta de reciclaje real, ¿quién sería responsable de los errores: el programa, quien lo entrenó o quien decidió usarlo? Justifica tu respuesta.</li></ol><p><strong>Después de leer: escribe y dilo.</strong> Escribe tres reglas para hacer mejores fotos de
+entrenamiento. Se leen en voz alta y la clase hace una lista común para usarla en el ejercicio de la aplicación con IA.</p></div>
+<p class="plan-con">Las reglas sirven para entrenar el módulo de IA de tu aplicación y justificar sus límites (criterio 5.2).</p>
+</section>
+<section class="plan plan-num" id="razonamiento" data-tarea="razonamiento">
+<span class="et"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="var(--tinta)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3 h12 v18 H6 z M9 6 h6 v3 H9 z M9 13 h.01 M12 13 h.01 M15 13 h.01 M9 17 h.01 M12 17 h.01 M15 17 h.01"/></svg> Razonamiento matemático · reto · sin nota</span>
+<h3>¿Cuándo tiene que frenar el robot?</h3>
+<p class="plan-meta">Problema de traducción: pasar de una medida física a una condición que pueda usar un programa · se apoya en el <a href="#t8">apartado 7 · Un robot sencillo: motores, servo y ultrasonidos</a></p>
+<p class="plan-meta"><strong>Cómo se trabaja:</strong> individual, en pareja o en grupo, como indique el profesorado.</p>
+<p class="plan-para"><strong>Matemáticas que usas:</strong> proporcionalidad, despejar en una fórmula, cambio de unidades (µs, s, m y cm) y redondeo.</p>
+<div class="plan-texto"><p>Tu robot lleva un sensor de ultrasonidos y debe pararse si tiene un obstáculo a <strong>menos de
+15 cm</strong>. El sensor no da la distancia: da el <strong>tiempo del eco</strong> en microsegundos (1 µs = 0,000001 s).
+El sonido viaja a unos <strong>343 m/s</strong>. El robot pesa 600 g.</p>
+<p>En una prueba, el sensor ha devuelto estos tiempos: <strong>580 µs, 1.200 µs y 2.900 µs</strong>.</p></div>
+<p><strong>Resuélvelo por fases</strong> (las mismas en todos los retos del curso):</p>
+<ol class="plan-preg"><li><span class="tp">Planteamiento</span> ¿Qué hay que averiguar para poder programar la parada? Escríbelo en una línea.</li><li><span class="tp">Interpretación</span> Haz una lista de los datos. Hay uno que no hace falta: ¿cuál? Escribe la fórmula de la distancia del apartado del robot sencillo.</li><li><span class="tp">Análisis</span> Antes de calcular, <strong>estima</strong>: ¿cuál de los tres tiempos crees que corresponde a un obstáculo cercano? Después decide: ¿calcularás la distancia de cada eco o el tiempo que corresponde a 15 cm?</li><li><span class="tp">Obtención de soluciones</span> Calcula la distancia de los tres ecos en centímetros. Después despeja el tiempo del eco que corresponde a 15 cm y escríbelo en µs.</li><li><span class="tp">Resolución</span> Comprueba que el eco de 15 cm queda entre dos de los tiempos medidos de forma lógica. ¿Cuál de los tres obstáculos haría frenar al robot?</li><li><span class="tp">Reflexión</span> Escribe la condición del programa de dos formas: con la distancia y con el tiempo. Para terminar: con calor el sonido va algo más rápido (unos 352 m/s a 35 °C). ¿Cambiaría mucho la distancia del eco de 1.200 µs?</li></ol>
+<p class="plan-con">Convertir la medida del sensor en una condición es lo que hace funcionar el sistema automático con sensores (criterio 5.3).</p>
+</section>
+<div class="bloque-titulo"><h2>Ejercicios evaluables</h2><span class="et">cada uno con su criterio y su rúbrica</span></div>
+<article class="ejercicio" id="e1">
+<h3>Del algoritmo a la aplicación con un módulo de IA <a class="chip" href="3eso-curriculo.html#c5-1" title="Describir, interpretar y diseñar soluciones a problemas informáticos a través de algoritmos y diagramas de flujo, aplicando los elementos y técnicas de programación de manera creativa.">Criterio 5.1</a> <a class="chip" href="3eso-curriculo.html#c5-2" title="Programar aplicaciones sencillas para distintos dispositivos como por ejemplo ordenadores, dispositivos y móviles, empleando los elementos de programación de manera apropiada y aplicando herramientas de edición, así como módulos de inteligencia artificial que añadan funcionalidades a la solución.">Criterio 5.2</a></h3>
+<p class="criterio-txt"><strong>Se evalúan estos criterios con un solo trabajo:</strong></p><p class="criterio-txt"><strong>Criterio 5.1.</strong> Describir, interpretar y diseñar soluciones a problemas informáticos a través de algoritmos y diagramas de flujo, aplicando los elementos y técnicas de programación de manera creativa.</p><p class="criterio-txt"><strong>Criterio 5.2.</strong> Programar aplicaciones sencillas para distintos dispositivos como por ejemplo ordenadores, dispositivos y móviles, empleando los elementos de programación de manera apropiada y aplicando herramientas de edición, así como módulos de inteligencia artificial que añadan funcionalidades a la solución.</p>
+<p>Elige un proceso automatizable de tu entorno (el riego de una parcela, el semáforo de un cruce,
+la puerta de un ascensor, el sistema de acceso del instituto). Entrega en dos partes.</p>
+<p><strong>Parte 1 · El diseño.</strong></p>
+<ol>
+<li>El algoritmo en pseudocódigo, con sus entradas y salidas identificadas.</li>
+<li>El diagrama de flujo completo, con símbolos normalizados y al menos una decisión y una repetición bien representadas.</li>
+<li>La respuesta a: ¿qué pasa si el sensor falla? Represéntalo también.</li>
+</ol>
+<p><strong>Parte 2 · La aplicación.</strong> Programa una aplicación sencilla que resuelva una parte real de ese proceso y que
+incorpore un módulo de inteligencia artificial (reconocimiento de imagen, de voz o de texto). Debe usar al menos dos variables,
+un condicional y un bucle, y el código ha de estar comentado. Entrega además un registro de depuración: tres errores que
+encontraste, cómo los detectaste y cómo los resolviste.</p><details class="ayuda op"><summary>No sé qué elegir: dame ideas</summary><div class="cuerpo"><p>Puedes proponer la tuya, que casi siempre sale mejor. Si no se te ocurre ninguna, cualquiera de estas sirve:</p><ul><li>El riego automático de una parcela.</li><li>El semáforo de la travesía.</li><li>La puerta de un ascensor.</li><li>El acceso con tarjeta al instituto.</li><li>El llenado de un depósito de agua.</li><li>El encendido del alumbrado público al anochecer.</li><li>Para la aplicación con IA: clasificar fotos de hojas de planta en «sana» o «con falta de agua».</li><li>Para la aplicación con IA: reconocer por voz tres órdenes para encender y apagar algo.</li><li>Para la aplicación con IA: detectar si un texto es un mensaje fraudulento.</li></ul></div></details><details class="ayuda ej"><summary>Ver un ejemplo ya resuelto</summary><div class="cuerpo"><p class="aviso-ej">Es <strong>otro</strong> problema distinto, resuelto al nivel que se espera. No lo copies: úsalo para ver qué se pide.</p><p><strong>Parte 1 · Proceso:</strong> riego automático de las plantas del aula.</p>
+<p><strong>Entradas:</strong> humedad del suelo (0-100 %) · hora del día.<br>
+<strong>Salidas:</strong> bomba encendida o apagada · aviso de avería.</p>
+<p><strong>Pseudocódigo:</strong></p>
+<pre><code>REPETIR siempre
+    humedad ← leer sensor
+    SI humedad &lt; 60 Y hora está entre 7 y 22 ENTONCES
+        encender bomba
+        esperar 10 segundos
+        apagar bomba
+    FIN SI
+    esperar 10 minutos
+FIN REPETIR</code></pre>
+<p><strong>Si el sensor falla:</strong> esta era la parte que casi todo el mundo se dejaba. Si las
+últimas seis lecturas son idénticas al dígito, el sensor está «pegado»: no se riega, se enciende un
+LED rojo y se escribe «REVISAR SENSOR» en el registro. <em>Sin esta rama, un sensor averiado marcando
+0 % inunda el aula.</em></p>
+<p>En el diagrama de flujo, esa comprobación es un rombo más justo después de leer el sensor.</p>
+<p><strong>Parte 2 · Aplicación:</strong> un clasificador de hojas, entrenado con 60 fotos propias
+(30 sanas y 30 marchitas) en una herramienta de aprendizaje por imagen, que avisa de cuándo regar.</p>
+<pre><code>contador_secas ← 0
+PARA cada foto DE la carpeta
+    estado ← modelo.clasificar(foto)     # el módulo de IA
+    SI estado = "seca" ENTONCES
+        contador_secas ← contador_secas + 1
+    FIN SI
+FIN PARA
+SI contador_secas &gt; 3 ENTONCES avisar("Regar hoy")</code></pre>
+<p>Dos variables (<code>contador_secas</code>, <code>estado</code>), un bucle y un condicional:
+cumple los mínimos.</p>
+<p><strong>Registro de depuración</strong> (así se escribe cada error):</p>
+<ol>
+<li><em>Qué pasaba:</em> avisaba siempre. <em>Cómo lo detecté:</em> imprimí
+<code>contador_secas</code> en cada vuelta y no bajaba nunca de 0. <em>Solución:</em> estaba
+inicializado dentro del bucle, lo saqué fuera.</li>
+<li><em>Qué pasaba:</em> fallaba con una foto. <em>Cómo lo detecté:</em> el mensaje de error nombraba
+el archivo. <em>Solución:</em> era un .heic, no un .jpg; añadí un filtro por extensión.</li>
+<li><em>Qué pasaba:</em> clasificaba mal las fotos a contraluz. <em>Cómo lo detecté:</em> probando 20
+fotos nuevas, falló en 4, todas a contraluz. <em>Solución:</em> añadí 10 fotos a contraluz al
+entrenamiento. <em>Esto no es un fallo del código, es un sesgo de los datos.</em></li>
+</ol>
+</div></details><div class="caja caja-vida"><span class="et">Cómo se comprueba que es tuyo</span><p>Una parte del trabajo se hace en clase y queda en tu cuaderno: lo reviso mientras trabajas. Al entregar, puedo pedirte que me expliques en dos minutos cualquier parte, sin leer. Si has usado inteligencia artificial, di en qué y cómo comprobaste lo que te dio: declararlo es método; ocultarlo es copiar.</p></div>
+<p class="entrega"><strong>Entrega:</strong> Documento con el diagrama + proyecto ejecutable + registro de depuración, individual o por parejas.</p>
+<details class="entrega-alt"><summary>¿Te viene mejor entregarlo de otra forma?</summary>
+<div class="cuerpo-alt"><p>Lo que se evalúa es el criterio, no el formato. Puedes elegir cualquiera
+de estas opciones sin pedir permiso; solo avísame antes de entregar:</p><ul><li>Grabar un <strong>vídeo o un audio</strong> explicando lo mismo que pedía la entrega escrita.</li><li><strong>Explicármelo en persona</strong>, en lugar de entregarlo por escrito.</li><li>Presentarlo como <strong>esquema, póster o mapa conceptual</strong>, si recoge toda la información.</li><li>Entregarlo <strong>a mano o en digital</strong>, como prefieras.</li></ul>
+<p>Si ninguna te sirve, propón tú otra: si demuestra lo mismo, vale.</p></div></details>
+<details class="rub"><summary>Ver la rúbrica con la que se corrige</summary><div class="tabla-env"><table><thead><tr><th>Indicador</th><th>En inicio (1–4)</th><th>Adecuado (5–6)</th><th>Notable (7–8)</th><th>Excelente (9–10)</th></tr></thead><tbody><tr><th>5.1 · Corrección del algoritmo</th><td>Pasos ambiguos o el proceso no termina.</td><td>El algoritmo funciona en el caso normal pero no en los demás.</td><td>Algoritmo preciso, finito y correcto.</td><td>Correcto y además eficiente, sin pasos innecesarios.</td></tr><tr><th>5.1 · Diagrama: símbolos, decisiones y bucles</th><td>Usa los símbolos de forma incorrecta y las decisiones o los bucles no aparecen o están mal.</td><td>Usa los símbolos con algunos errores, y las decisiones y bucles aparecen pero con fallos de lógica.</td><td>Usa correctamente los cuatro símbolos básicos, con decisión y repetición bien representadas.</td><td>El diagrama se lee sin explicación y las condiciones de salida de los bucles están bien delimitadas.</td></tr><tr><th>5.1 · Previsión de fallos</th><td>No la contempla.</td><td>La menciona sin representarla.</td><td>Representa el caso de fallo del sensor.</td><td>Representa el fallo y propone una respuesta segura del sistema.</td></tr><tr><th>5.2 · Funcionamiento y elementos de programación</th><td>No se ejecuta o no hace lo previsto, o faltan elementos de programación.</td><td>Funciona parcialmente y usa variables, condicional y bucle de forma poco adecuada.</td><td>Funciona correctamente en los casos previstos y usa variables, condicional y bucle correctamente.</td><td>Funciona también ante entradas inesperadas, con nombres y estructura que facilitan la lectura.</td></tr><tr><th>5.2 · Integración del módulo de IA</th><td>No lo integra o no aporta nada.</td><td>Lo integra de forma forzada.</td><td>El módulo aporta una funcionalidad real a la solución.</td><td>Aporta funcionalidad y el alumnado explica sus limitaciones y su sesgo.</td></tr><tr><th>5.2 · Depuración</th><td>No hay registro de errores.</td><td>Registra errores sin explicar el proceso.</td><td>Registra los errores y cómo los resolvió.</td><td>Registra, explica el proceso y extrae una conclusión para la próxima vez.</td></tr></tbody></table></div></details>
+<label class="marcar"><input type="checkbox" data-tarea="e1"> Marcar como entregado</label>
+</article>
+<article class="ejercicio" id="e2">
+<h3>Automatización de un sistema con sensores <a class="chip" href="3eso-curriculo.html#c5-3" title="Automatizar procesos, máquinas y objetos de manera autónoma, con conexión a internet, mediante el análisis, construcción y programación de robots y sistemas de control.">Criterio 5.3</a></h3>
+<p class="criterio-txt"><strong>Se evalúa:</strong> Automatizar procesos, máquinas y objetos de manera autónoma, con conexión a internet, mediante el análisis, construcción y programación de robots y sistemas de control.</p>
+<p>Construye y programa un sistema automático de lazo cerrado, con placa
+controladora o con simulador. Debe incorporar al menos un sensor y un actuador, y corregirse a sí mismo
+en función de lo que mida.</p>
+<p>Entrega el montaje, el programa comentado y una tabla de pruebas con al menos cinco situaciones
+distintas y el comportamiento observado en cada una.</p>
+<p>Añade una ficha de <strong>conexión a internet</strong>: cómo llegarían los datos de tu sistema a la
+red (por ejemplo, por USB al ordenador, que hace de pasarela), qué datos enviaría y qué debe hacer el
+sistema si se corta la conexión. Si da tiempo, pruébalo enviando las lecturas al ordenador.</p><details class="ayuda ej"><summary>Ver un ejemplo ya resuelto</summary><div class="cuerpo"><p class="aviso-ej">Es <strong>otro</strong> problema distinto, resuelto al nivel que se espera. No lo copies: úsalo para ver qué se pide.</p><p><strong>Sistema:</strong> riego de lazo cerrado. Sensor de humedad → placa → bomba.
+Es lazo cerrado porque el resultado de regar vuelve a medirse y cambia la decisión siguiente.</p>
+<p><strong>Tabla de pruebas</strong> (así se entrega; cinco situaciones como mínimo):</p>
+<table><thead><tr><th>#</th><th>Situación</th><th>Esperado</th><th>Observado</th><th>¿Bien?</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>Tierra seca (32 %)</td><td>Riega</td><td>Riega 10 s</td><td>Sí</td></tr>
+<tr><td>2</td><td>Tierra húmeda (78 %)</td><td>No riega</td><td>No riega</td><td>Sí</td></tr>
+<tr><td>3</td><td>Justo en el umbral (60 %)</td><td>No riega</td><td>Regaba y paraba sin fin</td><td>No</td></tr>
+<tr><td>4</td><td>Sensor fuera de la tierra</td><td>Avisa de avería</td><td>Avisa</td><td>Sí</td></tr>
+<tr><td>5</td><td>Corte de corriente y vuelta</td><td>Arranca apagada</td><td>Arranca apagada</td><td>Sí</td></tr>
+</tbody></table>
+<p><strong>Qué hicimos con la prueba 3:</strong> en el umbral exacto el sistema oscilaba. Pusimos dos
+umbrales en vez de uno: riega por debajo del 55 % y no vuelve a regar hasta bajar otra vez, aunque
+pase del 60 %. <em>Encontrar ese caso límite es exactamente lo que se evalúa aquí.</em></p>
+<p><strong>Ficha de conexión:</strong> la placa envía cada minuto la humedad y si ha regado, por USB, al
+ordenador del aula, que hace de pasarela y lo apunta en una hoja de cálculo compartida. Si se corta la
+conexión, la placa sigue regando con sus dos umbrales; solo se pierde el registro. Lo probamos
+desconectando el cable USB cinco minutos.</p></div></details><div class="caja caja-vida"><span class="et">Cómo se comprueba que es tuyo</span><p>Una parte del trabajo se hace en clase y queda en tu cuaderno: lo reviso mientras trabajas. Al entregar, puedo pedirte que me expliques en dos minutos cualquier parte, sin leer. Si has usado inteligencia artificial, di en qué y cómo comprobaste lo que te dio: declararlo es método; ocultarlo es copiar.</p></div>
+<p class="entrega"><strong>Entrega:</strong> Montaje o simulación + programa + tabla de pruebas + ficha de conexión, por equipos.</p>
+<details class="entrega-alt"><summary>¿Te viene mejor entregarlo de otra forma?</summary>
+<div class="cuerpo-alt"><p>Lo que se evalúa es el criterio, no el formato. Puedes elegir cualquiera
+de estas opciones sin pedir permiso; solo avísame antes de entregar:</p><ul><li>Grabar un <strong>vídeo o un audio</strong> explicando lo mismo que pedía la entrega escrita.</li><li><strong>Explicármelo en persona</strong>, en lugar de entregarlo por escrito.</li><li>Presentarlo como <strong>esquema, póster o mapa conceptual</strong>, si recoge toda la información.</li><li>Entregarlo <strong>a mano o en digital</strong>, como prefieras.</li></ul>
+<p>Si ninguna te sirve, propón tú otra: si demuestra lo mismo, vale.</p></div></details>
+<details class="rub"><summary>Ver la rúbrica con la que se corrige</summary><div class="tabla-env"><table><thead><tr><th>Indicador</th><th>En inicio (1–4)</th><th>Adecuado (5–6)</th><th>Notable (7–8)</th><th>Excelente (9–10)</th></tr></thead><tbody><tr><th>Montaje del sistema</th><td>El montaje no funciona.</td><td>Funciona con fallos frecuentes.</td><td>Montaje correcto y estable.</td><td>Montaje correcto, ordenado y con el cableado identificado.</td></tr><tr><th>Programación del control</th><td>El programa no controla el sistema.</td><td>Controla solo en condiciones ideales.</td><td>Control correcto con realimentación real.</td><td>Control correcto y con respuesta prevista ante valores extremos.</td></tr><tr><th>Comprensión del lazo cerrado</th><td>No distingue lazo abierto de cerrado.</td><td>Los distingue en teoría pero no en su montaje.</td><td>Identifica correctamente la realimentación de su sistema.</td><td>La identifica y justifica por qué el lazo abierto no serviría aquí.</td></tr><tr><th>Pruebas</th><td>No documenta pruebas.</td><td>Pocas pruebas o poco significativas.</td><td>Tabla de pruebas completa y significativa.</td><td>Tabla completa, con casos límite y conclusiones sobre el sistema.</td></tr><tr><th>Conexión a internet</th><td>No explica cómo se conectaría el sistema.</td><td>Describe la conexión sin pasarela ni datos concretos.</td><td>Describe la pasarela, los datos que envía y qué hace sin conexión.</td><td>Además lo prueba enviando las lecturas al ordenador o a la nube.</td></tr></tbody></table></div></details>
+<label class="marcar"><input type="checkbox" data-tarea="e2"> Marcar como entregado</label>
+</article>
+<section class="resumen"><h2>Lo esencial de esta unidad</h2><ul><li>Qué es un algoritmo y por qué la precisión importa más que la elegancia.</li><li>Diagramas de flujo: los cuatro símbolos básicos y el pseudocódigo.</li><li>Variables, condicionales y bucles como base de cualquier programa.</li><li>La IA como módulo dentro de un programa, y el sesgo que hereda de sus datos.</li><li>Sensores, actuadores y la diferencia entre lazo abierto y lazo cerrado.</li><li>La depuración como método: reproducir, reducir, comprobar y cambiar una cosa cada vez.</li></ul></section>
+<nav class="nav-ud"><a href="3eso-ud02.html"><small>← Unidad anterior</small>UD2. Electricidad y fabricación</a><a href="3eso-ud04.html" style="text-align:right"><small>Unidad siguiente →</small>UD4. Redes, contenidos y seguridad</a></nav>
+</main>
+<footer>
+  <div class="pie-int">
+    <span>Tecnología y Digitalización · 3.º ESO · Coria del Río (Sevilla)</span>
+    <span><a href="index.html">Inicio</a> · <a href="glosario.html">Glosario</a></span>
+  </div>
+  <div class="pie-lic">
+<p><strong>Tecnología y Digitalización · 3.º ESO</strong>, de Emilio Rubio, está bajo licencia
+<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" rel="license">CC BY-NC-SA 4.0</a>. Puedes copiarlo, distribuirlo y adaptarlo
+<strong>sin fines comerciales</strong>, siempre que cites la autoría y compartas el resultado con
+esta misma licencia.</p>
+<p class="lic-nota">Quedan fuera de esta licencia los textos literales del currículo oficial, que
+proceden de la normativa de la Junta de Andalucía, y cualquier material de terceros que aparezca
+citado con su propia licencia.</p>
+</div>
+</footer>
+<script src="script.js"></script>
+<script src="vivo.js"></script>
+</body>
+</html>

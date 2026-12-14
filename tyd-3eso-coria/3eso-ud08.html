@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UD8. Automatización conectada · 3.º ESO</title>
+<meta name="description" content="Programas más grandes, sistemas que hablan con internet">
+<meta name="author" content="Emilio Rubio">
+<meta name="license" content="CC BY-NC-SA 4.0">
+<link rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es">
+<link rel="stylesheet" href="estilos.css">
+<link rel="stylesheet" href="vivo.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><text y='19' font-size='19'>&#9881;</text></svg>">
+</head>
+<body class="vivo" data-color="3">
+<a class="salta" href="#contenido">Saltar al contenido</a>
+<header class="barra">
+  <div class="barra-int">
+    <a class="marca" href="index.html">
+      <span class="sello">TYD·3</span>
+      <span>Tecnología y Digitalización<small>3.º ESO · Coria del Río (Sevilla)</small></span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="index.html">3.º ESO</a><a href="3eso-situaciones.html">Situaciones</a><a href="3eso-curriculo.html">Currículo</a><a href="3eso-concrecion.html">Concreción</a><a href="3eso-rubricas.html">Rúbricas</a><a href="3eso-presentacion.html">Presentación</a><a href="3eso-diagnostico.html">¿Qué sé ya?</a><a href="glosario.html">Glosario</a><a href="accesibilidad.html">Accesibilidad</a>
+      <span class="ctrl-lectura" role="group" aria-label="Preferencias de lectura">
+        <button type="button" data-tema-bt aria-pressed="false" title="Cambiar entre modo claro y oscuro">Tema</button>
+        <button type="button" data-texto-bt aria-pressed="false" title="Aumentar el tamaño del texto">A+</button>
+        <button type="button" data-letra-bt aria-pressed="false" title="Tipografía más legible, con más espacio entre letras y líneas">Letra</button>
+      </span>
+    </nav>
+  </div>
+</header>
+<main id="contenido">
+<div class="cabecera-ud v2"><div class="ud-deco" aria-hidden="true"><span class="ud-num">08</span><svg class="ico-tema" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="8" width="14" height="11" rx="2.5"/><path d="M12 4v4M9 13h.01M15 13h.01M9.5 16.5h5M2.5 12v3M21.5 12v3"/><circle cx="12" cy="3.5" r="1"/></svg></div>
+<p class="eyebrow">3.º ESO · Unidad 8 · 2.ª vuelta</p>
+<h1>Automatización conectada</h1>
+<p class="subtitulo">Programas más grandes, sistemas que hablan con internet</p>
+<p>Segunda vuelta de programación y robótica. El salto aquí es de tamaño: los programas
+crecen, y un programa grande escrito como uno pequeño se vuelve imposible de arreglar.</p>
+<p>Aprenderás a trocear el código, a manejar conjuntos de datos y a conectar tu sistema a internet
+—con todo lo que eso implica en seguridad—.</p>
+<div class="ficha">
+  <span class="dato"><b>6</b> sesiones</span>
+  <span class="dato"><b>6</b> apartados de teoría</span>
+  <span class="dato"><b>1</b> tarea de síntesis en clase</span><span class="dato"><b>3</b> prácticas sin nota</span>
+  <span class="dato"><b>4</b> dinámicas de clase</span>
+</div>
+<div class="ficha" style="margin-top:.6rem"><span class="dato">Criterios</span><a class="chip" href="3eso-curriculo.html#c5-1" title="Describir, interpretar y diseñar soluciones a problemas informáticos a través de algoritmos y diagramas de flujo, aplicando los elementos y técnicas de programación de manera creativa.">5.1</a> <a class="chip" href="3eso-curriculo.html#c5-2" title="Programar aplicaciones sencillas para distintos dispositivos como por ejemplo ordenadores, dispositivos y móviles, empleando los elementos de programación de manera apropiada y aplicando herramientas de edición, así como módulos de inteligencia artificial que añadan funcionalidades a la solución.">5.2</a> <a class="chip" href="3eso-curriculo.html#c5-3" title="Automatizar procesos, máquinas y objetos de manera autónoma, con conexión a internet, mediante el análisis, construcción y programación de robots y sistemas de control.">5.3</a></div>
+<div class="ficha" style="margin-top:.4rem"><span class="dato">Saberes</span><a class="chip s" href="3eso-curriculo.html#sC-1" title="Aplicaciones informáticas sencillas para ordenador y dispositivos móviles e introducción a la inteligencia artificial.">C.1</a> <a class="chip s" href="3eso-curriculo.html#sC-2" title="Fundamentos de la robótica: montaje y control programado de robots simples de manera física o por medio de simuladores.">C.2</a> <a class="chip s" href="3eso-curriculo.html#sC-3" title="Autoconfianza e iniciativa: el error, la reevaluación y la depuración de errores como parte del proceso de aprendizaje.">C.3</a></div>
+<p class="reto"><span class="reto-et">Tu reto</span>¿Cómo se construye un sistema que decide solo, se conecta a la red y no es un peligro para quien lo usa?</p>
+</div>
+<section class="mc" aria-labelledby="mc-tit-8">
+  <h2 id="mc-tit-8">Mapa conceptual de la unidad</h2>
+  <p class="pista">Léelo de arriba abajo: cada línea se lee como una frase (<em>concepto · enlace · concepto</em>).
+  Toca un concepto para ir a su apartado. Vuelve aquí al terminar la unidad y comprueba si sabrías explicar cada frase.</p>
+  <div class="mc-lienzo" aria-hidden="true"><svg viewBox="0 0 960 567" focusable="false"><path class="mc-l" d="M 480.0 80 C 480.0 120 105.6 118 105.6 158"/><path class="mc-l2" d="M 34.0 288 H 52.0"/><path class="mc-l2" d="M 34.0 394 H 52.0"/><path class="mc-l2" d="M 34.0 221 V 394.0"/><path class="mc-l" d="M 480.0 80 C 480.0 120 292.8 118 292.8 158"/><path class="mc-l2" d="M 221.2 303 H 239.2"/><path class="mc-l2" d="M 221.2 236 V 303.5"/><path class="mc-l" d="M 480.0 80 C 480.0 120 480.0 118 480.0 158"/><path class="mc-l2" d="M 408.4 314 H 426.4"/><path class="mc-l2" d="M 408.4 254 V 314.5"/><path class="mc-l" d="M 480.0 80 C 480.0 120 667.2 118 667.2 158"/><path class="mc-l2" d="M 595.6 295 H 613.6"/><path class="mc-l2" d="M 595.6 408 H 613.6"/><path class="mc-l2" d="M 595.6 513 H 613.6"/><path class="mc-l2" d="M 595.6 221 V 513.5"/><path class="mc-l" d="M 480.0 80 C 480.0 120 854.4 118 854.4 158"/><path class="mc-l2" d="M 782.8 306 H 800.8"/><path class="mc-l2" d="M 782.8 419 H 800.8"/><path class="mc-l2" d="M 782.8 239 V 419.0"/><text class="mc-e" x="105.6" y="148" text-anchor="middle">se programa con</text><text class="mc-e" x="292.8" y="148" text-anchor="middle">lee</text><text class="mc-e" x="480.0" y="148" text-anchor="middle">puede llevar</text><text class="mc-e" x="667.2" y="148" text-anchor="middle">se conecta con</text><text class="mc-e" x="854.4" y="148" text-anchor="middle">se valida con</text><g class="mc-n mc-raiz"><rect x="290.0" y="14" width="380" height="66" rx="6"/><text class="mc-t" x="480.0" y="42" text-anchor="middle">Sistema automático conectado</text><text class="mc-s" x="480.0" y="64" text-anchor="middle">decide solo, usa la red y es seguro</text></g><g class="mc-n mc-r1" tabindex="0" role="link" data-destino="t1"><rect x="20.0" y="158" width="171.2" height="63" rx="5"/><g transform="translate(32.0 170) scale(.9)"><path class="mc-ico" d="M8 7 L3 12 l5 5 M16 7 l5 5 l-5 5 M13 4 l-2 16"/></g><text class="mc-t" x="62.0" y="184.0">Subprogramas</text><text class="mc-s" x="32.0" y="206.0">trocear el problema</text></g><text class="mc-e" x="54.0" y="247">trabaja con</text><g class="mc-n mc-r2" tabindex="0" role="link" data-destino="t2"><rect x="52.0" y="255" width="139.2" height="67" rx="4"/><text class="mc-t2" x="62.0" y="275.0">Listas</text><text class="mc-s" x="62.0" y="293.0">muchos datos bajo un</text><text class="mc-s" x="62.0" y="307.0">nombre</text></g><text class="mc-e" x="54.0" y="344">calcula</text><g class="mc-n mc-r2" tabindex="0" role="link" data-destino="t2"><rect x="52.0" y="352" width="139.2" height="84" rx="4"/><text class="mc-t2" x="62.0" y="372.0">Media, máximo y</text><text class="mc-t2" x="62.0" y="389.0">tendencia</text><text class="mc-s" x="62.0" y="407.0">a partir de las</text><text class="mc-s" x="62.0" y="421.0">lecturas</text></g><g class="mc-n mc-r1" tabindex="0" role="link" data-destino="t6"><rect x="207.2" y="158" width="171.2" height="78" rx="5"/><g transform="translate(219.2 170) scale(.9)"><path class="mc-ico" d="M12 4 A8 8 0 0 1 20 12 M12 8 A4 4 0 0 1 16 12 M12 12 h.01 M4 20 h16"/></g><text class="mc-t" x="249.2" y="184.0">Sensores</text><text class="mc-s" x="219.2" y="206.0">digitales (sí/no) o</text><text class="mc-s" x="219.2" y="221.0">analógicos (0–1023)</text></g><text class="mc-e" x="241.2" y="262">se ajustan con un</text><g class="mc-n mc-r2" tabindex="0" role="link" data-destino="t6"><rect x="239.2" y="270" width="139.2" height="67" rx="4"/><text class="mc-t2" x="249.2" y="290.0">Umbral calibrado</text><text class="mc-s" x="249.2" y="308.0">medido en el monitor</text><text class="mc-s" x="249.2" y="322.0">serie</text></g><g class="mc-n mc-r1" tabindex="0" role="link" data-destino="t3"><rect x="394.4" y="158" width="171.2" height="96" rx="5"/><g transform="translate(406.4 170) scale(.9)"><path class="mc-ico" d="M7 7 h10 v10 H7 z M10 2 v5 M14 2 v5 M10 17 v5 M14 17 v5 M2 10 h5 M2 14 h5 M17 10 h5 M17 14 h5"/></g><text class="mc-t" x="436.4" y="184.0">IA con</text><text class="mc-t" x="436.4" y="202.0">criterio</text><text class="mc-s" x="406.4" y="224.0">solo cuando las reglas</text><text class="mc-s" x="406.4" y="239.0">no bastan</text></g><text class="mc-e" x="428.4" y="280">usa un</text><g class="mc-n mc-r2" tabindex="0" role="link" data-destino="t3"><rect x="426.4" y="288" width="139.2" height="53" rx="4"/><text class="mc-t2" x="436.4" y="308.0">Modelo entrenado</text><text class="mc-s" x="436.4" y="326.0">que puede equivocarse</text></g><g class="mc-n mc-r1" tabindex="0" role="link" data-destino="t4"><rect x="581.6" y="158" width="171.2" height="63" rx="5"/><g transform="translate(593.6 170) scale(.9)"><path class="mc-ico" d="M12 9 A3 3 0 1 0 12 15 A3 3 0 1 0 12 9 M6 6 a9 9 0 0 0 0 12 M18 6 a9 9 0 0 1 0 12"/></g><text class="mc-t" x="623.6" y="184.0">IoT</text><text class="mc-s" x="593.6" y="206.0">internet de las cosas</text></g><text class="mc-e" x="615.6" y="247">tiene cuatro</text><g class="mc-n mc-r2" tabindex="0" role="link" data-destino="t4"><rect x="613.6" y="255" width="139.2" height="81" rx="4"/><text class="mc-t2" x="623.6" y="275.0">Capas</text><text class="mc-s" x="623.6" y="293.0">sensor ·</text><text class="mc-s" x="623.6" y="307.0">microcontrolador ·</text><text class="mc-s" x="623.6" y="321.0">red · servidor</text></g><text class="mc-e" x="615.6" y="358">debe ser</text><g class="mc-n mc-r2" tabindex="0" role="link" data-destino="t4"><rect x="613.6" y="366" width="139.2" height="84" rx="4"/><text class="mc-t2" x="623.6" y="386.0">Seguro si se cae</text><text class="mc-t2" x="623.6" y="403.0">la red</text><text class="mc-s" x="623.6" y="421.0">contraseña propia ·</text><text class="mc-s" x="623.6" y="435.0">exposición mínima</text></g><text class="mc-e" x="615.6" y="472">en el taller, con una</text><g class="mc-n mc-r2" tabindex="0" role="link" data-destino="t4"><rect x="613.6" y="480" width="139.2" height="67" rx="4"/><text class="mc-t2" x="623.6" y="500.0">Pasarela</text><text class="mc-s" x="623.6" y="518.0">USB al ordenador o</text><text class="mc-s" x="623.6" y="532.0">micro:bit por radio</text></g><g class="mc-n mc-r1" tabindex="0" role="link" data-destino="t5"><rect x="768.8" y="158" width="171.2" height="81" rx="5"/><g transform="translate(780.8 170) scale(.9)"><path class="mc-ico" d="M9 6 A3 3 0 0 1 15 6 M6 10 h12 v5 a6 6 0 0 1 -12 0 z M3 11 h3 M18 11 h3 M4 17 h2 M18 17 h2"/></g><text class="mc-t" x="810.8" y="184.0">Pruebas por</text><text class="mc-t" x="810.8" y="202.0">casos</text><text class="mc-s" x="780.8" y="224.0">depuración sistemática</text></g><text class="mc-e" x="802.8" y="265">incluye el</text><g class="mc-n mc-r2" tabindex="0" role="link" data-destino="t5"><rect x="800.8" y="273" width="139.2" height="67" rx="4"/><text class="mc-t2" x="810.8" y="293.0">Caso normal</text><text class="mc-s" x="810.8" y="311.0">lo que pasa casi</text><text class="mc-s" x="810.8" y="325.0">siempre</text></g><text class="mc-e" x="802.8" y="362">y los</text><g class="mc-n mc-r2" tabindex="0" role="link" data-destino="t5"><rect x="800.8" y="370" width="139.2" height="98" rx="4"/><text class="mc-t2" x="810.8" y="390.0">Casos límite e</text><text class="mc-t2" x="810.8" y="407.0">imposibles</text><text class="mc-s" x="810.8" y="425.0">el umbral, la lista</text><text class="mc-s" x="810.8" y="439.0">vacía, el sensor</text><text class="mc-s" x="810.8" y="453.0">suelto</text></g></svg></div>
+  <details class="mc-frases"><summary>Leer el mapa en frases</summary><ul><li><strong>Sistema automático conectado</strong> <em>se programa con</em> <a href="#t1" data-destino="t1">Subprogramas</a> <span class="mc-nota">(trocear el problema)</span><ul><li><strong>Subprogramas</strong> <em>trabaja con</em> <a href="#t2" data-destino="t2">Listas</a> <span class="mc-nota">(muchos datos bajo un nombre)</span></li><li><strong>Subprogramas</strong> <em>calcula</em> <a href="#t2" data-destino="t2">Media, máximo y tendencia</a> <span class="mc-nota">(a partir de las lecturas)</span></li></ul></li><li><strong>Sistema automático conectado</strong> <em>lee</em> <a href="#t6" data-destino="t6">Sensores</a> <span class="mc-nota">(digitales (sí/no) o analógicos (0–1023))</span><ul><li><strong>Sensores</strong> <em>se ajustan con un</em> <a href="#t6" data-destino="t6">Umbral calibrado</a> <span class="mc-nota">(medido en el monitor serie)</span></li></ul></li><li><strong>Sistema automático conectado</strong> <em>puede llevar</em> <a href="#t3" data-destino="t3">IA con criterio</a> <span class="mc-nota">(solo cuando las reglas no bastan)</span><ul><li><strong>IA con criterio</strong> <em>usa un</em> <a href="#t3" data-destino="t3">Modelo entrenado</a> <span class="mc-nota">(que puede equivocarse)</span></li></ul></li><li><strong>Sistema automático conectado</strong> <em>se conecta con</em> <a href="#t4" data-destino="t4">IoT</a> <span class="mc-nota">(internet de las cosas)</span><ul><li><strong>IoT</strong> <em>tiene cuatro</em> <a href="#t4" data-destino="t4">Capas</a> <span class="mc-nota">(sensor · microcontrolador · red · servidor)</span></li><li><strong>IoT</strong> <em>debe ser</em> <a href="#t4" data-destino="t4">Seguro si se cae la red</a> <span class="mc-nota">(contraseña propia · exposición mínima)</span></li><li><strong>IoT</strong> <em>en el taller, con una</em> <a href="#t4" data-destino="t4">Pasarela</a> <span class="mc-nota">(USB al ordenador o micro:bit por radio)</span></li></ul></li><li><strong>Sistema automático conectado</strong> <em>se valida con</em> <a href="#t5" data-destino="t5">Pruebas por casos</a> <span class="mc-nota">(depuración sistemática)</span><ul><li><strong>Pruebas por casos</strong> <em>incluye el</em> <a href="#t5" data-destino="t5">Caso normal</a> <span class="mc-nota">(lo que pasa casi siempre)</span></li><li><strong>Pruebas por casos</strong> <em>y los</em> <a href="#t5" data-destino="t5">Casos límite e imposibles</a> <span class="mc-nota">(el umbral, la lista vacía, el sensor suelto)</span></li></ul></li></ul></details>
+</section>
+<section class="producto">
+<span class="et">Para qué sirve esta unidad</span>
+<p class="sda">Forma parte de la situación de aprendizaje <strong>6. Que avise desde lejos</strong> ·
+<a href="3eso-situaciones.html#s6">ver la situación completa</a></p>
+<p class="prod"><span class="rotulo">Producto final</span>Un sistema automático conectado, con dos sensores, que registra datos en línea y se mantiene en un estado seguro cuando pierde la conexión.</p>
+</section>
+<section class="facil" aria-label="Resumen en lectura fácil"><span class="et">En pocas palabras</span><p>Esta unidad va de <strong>programas más grandes</strong>.</p><p>Aprenderás a partir el código en trozos para poder entenderlo.</p><p>Trabajarás con listas de datos en lugar de valores sueltos.</p><p>Conectarás tu sistema a internet.</p><p>Y aprenderás a probarlo buscando los casos raros.</p><p>En clase <strong>practicas tres cosas:</strong> un diseño algorítmico, una aplicación y un sistema conectado.</p><p>Lo que puntúa es <strong>una tarea en papel, en clase</strong>, y ver que tu programa y tu montaje funcionan.</p></section>
+<details class="ruta-ud"><summary>Ruta de la unidad: qué apartado sostiene cada tarea</summary><section class="mapa v2">
+  
+  <p class="pista">Línea continua: teoría. Borde grueso: la tarea de síntesis, que se hace en clase y es lo que puntúa. Borde punteado: práctica de la unidad, sin nota, que te prepara para ella. Toca cualquier nodo para ir a su contenido.</p>
+  <div class="mapa-lienzo"><svg viewBox="0 0 900 530" role="img" aria-label="Mapa conceptual de la unidad 8"><path class="enlace" data-enlace-de="t1" d="M 248 265.0 C 290 265.0 290 65.0 330 65.0"/><path class="enlace" data-enlace-de="t2" d="M 248 265.0 C 290 265.0 290 145.0 330 145.0"/><path class="enlace" data-enlace-de="t6" d="M 248 265.0 C 290 265.0 290 225.0 330 225.0"/><path class="enlace" data-enlace-de="t3" d="M 248 265.0 C 290 265.0 290 305.0 330 305.0"/><path class="enlace" data-enlace-de="t4" d="M 248 265.0 C 290 265.0 290 385.0 330 385.0"/><path class="enlace" data-enlace-de="t5" d="M 248 265.0 C 290 265.0 290 465.0 330 465.0"/><path class="enlace dep" data-enlace-de="e1" d="M 556 65.0 C 600 65.0 600 127.0 642 127.0"/><path class="enlace dep" data-enlace-de="e1" d="M 556 145.0 C 600 145.0 600 127.0 642 127.0"/><path class="enlace dep" data-enlace-de="e2" d="M 556 65.0 C 600 65.0 600 219.0 642 219.0"/><path class="enlace dep" data-enlace-de="e2" d="M 556 305.0 C 600 305.0 600 219.0 642 219.0"/><path class="enlace dep" data-enlace-de="e2" d="M 556 465.0 C 600 465.0 600 219.0 642 219.0"/><path class="enlace dep" data-enlace-de="e3" d="M 556 225.0 C 600 225.0 600 311.0 642 311.0"/><path class="enlace dep" data-enlace-de="e3" d="M 556 385.0 C 600 385.0 600 311.0 642 311.0"/><path class="enlace dep" data-enlace-de="e3" d="M 556 465.0 C 600 465.0 600 311.0 642 311.0"/><path class="enlace dep" data-enlace-de="sint" d="M 556 65.0 C 600 65.0 600 403.0 642 403.0"/><path class="enlace dep" data-enlace-de="sint" d="M 556 145.0 C 600 145.0 600 403.0 642 403.0"/><path class="enlace dep" data-enlace-de="sint" d="M 556 305.0 C 600 305.0 600 403.0 642 403.0"/><path class="enlace dep" data-enlace-de="sint" d="M 556 385.0 C 600 385.0 600 403.0 642 403.0"/><path class="enlace dep" data-enlace-de="sint" d="M 556 465.0 C 600 465.0 600 403.0 642 403.0"/><g class="nodo centro"><rect class="caja" x="16" y="229.0" width="232" height="72" rx="5"/><text x="132" y="259.0" text-anchor="middle">UD8</text><text x="132" y="279.0" text-anchor="middle" font-size="11.5" font-weight="500">Automatización conectada</text></g><g class="nodo teoria" tabindex="0" role="link" data-destino="t1"><rect class="caja" x="330" y="36.0" width="226" height="58" rx="4"/><text x="443" y="55.5" text-anchor="middle">Descomponer:</text><text x="443" y="70.5" text-anchor="middle">subprogramas y funciones</text></g><g class="nodo teoria" tabindex="0" role="link" data-destino="t2"><rect class="caja" x="330" y="116.0" width="226" height="58" rx="4"/><text x="443" y="135.5" text-anchor="middle">Listas y tratamiento de</text><text x="443" y="150.5" text-anchor="middle">datos</text></g><g class="nodo teoria" tabindex="0" role="link" data-destino="t6"><rect class="caja" x="330" y="196.0" width="226" height="58" rx="4"/><text x="443" y="208.0" text-anchor="middle">Sensores analógicos y</text><text x="443" y="223.0" text-anchor="middle">digitales: calibrar y</text><text x="443" y="238.0" text-anchor="middle">registrar</text></g><g class="nodo teoria" tabindex="0" role="link" data-destino="t3"><rect class="caja" x="330" y="276.0" width="226" height="58" rx="4"/><text x="443" y="295.5" text-anchor="middle">IA integrada con</text><text x="443" y="310.5" text-anchor="middle">criterio</text></g><g class="nodo teoria" tabindex="0" role="link" data-destino="t4"><rect class="caja" x="330" y="356.0" width="226" height="58" rx="4"/><text x="443" y="383.0" text-anchor="middle">Sistemas conectados: IoT</text></g><g class="nodo teoria" tabindex="0" role="link" data-destino="t5"><rect class="caja" x="330" y="436.0" width="226" height="58" rx="4"/><text x="443" y="455.5" text-anchor="middle">Depuración sistemática y</text><text x="443" y="470.5" text-anchor="middle">pruebas</text></g><g class="nodo tarea practica" tabindex="0" role="link" data-destino="e1"><rect class="caja" x="642" y="94.0" width="240" height="66" rx="4" style="stroke:var(--tinta-3);stroke-dasharray:2 5"/><text class="cod" x="762" y="110.0" text-anchor="middle" style="fill:var(--tinta-3)">PRÁCTICA · CRITERIO 5.1</text><text x="762" y="122.5" text-anchor="middle">Diseño algorítmico de un</text><text x="762" y="137.5" text-anchor="middle">sistema complejo</text></g><g class="nodo tarea practica" tabindex="0" role="link" data-destino="e2"><rect class="caja" x="642" y="186.0" width="240" height="66" rx="4" style="stroke:var(--tinta-3);stroke-dasharray:2 5"/><text class="cod" x="762" y="202.0" text-anchor="middle" style="fill:var(--tinta-3)">PRÁCTICA · CRITERIO 5.2</text><text x="762" y="214.5" text-anchor="middle">Aplicación completa con</text><text x="762" y="229.5" text-anchor="middle">módulo de IA justificado</text></g><g class="nodo tarea practica" tabindex="0" role="link" data-destino="e3"><rect class="caja" x="642" y="278.0" width="240" height="66" rx="4" style="stroke:var(--tinta-3);stroke-dasharray:2 5"/><text class="cod" x="762" y="294.0" text-anchor="middle" style="fill:var(--tinta-3)">PRÁCTICA · CRITERIO 5.3</text><text x="762" y="306.5" text-anchor="middle">Sistema automático</text><text x="762" y="321.5" text-anchor="middle">conectado a internet</text></g><g class="nodo tarea sintesis" tabindex="0" role="link" data-destino="sint"><rect class="caja" x="642" y="370.0" width="240" height="66" rx="4" style="stroke-dasharray:none;stroke-width:3.5"/><text class="cod" x="762" y="386.0" text-anchor="middle">EN CLASE · 5.1 · 5.2 · 5.3</text><text x="762" y="398.5" text-anchor="middle">Tarea de síntesis de la</text><text x="762" y="413.5" text-anchor="middle">unidad</text></g></svg></div>
+  <ul class="mapa-lista"><li><a href="#t1" data-destino="t1"><span class="cod">TEORÍA</span>Descomponer: subprogramas y funciones</a></li><li><a href="#t2" data-destino="t2"><span class="cod">TEORÍA</span>Listas y tratamiento de datos</a></li><li><a href="#t6" data-destino="t6"><span class="cod">TEORÍA</span>Sensores analógicos y digitales: calibrar y registrar</a></li><li><a href="#t3" data-destino="t3"><span class="cod">TEORÍA</span>IA integrada con criterio</a></li><li><a href="#t4" data-destino="t4"><span class="cod">TEORÍA</span>Sistemas conectados: IoT</a></li><li><a href="#t5" data-destino="t5"><span class="cod">TEORÍA</span>Depuración sistemática y pruebas</a></li><li class="tarea"><a href="#e1" data-destino="e1"><span class="cod">PRÁCTICA SIN NOTA · CRITERIO 5.1</span>Diseño algorítmico de un sistema complejo</a></li><li class="tarea"><a href="#e2" data-destino="e2"><span class="cod">PRÁCTICA SIN NOTA · CRITERIO 5.2</span>Aplicación completa con módulo de IA justificado</a></li><li class="tarea"><a href="#e3" data-destino="e3"><span class="cod">PRÁCTICA SIN NOTA · CRITERIO 5.3</span>Sistema automático conectado a internet</a></li><li class="tarea"><a href="#sint" data-destino="sint"><span class="cod">SE HACE EN CLASE · CRITERIOS 5.1 · 5.2 · 5.3</span>Tarea de síntesis de la unidad</a></li></ul>
+</section></details>
+<section class="progreso" data-progreso-ud="3eso8">
+<strong>Tu progreso en esta unidad</strong>
+<div class="barra-p"><div class="relleno"></div></div>
+<span data-progreso-txt style="font-size:.88rem;color:var(--tinta-2)"></span>
+<p class="aviso">Las marcas se guardan solo en este navegador y en este dispositivo: no las ve el
+profesorado y no sustituyen a la entrega real. Si usas un ordenador compartido del aula, es normal que
+no aparezcan. <button type="button" class="bt" data-reset>Desmarcar todo</button></p>
+</section>
+<div class="bloque-titulo"><h2>Teoría</h2><span class="et">6 apartados</span><button type="button" class="bt" data-abrir-todo data-abierto="0" style="margin-left:auto">Desplegar todo</button></div>
+<details class="seccion v2" id="t1" open><summary><h3 class="sec-tit"><span class="num">1</span>Descomponer: subprogramas y funciones</h3><span class="flecha"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M9 5 l7 7 l-7 7"/></svg></span></summary><div class="cuerpo"><p>Cuando un programa pasa de unas pocas instrucciones, la solución no es escribir más
+rápido: es <strong>trocearlo</strong>. Un subprograma (o función) es un bloque con nombre que hace una
+cosa concreta y al que puedes llamar desde cualquier sitio.</p>
+<p>Las ventajas son tres. Si tienes que cambiar algo, lo cambias en un solo lugar. Si algo falla, sabes
+dónde mirar. Y puedes probar cada trozo por separado, que es la única forma razonable de depurar algo
+grande.</p>
+<p>La regla práctica: si no puedes describir lo que hace un bloque en una sola frase, ese bloque hace
+demasiadas cosas y hay que partirlo.</p><div class="caja caja-vida"><span class="et"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="var(--tinta-3)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 4 A7 7 0 1 0 11 18 A7 7 0 1 0 11 4 M16 16 L21 21"/></svg> En tu vida diaria</span><p>Una receta bien escrita dice «prepara un sofrito» y remite a otra página, en
+lugar de repetir los mismos ocho pasos cada vez que aparece. Eso es exactamente una función: se define
+una vez y se usa muchas.</p></div><div class="caja caja-act"><span class="et"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="var(--ambar-txt)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6 h13 M8 12 h13 M8 18 h13 M3 6 h.01 M3 12 h.01 M3 18 h.01"/></svg> Actividad 1 · no evaluable</span><p>Coge el programa que hiciste en la UD3 y reescríbelo usando al
+menos dos funciones. Compara las dos versiones: ¿cuál entenderías mejor dentro de tres meses?</p></div></div></details>
+<details class="seccion v2" id="t2"><summary><h3 class="sec-tit"><span class="num">2</span>Listas y tratamiento de datos</h3><span class="flecha"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M9 5 l7 7 l-7 7"/></svg></span></summary><div class="cuerpo"><p>Hasta ahora cada variable guardaba un dato. Una <strong>lista</strong> guarda muchos
+bajo un mismo nombre, y accedes a cada uno por su posición.</p>
+<p>Esto lo cambia todo cuando trabajas con sensores: en lugar de una temperatura, guardas las últimas
+cien y puedes calcular la media, detectar el máximo o ver si la tendencia sube.</p>
+<p>Y aquí aparece una idea importante: filtrar antes de decidir. Un sensor da lecturas raras de vez en
+cuando. Si tu sistema reacciona a cada lectura suelta, se volverá loco. Si reacciona a la media de las
+cinco últimas, se comporta con sensatez.</p><div class="caja caja-act"><span class="et"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="var(--ambar-txt)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6 h13 M8 12 h13 M8 18 h13 M3 6 h.01 M3 12 h.01 M3 18 h.01"/></svg> Actividad 2 · no evaluable</span><p>Programa un sistema que guarde en una lista veinte lecturas de
+un sensor, calcule la media y avise solo si tres lecturas seguidas superan el umbral. Compara su
+comportamiento con el de un sistema que avisa a la primera lectura.</p></div><div class="caja caja-act caja-din"><span class="et"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="var(--ambar-txt)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6 h13 M8 12 h13 M8 18 h13 M3 6 h.01 M3 12 h.01 M3 18 h.01"/></svg> Dinámica 1 · en clase · no evaluable</span><p class="din-tit">Ordénate</p><p>Ocho personas reciben una tarjeta con un número y se colocan en fila en cualquier orden: es una
+<strong>lista</strong>. Las únicas operaciones permitidas son <strong>comparar dos vecinos</strong> y, si están al revés,
+que intercambien sus puestos. Se repiten pasadas de izquierda a derecha hasta que ya no haya intercambios.</p>
+<p>Después, con la lista ordenada, se busca el número 7 de dos maneras: mirando uno a uno desde el principio y empezando
+por la mitad de la fila.</p><p class="din-meta"><strong>Duración:</strong> 20 minutos · <strong>Material:</strong> ocho tarjetas numeradas</p><p class="din-corr"><strong>Cómo se corrige en clase:</strong> El profesor escribe en la pizarra el algoritmo que ha seguido la clase, en pseudocódigo, con su bucle dentro de otro bucle. Se cuentan las comparaciones de cada búsqueda y se discute por qué ordenar antes ayuda.</p></div></div></details>
+<details class="seccion v2" id="t6"><summary><h3 class="sec-tit"><span class="num">3</span>Sensores analógicos y digitales: calibrar y registrar</h3><span class="flecha"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M9 5 l7 7 l-7 7"/></svg></span></summary><div class="cuerpo"><p>Los sensores se dividen en dos familias según lo que entregan a la placa:</p>
+<ul>
+<li><strong>Digitales</strong>: dan solo dos valores, sí o no. Un pulsador, un final de carrera o un
+detector de presencia.</li>
+<li><strong>Analógicos</strong>: dan un valor que varía de forma continua. En Arduino se leen por los
+pines A0 a A5 y llegan como un número entre 0 y 1023. Una LDR, un sensor de temperatura o uno de
+humedad del suelo.</li>
+</ul>
+<h4>Calibrar un umbral</h4>
+<p>Un sensor analógico no dice «está oscuro»: dice «412». Eres tú quien decide a partir de qué número
+se considera oscuro, y esa decisión se toma <strong>midiendo</strong>, no adivinando:</p>
+<ol>
+<li>Muestra el valor del sensor en el <strong>monitor serie</strong>, la ventana del ordenador donde la
+placa escribe lo que le pidas.</li>
+<li>Anota las lecturas en las dos situaciones que quieres distinguir: con luz y a oscuras, suelo seco y
+suelo húmedo.</li>
+<li>Coloca el umbral entre las dos, más o menos a mitad de camino.</li>
+</ol>
+<p>Cuando la lectura ronda el umbral, el sistema puede encenderse y apagarse sin parar. Se evita con
+<strong>dos umbrales</strong>: por ejemplo, encender la luz por debajo de 300 y no apagarla hasta pasar
+de 400. A ese margen se le llama histéresis, y es lo que hace un termostato bien diseñado.</p>
+<h4>Registrar datos</h4>
+<p>El monitor serie sirve también para guardar datos: si la placa escribe cada lectura con su hora,
+separadas por comas, se pueden copiar a una hoja de cálculo y hacer una gráfica. Así se ve cómo cambia
+la luz a lo largo de una mañana o cuánto tarda en secarse una maceta, y se toman decisiones con
+datos.</p><div class="caja caja-act"><span class="et"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="var(--ambar-txt)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6 h13 M8 12 h13 M8 18 h13 M3 6 h.01 M3 12 h.01 M3 18 h.01"/></svg> Actividad 3 · no evaluable</span><p>Con una LDR conectada a A0, muestra su lectura en el monitor serie. Anota diez
+lecturas con la luz del aula y diez tapándola con la mano, y calcula la media de cada grupo. Elige un
+umbral para encender un LED cuando oscurezca y otro para apagarlo, y justifica los dos valores. Prueba
+el sistema acercando la mano poco a poco: ¿parpadea el LED?</p></div></div></details>
+<details class="seccion v2" id="t3"><summary><h3 class="sec-tit"><span class="num">4</span>IA integrada con criterio</h3><span class="flecha"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M9 5 l7 7 l-7 7"/></svg></span></summary><div class="cuerpo"><p>En la UD3 añadiste un módulo de IA a un programa. Ahora toca decidir <em>cuándo</em>
+tiene sentido hacerlo.</p>
+<p>La IA aporta cuando el problema no se puede describir con reglas: reconocer si en una foto hay un
+cangrejo rojo o uno autóctono es dificilísimo de programar con condicionales, y fácil para un
+<a class="termino" href="glosario.html#modelo-entrenado" title="Modelo entrenado: Programa de IA que ha aprendido a partir de muchos ejemplos. Lo que aprende depende por completo de los ejemplos que se le dieron.">modelo entrenado</a>.</p>
+<p>Pero la IA sobra cuando el problema sí tiene reglas claras. Para decidir si hay que regar, un
+<code>si humedad &lt; 60</code> es más fiable, más rápido y más fácil de explicar que cualquier modelo.
+Usar IA donde basta un condicional es una mala decisión técnica, aunque suene más moderno.</p>
+<p>Y no olvides el <a class="termino" href="glosario.html#sesgo-algoritmico" title="Sesgo algorítmico: Error sistemático de un sistema de IA que perjudica a un grupo de personas porque los datos de entrenamiento estaban desequilibrados.">sesgo algorítmico</a>: si tu sistema toma decisiones que afectan a personas, tienes
+que poder explicar en qué se basa. Un sistema que nadie puede explicar es un sistema del que nadie
+puede responder.</p><div class="caja caja-act"><span class="et"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="var(--ambar-txt)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6 h13 M8 12 h13 M8 18 h13 M3 6 h.01 M3 12 h.01 M3 18 h.01"/></svg> Actividad 4 · no evaluable</span><p>Para estos tres problemas, decide si usarías IA o reglas, y
+justifícalo: (a) detectar si una plaza de aparcamiento está libre a partir de una foto; (b) encender
+una farola cuando anochece; (c) clasificar mensajes de un buzón de sugerencias por temas.</p></div><div class="caja caja-act caja-din"><span class="et"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="var(--ambar-txt)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6 h13 M8 12 h13 M8 18 h13 M3 6 h.01 M3 12 h.01 M3 18 h.01"/></svg> Dinámica 2 · en clase · no evaluable</span><p class="din-tit">El chatbot de reglas</p><p>Equipos de tres. Escribid, <strong>solo con condicionales</strong> (si la pregunta contiene tal palabra,
+responde tal cosa), un chatbot que conteste preguntas sobre el instituto: horarios, aulas, actividades.</p>
+<p>Otro equipo hace de usuario e intenta <strong>romperlo</strong> con preguntas imprevistas: sinónimos, faltas de ortografía,
+frases largas, ironía.</p><p class="din-meta"><strong>Duración:</strong> 25 minutos · <strong>Material:</strong> folios; sin dispositivos</p><p class="din-corr"><strong>Cómo se corrige en clase:</strong> Se cuentan las preguntas que el chatbot no supo responder y se agrupan. Cada equipo decide, para cada grupo de fallos, si se arregla añadiendo reglas o si necesitaría un modelo entrenado, y lo defiende en una frase.</p></div></div></details>
+<details class="seccion v2" id="t4"><summary><h3 class="sec-tit"><span class="num">5</span>Sistemas conectados: IoT</h3><span class="flecha"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M9 5 l7 7 l-7 7"/></svg></span></summary><div class="cuerpo"><p>Conectar un sistema de control a internet permite que envíe datos y reciba órdenes a
+distancia. Es lo que se llama <strong>internet de las cosas</strong>.</p>
+<p>La arquitectura típica tiene cuatro capas: los sensores miden, el microcontrolador procesa, la red
+transporta y un servidor almacena y muestra los datos. Cada capa puede fallar por su cuenta, y un buen
+sistema sigue haciendo lo esencial aunque se caiga la conexión.</p>
+<p>Ese es el principio más importante: <strong>si se cae la red, el sistema debe seguir siendo
+seguro</strong>. Un riego que deja la válvula abierta al perder la conexión es un mal diseño, por muy
+bien que funcione el resto del tiempo.</p>
+<h4>Internet de las cosas con las placas del taller</h4>
+<p>Las placas Arduino del taller no tienen wifi, así que para conectarlas se usa un intermediario, una
+<strong>pasarela</strong>. Hay dos formas sencillas:</p>
+<ul>
+<li><strong>Emulada</strong>: la placa envía sus lecturas por el cable USB al ordenador, y es el
+ordenador el que las guarda en una hoja de cálculo o las sube a la red. La placa no sabe que está en
+internet, pero el sistema completo funciona en cuatro capas igual que uno real.</li>
+<li><strong>Con micro:bit</strong>: las placas micro:bit se comunican entre sí por radio. Una se coloca
+con el sensor y otra, conectada al ordenador por USB, recibe los datos y hace de pasarela.</li>
+</ul>
+<h4>Los datos también son de alguien</h4>
+<p>Un sistema conectado recoge datos, y algunos dicen mucho de las personas: un sensor de presencia
+revela cuándo una casa está vacía; uno de consumo eléctrico, a qué hora se levanta la familia. La regla
+es recoger solo lo imprescindible para el objetivo, guardarlo el tiempo justo y decir claramente qué se
+recoge y quién lo verá.</p><figure class="esquema"><div class="esquema-lienzo"><svg viewBox="0 0 800 310" role="img" aria-label="Todo sistema automático se reduce a este esquema, desde un termostato hasta un robot." xmlns="http://www.w3.org/2000/svg">
+<g class="svg-caja">
+<rect x="40" y="90" width="150" height="80" rx="4" fill="var(--verde-suave)" stroke="var(--verde)" stroke-width="2.5"/>
+<rect x="315" y="90" width="170" height="80" rx="4" fill="var(--papel-2)" stroke="var(--tinta)" stroke-width="2.5"/>
+<rect x="596" y="90" width="178" height="80" rx="4" fill="var(--ambar-suave)" stroke="var(--ambar)" stroke-width="2.5"/>
+</g>
+<text x="115" y="124" text-anchor="middle" class="svg-lbl-b">SENSOR</text>
+<text x="115" y="146" text-anchor="middle" class="svg-lbl">mide el entorno</text>
+<text x="400" y="118" text-anchor="middle" class="svg-lbl-b">CONTROLADOR</text>
+<text x="400" y="140" text-anchor="middle" class="svg-lbl">decide según</text>
+<text x="400" y="157" text-anchor="middle" class="svg-lbl">el programa</text>
+<text x="685" y="124" text-anchor="middle" class="svg-lbl-b">ACTUADOR</text>
+<text x="685" y="146" text-anchor="middle" class="svg-lbl">actúa sobre el entorno</text>
+<g stroke="var(--linea)" stroke-width="2.5" marker-end="url(#sc)">
+<line x1="192" y1="130" x2="308" y2="130"/><line x1="487" y1="130" x2="589" y2="130"/>
+</g>
+<text x="250" y="118" text-anchor="middle" class="svg-lbl">señal</text>
+<text x="538" y="118" text-anchor="middle" class="svg-lbl">orden</text>
+<path d="M 685 175 v 55 H 115 v -52" fill="none" stroke="var(--verde)" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#sc2)"/>
+<text x="400" y="252" text-anchor="middle" class="svg-lbl-b" fill="var(--verde-txt)">REALIMENTACIÓN: el sensor vuelve a medir el efecto de la acción</text>
+<text x="400" y="278" text-anchor="middle" class="svg-lbl">Con este camino de vuelta, el sistema es de lazo cerrado y se corrige solo.</text>
+<text x="400" y="298" text-anchor="middle" class="svg-lbl">Sin él, sería de lazo abierto: actuaría a ciegas.</text>
+<text x="400" y="48" text-anchor="middle" class="svg-lbl-b">Ejemplo: aire acondicionado del aula</text>
+<text x="400" y="68" text-anchor="middle" class="svg-lbl">termómetro → placa de control → compresor</text>
+<defs>
+<marker id="sc" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="var(--linea)"/></marker>
+<marker id="sc2" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="var(--verde)"/></marker>
+</defs>
+</svg></div><figcaption>Todo sistema automático se reduce a este esquema, desde un termostato hasta un robot.</figcaption><details class="desc-esq"><summary>Descripción del esquema en texto</summary><p>Tres bloques en fila unidos por flechas. El primero, a la izquierda, es el sensor, que mide el entorno. Una flecha etiquetada «señal» lo une al segundo bloque, el controlador, que decide según el programa. Otra flecha etiquetada «orden» lleva al tercer bloque, el actuador, que actúa sobre el entorno. Desde el actuador sale una flecha discontinua que recorre toda la parte inferior y vuelve hasta el sensor: es la realimentación, el camino de vuelta por el que el sensor mide el efecto de la acción. Con ese camino de vuelta el sistema es de lazo cerrado y se corrige solo; sin él sería de lazo abierto y actuaría a ciegas. El ejemplo que acompaña al esquema es el aire acondicionado del aula: termómetro, placa de control y compresor.</p></details></figure><div class="caja caja-coria"><span class="et"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="var(--verde-txt)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6 l6 -3 l6 3 l6 -3 v15 l-6 3 l-6 -3 l-6 3 z M9 3 v15 M15 6 v15"/></svg> Aquí, en Coria del Río</span><p>En las parcelas de arroz de la marisma, la telemetría permite vigilar el nivel del
+agua sin recorrer kilómetros de caminos. Pero la cobertura móvil allí es irregular, así que el
+controlador de campo tiene que poder funcionar solo durante horas y sincronizar después. Es un ejemplo
+real de por qué el diseño debe soportar la pérdida de red.</p></div><div class="caja caja-seg"><span class="et"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="var(--rojo)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 l8 3 v6 c0 5 -4 8 -8 9 c-4 -1 -8 -4 -8 -9 V6 z"/></svg> Atención</span><p>Un dispositivo conectado es una puerta a tu red. Las tres reglas mínimas: cambiar
+siempre la contraseña que trae de fábrica, no exponerlo directamente a internet si no es
+imprescindible, y mantenerlo actualizado. La mayoría de los ataques a dispositivos domésticos
+aprovechan contraseñas de fábrica que nadie cambió.</p></div><div class="caja caja-act"><span class="et"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="var(--ambar-txt)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6 h13 M8 12 h13 M8 18 h13 M3 6 h.01 M3 12 h.01 M3 18 h.01"/></svg> Actividad 5 · no evaluable</span><p>Dibuja la arquitectura de tu sistema en cuatro capas. Para cada
+una, escribe qué pasaría si fallara y qué debería hacer el sistema en ese caso.</p></div><div class="caja caja-act caja-din"><span class="et"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="var(--ambar-txt)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6 h13 M8 12 h13 M8 18 h13 M3 6 h.01 M3 12 h.01 M3 18 h.01"/></svg> Dinámica 3 · en clase · no evaluable</span><p class="din-tit">La cadena IoT humana</p><p>Se forma una cadena con las cuatro capas del apartado: una persona es el <strong>sensor</strong>, otra el
+<strong>microcontrolador</strong>, otra la <strong>red</strong> y otra el <strong>servidor</strong> (la pizarra). El sensor lee una tarjeta
+con una temperatura y la pasa; el microcontrolador aplica una regla escrita («si pasa de 28 °C, enciende el ventilador») y manda el dato
+por la red, que tiene que <strong>caminar</strong> hasta el servidor.</p>
+<p>En la segunda ronda, la red se cae (la persona se sienta). ¿Qué tiene que seguir haciendo el microcontrolador por su cuenta?</p><p class="din-meta"><strong>Duración:</strong> 20 minutos · <strong>Material:</strong> tarjetas con lecturas de temperatura</p><p class="din-corr"><strong>Cómo se corrige en clase:</strong> Cada equipo propone qué decisiones se toman en local y cuáles en la nube, y se anotan en la pizarra. Se contrasta con el principio del apartado: un buen sistema sigue haciendo lo esencial aunque se caiga la conexión.</p></div></div></details>
+<details class="seccion v2" id="t5"><summary><h3 class="sec-tit"><span class="num">6</span>Depuración sistemática y pruebas</h3><span class="flecha"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M9 5 l7 7 l-7 7"/></svg></span></summary><div class="cuerpo"><p>En un programa grande no basta con probar «a ver si va». Se prueba por casos.</p>
+<p>Hay tres tipos que no debes saltarte: el <strong>caso normal</strong> (lo que pasa el 90 % del
+tiempo), los <strong>casos límite</strong> (el valor justo en el umbral, la lista vacía, el primer y el
+último elemento) y los <strong>casos imposibles</strong> (una temperatura de 300 °C, un sensor
+desconectado). Los errores se esconden casi siempre en los dos últimos.</p>
+<p>Documenta las pruebas en una tabla: entrada, salida esperada, salida obtenida. Cuando algo se rompa
+más adelante, esa tabla te dirá en dos minutos qué dejó de funcionar.</p><div class="caja caja-act"><span class="et"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="var(--ambar-txt)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6 h13 M8 12 h13 M8 18 h13 M3 6 h.01 M3 12 h.01 M3 18 h.01"/></svg> Actividad 6 · no evaluable</span><p>Diseña la tabla de pruebas de tu sistema con al menos diez
+casos, incluyendo tres límite y dos imposibles. Ejecútalos y anota los resultados reales.</p></div><div class="caja caja-act caja-din"><span class="et"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="var(--ambar-txt)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6 h13 M8 12 h13 M8 18 h13 M3 6 h.01 M3 12 h.01 M3 18 h.01"/></svg> Dinámica 4 · en clase · no evaluable</span><p class="din-tit">Banco de pruebas destructivo</p><p>Los equipos <strong>intercambian el programa</strong> de su proyecto en papel. El equipo que lo recibe tiene ocho
+minutos para romperlo con entradas de los tres tipos del apartado: normales, límite e imposibles (una lista vacía, un sensor desconectado,
+300 °C).</p>
+<p>Anotad en una tabla: <em>qué entrada</em>, <em>qué ocurre</em> y <em>si debería ocurrir</em>.</p><p class="din-meta"><strong>Duración:</strong> 20 minutos · <strong>Material:</strong> el pseudocódigo en papel del proyecto de cada equipo</p><p class="din-corr"><strong>Cómo se corrige en clase:</strong> Cada equipo recupera su programa y lee los fallos que le han encontrado. En la pizarra se cuentan los fallos de cada tipo de caso y se comprueba si, como dice el apartado, casi todos estaban en los límite y en los imposibles.</p></div></div></details>
+<div class="bloque-titulo" id="leer-razonar"><h2>Leer y razonar</h2><span class="et">plan de lectura y razonamiento matemático · sin nota · fuera de las sesiones de la unidad</span></div>
+<section class="plan plan-lee" id="lectura" data-tarea="lectura">
+<span class="et"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="var(--tinta)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4 h7 a2 2 0 0 1 2 2 v14 a2 2 0 0 0 -2 -2 H4 z M20 4 h-7 a2 2 0 0 0 -2 2 v14 a2 2 0 0 1 2 -2 h7 z"/></svg> Plan de lectura · lectura planificada · sin nota</span>
+<h3>El huerto que avisa por el móvil</h3>
+<p class="plan-meta">Texto mixto: artículo explicativo (continuo) y registro de datos de un sensor (discontinuo) · se apoya en el <a href="#t4">apartado 5 · Sistemas conectados: IoT</a></p>
+<p class="plan-meta"><strong>Cómo se trabaja:</strong> individual, en pareja o en grupo, como indique el profesorado.</p>
+<p class="plan-para"><strong>Para qué:</strong> Seguir la cadena de un sistema conectado de principio a fin y pensar qué pasa cuando falla un eslabón.</p>
+<div class="plan-paso"><span class="mom">1 · Antes</span><p><strong>Antes de leer.</strong> Piensa en un aparato que se controle con el móvil. ¿Qué crees que pasa si se va
+internet: sigue funcionando o se para? Apunta tu respuesta.</p></div>
+<div class="plan-texto"><h4>El huerto que avisa por el móvil</h4>
+<p>Un instituto monta un sistema para regar su huerto (caso inventado). Un <strong>sensor de humedad</strong> clavado en la
+tierra mide cada hora. La placa lee el valor y lo envía por wifi a un servicio en la nube, que guarda los datos y los
+muestra en una aplicación. Si la humedad baja del 30 %, la placa abre una válvula de riego durante diez minutos y la
+aplicación manda un aviso.</p>
+<p>Así se ve la cadena completa: sensor, placa, red, nube, aplicación y actuador. Cada eslabón puede fallar. El más
+delicado es la conexión: si el sistema espera una orden de la nube para regar y se va internet, el huerto se queda sin
+agua. Por eso un buen diseño decide <strong>en la propia placa</strong> lo urgente, y usa la nube para guardar datos y avisar.</p>
+<div class="ficha-amb" role="group" aria-label="Registro de humedad del huerto">
+<p class="fa-tit">Registro de humedad del suelo <span>(datos de ejemplo)</span></p>
+<table><caption class="solo-lector">Registro de humedad por horas</caption>
+<thead><tr><th>Hora</th><th>Humedad</th><th>Estado de la válvula</th><th>Conexión</th></tr></thead><tbody>
+<tr><td>10:00</td><td>41 %</td><td>Cerrada</td><td>Sí</td></tr>
+<tr><td>11:00</td><td>36 %</td><td>Cerrada</td><td>Sí</td></tr>
+<tr><td>12:00</td><td>31 %</td><td>Cerrada</td><td>No</td></tr>
+<tr><td>13:00</td><td>28 %</td><td>Abierta</td><td>No</td></tr>
+<tr><td>14:00</td><td>45 %</td><td>Cerrada</td><td>Sí</td></tr>
+</tbody></table>
+</div></div>
+<div class="plan-paso"><span class="mom">2 · Durante</span><p><strong>Mientras lees.</strong> Lee el artículo en voz alta. Si trabajáis en pareja o en grupo, un párrafo
+cada uno por turnos; si lo haces solo, primero en silencio y después un párrafo en voz alta.</p>
+<p>Después, dibuja en el cuaderno la cadena del sistema con seis cajas y flechas, y marca en la tabla las horas sin conexión.</p></div>
+<div class="plan-paso"><span class="mom">3 · Después</span><p><strong>Responde en el cuaderno (no hace falta copiar la pregunta).</strong></p>
+<ol class="plan-preg"><li><span class="tp">Literal</span> ¿Cada cuánto mide el sensor y con qué humedad se abre la válvula?</li><li><span class="tp">Literal</span> ¿Cuáles son los seis eslabones de la cadena?</li><li><span class="tp">Inferencial</span> A las 13:00 no había conexión y aun así se abrió la válvula. ¿Qué te dice eso de dónde se toma la decisión de regar?</li><li><span class="tp">Inferencial</span> ¿Qué dato de la tabla te confirma que el riego funcionó?</li><li><span class="tp">Crítica</span> El servicio en la nube guarda los datos del huerto. ¿Qué preguntarías antes de usar un servicio así para datos de tu casa?</li></ol><p><strong>Después de leer: escribe y dilo.</strong> Escribe en tres líneas qué debe seguir haciendo tu
+sistema automático si se va internet y qué puede esperar a que vuelva. Se leen algunos en voz alta.</p></div>
+<p class="plan-con">Es la prueba sin conexión que se comprueba en el sistema automático conectado a internet (criterio 5.3).</p>
+</section>
+<section class="plan plan-num" id="razonamiento" data-tarea="razonamiento">
+<span class="et"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="var(--tinta)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3 h12 v18 H6 z M9 6 h6 v3 H9 z M9 13 h.01 M12 13 h.01 M15 13 h.01 M9 17 h.01 M12 17 h.01 M15 17 h.01"/></svg> Razonamiento matemático · reto · sin nota</span>
+<h3>¿Qué lectura enciende el ventilador?</h3>
+<p class="plan-meta">Problema de modelización: construir una recta con dos medidas y usarla para predecir y para decidir · se apoya en el <a href="#t6">apartado 3 · Sensores analógicos y digitales: calibrar y registrar</a></p>
+<p class="plan-meta"><strong>Cómo se trabaja:</strong> individual, en pareja o en grupo, como indique el profesorado.</p>
+<p class="plan-para"><strong>Matemáticas que usas:</strong> función lineal, pendiente, interpolación entre dos puntos, despejar y redondeo.</p>
+<div class="plan-texto"><p>Un sensor de temperatura analógico da un número entre 0 y 1023 en la placa. Para calibrarlo, el equipo
+ha hecho dos medidas con un termómetro de referencia (datos de ejemplo):</p>
+<ul>
+<li>A <strong>10 °C</strong>, la placa lee <strong>205</strong>.</li>
+<li>A <strong>35 °C</strong>, la placa lee <strong>410</strong>.</li>
+</ul>
+<p>Se sabe que el sensor responde de forma lineal en ese intervalo. El sensor cuesta 1,80 €. El sistema debe encender un
+ventilador cuando la temperatura pase de <strong>28 °C</strong>.</p></div>
+<p><strong>Resuélvelo por fases</strong> (las mismas en todos los retos del curso):</p>
+<ol class="plan-preg"><li><span class="tp">Planteamiento</span> ¿Qué dos cosas hay que averiguar? Escríbelas en una línea.</li><li><span class="tp">Interpretación</span> Haz una lista de los datos. Hay uno que no hace falta: ¿cuál? Escribe las dos medidas como puntos (lectura, temperatura).</li><li><span class="tp">Análisis</span> Antes de calcular, <strong>estima</strong>: si la placa lee 300, ¿la temperatura estará más cerca de 10 °C o de 35 °C? Después calcula cuántos grados sube la temperatura por cada unidad de lectura.</li><li><span class="tp">Obtención de soluciones</span> Calcula la temperatura cuando la placa lee 300. Después calcula qué lectura corresponde a 28 °C y redondéala a un número entero.</li><li><span class="tp">Resolución</span> Comprueba sustituyendo en tu recta: ¿con la lectura de 410 sale 35 °C? ¿Tiene sentido que la lectura de 28 °C esté entre 205 y 410?</li><li><span class="tp">Reflexión</span> Escribe la condición del programa que enciende el ventilador. Para terminar: ¿por qué no basta con una sola medida para calibrar? ¿Por qué conviene que las dos medidas estén bastante separadas?</li></ol>
+<p class="plan-con">Calibrar el sensor y fijar el umbral hacen que el sistema automático actúe cuando debe (criterio 5.3).</p>
+</section>
+<div class="bloque-titulo"><h2>Tarea de síntesis</h2><span class="et">lo que puntúa · se hace en clase</span></div>
+<article class="ejercicio v2 sintesis" id="sint" style="border-top-width:8px">
+<h3>Tarea de síntesis de la unidad <a class="chip" href="3eso-curriculo.html#c5-1" title="Describir, interpretar y diseñar soluciones a problemas informáticos a través de algoritmos y diagramas de flujo, aplicando los elementos y técnicas de programación de manera creativa.">Criterio 5.1</a> <a class="chip" href="3eso-curriculo.html#c5-2" title="Programar aplicaciones sencillas para distintos dispositivos como por ejemplo ordenadores, dispositivos y móviles, empleando los elementos de programación de manera apropiada y aplicando herramientas de edición, así como módulos de inteligencia artificial que añadan funcionalidades a la solución.">Criterio 5.2</a> <a class="chip" href="3eso-curriculo.html#c5-3" title="Automatizar procesos, máquinas y objetos de manera autónoma, con conexión a internet, mediante el análisis, construcción y programación de robots y sistemas de control.">Criterio 5.3</a></h3>
+<p><strong>Se hace en clase</strong> · en papel · sin dispositivos · en una sola sesión · de forma individual</p>
+<p><strong>Se evalúa:</strong></p>
+<p class="criterio-txt"><strong>Criterio 5.1.</strong> Describir, interpretar y diseñar soluciones a problemas informáticos a través de algoritmos y diagramas de flujo, aplicando los elementos y técnicas de programación de manera creativa.</p><p class="criterio-txt"><strong>Criterio 5.2.</strong> Programar aplicaciones sencillas para distintos dispositivos como por ejemplo ordenadores, dispositivos y móviles, empleando los elementos de programación de manera apropiada y aplicando herramientas de edición, así como módulos de inteligencia artificial que añadan funcionalidades a la solución.</p><p class="criterio-txt"><strong>Criterio 5.3.</strong> Automatizar procesos, máquinas y objetos de manera autónoma, con conexión a internet, mediante el análisis, construcción y programación de robots y sistemas de control.</p>
+ y, donde se indica, una parte se comprueba en clase
+<div class="caja caja-vida"><span class="et">Cómo funciona</span>
+<p>Es un único caso, con datos propios para cada persona, que usa a la vez los criterios de la unidad.
+El enunciado se reparte ese día en papel: no está en esta web. Para prepararte, repasa la teoría de
+los nodos enlazados y haz las prácticas de la unidad: no se entregan para nota, pero entrenan lo mismo<p class="aviso"><strong>Ten en cuenta:</strong> Los criterios 5.2 y 5.3 se evalúan en papel en su parte de análisis, diseño, lectura y depuración de programas. Que el programa y el montaje funcionen de verdad se comprueba en clase, durante las prácticas.</p><div class="caja caja-act"><span class="et">Se comprueba en clase, durante las prácticas</span><p>Estas comprobaciones se anotan en tu hoja de la tarea de síntesis (casillas grises) y cuentan en la nota del criterio. Se hacen en el aula, mientras trabajas:</p><ul><li><strong>Criterio 5.2.</strong> Tu programa funciona delante del profesor y explicas, sin leer, qué hace un subprograma o un bloque elegido al azar.</li><li><strong>Criterio 5.3.</strong> El montaje funciona en lazo cerrado delante del profesor y muestras qué hace cuando se corta la conexión.</li></ul></div><div class="caja caja-vida"><span class="et">Autoevaluación · antes y después</span><p><strong>Antes:</strong> en la sesión anterior a la tarea, lee la rúbrica y marca en tu cuaderno el nivel en el que crees que estás en cada criterio (verde, ámbar o rojo) y qué vas a repasar.</p><p><strong>Después:</strong> cuando te devuelva la hoja, compara tu previsión con el resultado y escribe una cosa que harás distinto en la próxima unidad. No lleva nota: sirve para que aprendas a valorar tu propio trabajo.</p></div>.</p></div>
+<details class="entrega-alt"><summary>¿Necesitas hacerla de otra forma?</summary>
+<div class="cuerpo-alt"><p>Lo que se evalúa es el criterio, no el formato. Puedes elegir cualquiera
+de estas opciones sin pedir permiso; solo avísame antes del día de la tarea:</p><ul><li>No necesitas <strong>ni internet ni ordenador</strong>: toda la tarea se hace con papel y lápiz.</li><li>Puedes pedir el enunciado en <strong>letra ampliada</strong> o que te lo lea en voz alta.</li><li>Si escribir te supone una barrera, puedes <strong>responder de palabra</strong> las partes que lo permitan, mientras yo lo apunto.</li><li>Donde el criterio lo permite, vale <strong>dibujar o esquematizar</strong> (tablas, flechas, diagramas) en lugar de redactar.</li><li>Si necesitas <strong>más tiempo</strong> o hacerla en otro momento, avísame antes del día de la tarea.</li></ul>
+<p>Si ninguna te sirve, propón tú otra: si demuestra lo mismo, vale.</p></div></details>
+<details class="rub"><summary>Ver la rúbrica con la que se corrige</summary><div class="tabla-env"><table><thead><tr><th>Indicador</th><th>En inicio (1–4)</th><th>Adecuado (5–6)</th><th>Notable (7–8)</th><th>Excelente (9–10)</th></tr></thead><tbody><tr><th>5.1 · Diseñar algoritmos y diagramas de flujo</th><td>El algoritmo no resuelve el problema o el diagrama no sigue su lógica.</td><td>Diseña un algoritmo correcto, pero sin descomponerlo ni tratar los datos.</td><td>Diagrama y pseudocódigo correctos, con subprograma, y simula el algoritmo a mano.</td><td>Además usa una lista de datos y prevé qué ocurre ante un fallo del sensor.</td></tr><tr><th>5.2 · Programar una aplicación, con módulos de IA si procede (en papel: lectura, depuración y pruebas; en clase: el programa funcionando)</th><td>No sabe seguir el programa ni localizar sus errores.</td><td>Sigue el programa, pero corrige solo parte de los errores o propone pocas pruebas.</td><td>Sigue el programa, corrige sus errores y diseña pruebas con un caso límite y uno imposible.</td><td>Además justifica el uso de IA frente a reglas y señala una limitación o sesgo que se puede comprobar.</td></tr><tr><th>5.3 · Automatizar un sistema con sensores y actuadores (en papel: análisis y diseño del control; en clase: el montaje funcionando)</th><td>No distingue las partes de un sistema de control ni su realimentación.</td><td>Identifica las partes, pero interpreta mal los datos o no prevé fallos de conexión.</td><td>Etiqueta el lazo cerrado, interpreta el registro de datos y prevé un comportamiento seguro sin conexión.</td><td>Además detecta fallos de seguridad del dispositivo conectado y explica la diferencia con un sistema sin sensor.</td></tr></tbody></table></div></details>
+<label class="marcar"><input type="checkbox" data-tarea="sint"> Marcar como hecho en clase</label>
+</article>
+<div class="bloque-titulo"><h2>Prácticas de la unidad</h2><span class="et">sin nota · con su criterio e indicadores</span></div>
+<article class="ejercicio v2 practica" id="e1" style="border-top-color:var(--tinta-3)">
+<h3>Diseño algorítmico de un sistema complejo <a class="chip" href="3eso-curriculo.html#c5-1" title="Describir, interpretar y diseñar soluciones a problemas informáticos a través de algoritmos y diagramas de flujo, aplicando los elementos y técnicas de programación de manera creativa.">Criterio 5.1</a></h3>
+<p class="criterio-txt"><strong>Trabaja el criterio:</strong> Describir, interpretar y diseñar soluciones a problemas informáticos a través de algoritmos y diagramas de flujo, aplicando los elementos y técnicas de programación de manera creativa.</p>
+<p class="aviso"><strong>Práctica sin nota.</strong> Te prepara para la tarea de síntesis que se hace en clase y es la que puntúa.</p>
+<p>Diseña el algoritmo completo de un sistema automático con al menos tres modos de
+funcionamiento distintos (por ejemplo: automático, manual y de emergencia).</p>
+<p>Entrega el diagrama de flujo general, el diagrama de cada subprograma, el pseudocódigo con las
+estructuras de datos que vas a usar, y el análisis de qué ocurre ante cada tipo de fallo previsible.</p><details class="ayuda op"><summary>No sé qué elegir: dame ideas</summary><div class="cuerpo"><p>Puedes proponer la tuya, que casi siempre sale mejor. Si no se te ocurre ninguna, cualquiera de estas sirve:</p><ul><li>Control de temperatura y humedad de un aula.</li><li>Invernadero pequeño con riego y ventilación.</li><li>Sistema de aparcamiento con plazas libres contadas.</li><li>Control de nivel de un depósito de agua.</li><li>Alumbrado que se adapta a la luz y a la presencia.</li></ul></div></details><details class="ayuda ej"><summary>Ver un ejemplo ya resuelto</summary><div class="cuerpo"><p class="aviso-ej">Es <strong>otro</strong> problema distinto, resuelto al nivel que se espera. No lo copies: úsalo para ver qué se pide.</p><p><strong>Sistema:</strong> control de temperatura y humedad del aula de informática.</p>
+<p><strong>Los tres modos</strong> y cómo se pasa de uno a otro:</p>
+<ul>
+<li><strong>Automático:</strong> decide con las lecturas. Es el modo por defecto al arrancar.</li>
+<li><strong>Manual:</strong> alguien pulsa el botón y fija el ventilador a mano durante 30 min; luego
+vuelve solo a automático.</li>
+<li><strong>Emergencia:</strong> si la temperatura pasa de 35 °C o un sensor falla, apaga todo,
+enciende el LED rojo y solo sale de ahí reiniciando. <em>No se sale de emergencia solo: si el sistema
+no sabe qué está midiendo, no debe decidir.</em></li>
+</ul>
+<p><strong>Estructuras de datos:</strong> <code>lecturas</code> (lista de las 20 últimas medidas, para
+decidir con la media y no con un pico suelto) · <code>modo</code> (texto) ·
+<code>fallos_seguidos</code> (contador).</p>
+<p><strong>Análisis de fallos previsibles:</strong></p>
+<table><thead><tr><th>Fallo</th><th>Cómo se detecta</th><th>Qué hace el sistema</th></tr></thead><tbody>
+<tr><td>Sensor desconectado</td><td>Devuelve un valor imposible (−99)</td><td>Pasa a emergencia</td></tr>
+<tr><td>Sensor «pegado»</td><td>20 lecturas idénticas al decimal</td><td>Pasa a emergencia</td></tr>
+<tr><td>Ventilador agarrotado</td><td>Sube la temperatura pese a estar encendido 10 min</td><td>Avisa y sigue</td></tr>
+<tr><td>Corte de corriente</td><td>Al volver, arranca de cero</td><td>Modo automático, salidas apagadas</td></tr>
+</tbody></table>
+<p>Se entregan: el diagrama general, un diagrama por subprograma (<code>leer()</code>,
+<code>decidir()</code>, <code>registrar()</code>) y el pseudocódigo.</p></div></details>
+<p class="entrega"><strong>Producto:</strong> Documento de diseño algorítmico, por parejas.</p>
+<details class="entrega-alt"><summary>¿Te viene mejor entregarlo de otra forma?</summary>
+<div class="cuerpo-alt"><p>Lo que se evalúa es el criterio, no el formato. Puedes elegir cualquiera
+de estas opciones sin pedir permiso; solo avísame antes de entregar:</p><ul><li>Grabar un <strong>vídeo o un audio</strong> explicando lo mismo que pedía la entrega escrita.</li><li><strong>Explicármelo en persona</strong>, en lugar de entregarlo por escrito.</li><li>Presentarlo como <strong>esquema, póster o mapa conceptual</strong>, si recoge toda la información.</li><li>Entregarlo <strong>a mano o en digital</strong>, como prefieras.</li></ul>
+<p>Si ninguna te sirve, propón tú otra: si demuestra lo mismo, vale.</p></div></details>
+<details class="rub"><summary>Ver los indicadores de calidad (orientativos: no puntúan)</summary><div class="tabla-env"><table><thead><tr><th>Indicador</th><th>En inicio (1–4)</th><th>Adecuado (5–6)</th><th>Notable (7–8)</th><th>Excelente (9–10)</th></tr></thead><tbody><tr><th>Descomposición del problema</th><td>Un único bloque monolítico.</td><td>Descompone parcialmente.</td><td>Descompone en subprogramas con función clara.</td><td>Descomposición limpia, con subprogramas reutilizables.</td></tr><tr><th>Corrección de la lógica</th><td>La lógica tiene fallos que impiden el funcionamiento.</td><td>Funciona solo en el caso normal.</td><td>Lógica correcta en los modos previstos.</td><td>Correcta, incluidos los casos límite y las transiciones entre modos.</td></tr><tr><th>Estructuras de datos</th><td>No las considera.</td><td>Las usa sin justificar.</td><td>Elige estructuras adecuadas y las justifica.</td><td>Elige, justifica y prevé el filtrado o tratamiento de los datos.</td></tr><tr><th>Tratamiento de fallos</th><td>No lo contempla.</td><td>Lo contempla superficialmente.</td><td>Prevé los fallos principales y la respuesta del sistema.</td><td>Prevé fallos y garantiza un estado seguro ante cada uno.</td></tr></tbody></table></div></details>
+<label class="marcar"><input type="checkbox" data-tarea="e1"> Marcar como hecho</label>
+</article>
+<article class="ejercicio v2 practica" id="e2" style="border-top-color:var(--tinta-3)">
+<h3>Aplicación completa con módulo de IA justificado <a class="chip" href="3eso-curriculo.html#c5-2" title="Programar aplicaciones sencillas para distintos dispositivos como por ejemplo ordenadores, dispositivos y móviles, empleando los elementos de programación de manera apropiada y aplicando herramientas de edición, así como módulos de inteligencia artificial que añadan funcionalidades a la solución.">Criterio 5.2</a></h3>
+<p class="criterio-txt"><strong>Trabaja el criterio:</strong> Programar aplicaciones sencillas para distintos dispositivos como por ejemplo ordenadores, dispositivos y móviles, empleando los elementos de programación de manera apropiada y aplicando herramientas de edición, así como módulos de inteligencia artificial que añadan funcionalidades a la solución.</p>
+<p class="aviso"><strong>Práctica de clase.</strong> No se entrega para nota: te prepara para la tarea de síntesis. <strong>Una parte se comprueba en clase y cuenta en esa tarea:</strong> Tu programa funciona delante del profesor y explicas, sin leer, qué hace un subprograma o un bloque elegido al azar.</p>
+<p>Programa la aplicación que controla o complementa tu sistema. Debe usar al menos
+dos subprogramas propios, una lista, y un módulo de IA cuya inclusión esté <strong>justificada</strong>
+frente a la alternativa de resolverlo con reglas.</p>
+<p>Entrega el código comentado, la tabla de pruebas con seis casos (uno límite y uno imposible, al menos) y un apartado explicando las
+limitaciones y el posible sesgo del módulo de IA empleado.</p><details class="ayuda ej"><summary>Ver un ejemplo ya resuelto</summary><div class="cuerpo"><p class="aviso-ej">Es <strong>otro</strong> problema distinto, resuelto al nivel que se espera. No lo copies: úsalo para ver qué se pide.</p><p><strong>Justificación de la IA</strong>, que es lo que de verdad se evalúa aquí:</p>
+<p>«Para decidir si encender el ventilador <strong>no usamos IA</strong>: una regla
+(<code>si temperatura &gt; 26</code>) lo resuelve mejor, es más rápida y se puede explicar. Usamos IA
+solo para clasificar por imagen si el aula está vacía, ocupada a medias o llena, porque eso no se
+puede escribir como regla: no hay un número que separe “a medias” de “llena”.»</p>
+<p><strong>Dos subprogramas propios y una lista:</strong></p>
+<pre><code>FUNCIÓN media(lista)
+    suma ← 0
+    PARA cada v DE lista: suma ← suma + v
+    DEVOLVER suma / longitud(lista)
+
+FUNCIÓN decidir(temp, ocupacion)
+    SI temp &gt; 26 Y ocupacion ≠ "vacia" ENTONCES DEVOLVER "ventilar"
+    SI temp &gt; 30 ENTONCES DEVOLVER "ventilar"
+    DEVOLVER "parar"</code></pre>
+<p><strong>De la tabla de seis casos</strong> (dos límite y uno imposible):</p>
+<table><thead><tr><th>#</th><th>Entrada</th><th>Esperado</th><th>Obtenido</th></tr></thead><tbody>
+<tr><td>4</td><td>26,0 °C exactos, llena</td><td>Parar (el límite es &gt;26)</td><td>Parar ✓</td></tr>
+<tr><td>7</td><td>31 °C, vacía</td><td>Ventilar (manda la segunda regla)</td><td>Ventilar ✓</td></tr>
+<tr><td>9</td><td>−99 °C (imposible)</td><td>Emergencia</td><td>Emergencia ✓</td></tr>
+</tbody></table>
+<p><strong>Limitaciones y sesgo del módulo:</strong> lo entrenamos con 80 fotos tomadas todas por la
+mañana. Con la luz de la tarde acierta mucho menos, y con la persiana bajada falla casi siempre.
+<em>El modelo no sabe contar personas: reconoce el aspecto general del aula con la luz con la que lo
+entrenamos.</em></p></div></details>
+<p class="entrega"><strong>Producto:</strong> Proyecto ejecutable + tabla de pruebas + memoria, por parejas. Se programa en las sesiones de clase.</p>
+<details class="entrega-alt"><summary>¿Te viene mejor entregarlo de otra forma?</summary>
+<div class="cuerpo-alt"><p>Lo que se evalúa es el criterio, no el formato. Puedes elegir cualquiera
+de estas opciones sin pedir permiso; solo avísame antes de entregar:</p><ul><li>Grabar un <strong>vídeo o un audio</strong> explicando lo mismo que pedía la entrega escrita.</li><li><strong>Explicármelo en persona</strong>, en lugar de entregarlo por escrito.</li><li>Presentarlo como <strong>esquema, póster o mapa conceptual</strong>, si recoge toda la información.</li><li>Entregarlo <strong>a mano o en digital</strong>, como prefieras.</li></ul>
+<p>Si ninguna te sirve, propón tú otra: si demuestra lo mismo, vale.</p></div></details>
+<details class="rub"><summary>Ver los indicadores de calidad (orientativos: no puntúan)</summary><div class="tabla-env"><table><thead><tr><th>Indicador</th><th>En inicio (1–4)</th><th>Adecuado (5–6)</th><th>Notable (7–8)</th><th>Excelente (9–10)</th></tr></thead><tbody><tr><th>Estructura del código</th><td>Código sin estructurar y sin comentar.</td><td>Estructura básica, comentarios escasos.</td><td>Bien estructurado en subprogramas y comentado.</td><td>Estructura clara, nombres significativos y comentarios que explican el porqué, no el qué.</td></tr><tr><th>Justificación del uso de IA</th><td>No la justifica o la usa donde bastaban reglas.</td><td>Justificación débil.</td><td>Justifica correctamente por qué la IA aporta aquí.</td><td>Justifica y compara con una implementación alternativa por reglas.</td></tr><tr><th>Pruebas</th><td>Sin tabla de pruebas.</td><td>Tabla incompleta o solo con casos normales.</td><td>Tabla completa con casos límite e imposibles.</td><td>Tabla completa y algún error detectado y corregido gracias a ella.</td></tr><tr><th>Análisis crítico</th><td>No analiza limitaciones.</td><td>Menciona limitaciones genéricas.</td><td>Analiza limitaciones y sesgo de su módulo.</td><td>Analiza y propone cómo reducir ese sesgo con datos mejores.</td></tr></tbody></table></div></details>
+<label class="marcar"><input type="checkbox" data-tarea="e2"> Marcar como hecho</label>
+</article>
+<article class="ejercicio v2 practica" id="e3" style="border-top-color:var(--tinta-3)">
+<h3>Sistema automático conectado a internet <a class="chip" href="3eso-curriculo.html#c5-3" title="Automatizar procesos, máquinas y objetos de manera autónoma, con conexión a internet, mediante el análisis, construcción y programación de robots y sistemas de control.">Criterio 5.3</a></h3>
+<p class="criterio-txt"><strong>Trabaja el criterio:</strong> Automatizar procesos, máquinas y objetos de manera autónoma, con conexión a internet, mediante el análisis, construcción y programación de robots y sistemas de control.</p>
+<p class="aviso"><strong>Práctica de clase.</strong> No se entrega para nota: te prepara para la tarea de síntesis. <strong>Una parte se comprueba en clase y cuenta en esa tarea:</strong> El montaje funciona en lazo cerrado delante del profesor y muestras qué hace cuando se corta la conexión.</p>
+<p>Construye y programa un sistema de control conectado. Requisitos: al menos dos
+sensores y un actuador, funcionamiento en lazo cerrado, envío de datos a un servicio en línea o panel
+propio (a través de la pasarela del apartado 5 si la placa no tiene wifi), y comportamiento seguro
+ante la pérdida de conexión.</p>
+<p>Entrega el montaje, el programa, el registro de datos de una sesión de clase (al menos 20 minutos
+seguidos), la tabla de pruebas y la evaluación de seguridad del dispositivo conectado.</p><details class="ayuda ej"><summary>Ver un ejemplo ya resuelto</summary><div class="cuerpo"><p class="aviso-ej">Es <strong>otro</strong> problema distinto, resuelto al nivel que se espera. No lo copies: úsalo para ver qué se pide.</p><p><strong>Montaje:</strong> dos sensores (temperatura y humedad) + un actuador
+(ventilador por relé) + placa Arduino conectada por USB al ordenador del aula, que hace de pasarela.</p>
+<p><strong>Lazo cerrado:</strong> ventila → vuelve a medir → decide otra vez. No es un temporizador a
+ciegas.</p>
+<p><strong>Envío de datos:</strong> la placa escribe una lectura por minuto en el monitor serie y el
+ordenador las pasa a una hoja de cálculo compartida con el grupo. <strong>Registro entregado:</strong>
+25 minutos seguidos, 25 filas, con la subida de 24,1 °C a 26,9 °C durante la clase y la bajada tras
+activarse el ventilador.</p>
+<p><strong>Comportamiento ante pérdida de conexión</strong> (requisito que más se suspende): el sistema
+<strong>sigue funcionando sin internet</strong>, porque la decisión se toma en la placa y no en el
+servidor. Guarda las lecturas en memoria y las envía cuando vuelve la conexión. Lo probamos
+desconectando el cable USB 5 minutos (con la placa alimentada por pilas): el ventilador siguió regulando
+y, al reconectar, se enviaron las 5 lecturas pendientes.</p>
+<p><strong>Evaluación de seguridad del dispositivo:</strong> la hoja compartida solo la ve el grupo,
+con su cuenta del centro · el ordenador pasarela tiene las actualizaciones al día · el panel no publica
+ningún dato personal, solo temperatura y humedad de una sala.</p></div></details>
+<p class="entrega"><strong>Producto:</strong> Montaje + programa + registro de datos, por equipos. Se monta y se prueba en el aula.</p>
+<details class="entrega-alt"><summary>¿Te viene mejor entregarlo de otra forma?</summary>
+<div class="cuerpo-alt"><p>Lo que se evalúa es el criterio, no el formato. Puedes elegir cualquiera
+de estas opciones sin pedir permiso; solo avísame antes de entregar:</p><ul><li>Grabar un <strong>vídeo o un audio</strong> explicando lo mismo que pedía la entrega escrita.</li><li><strong>Explicármelo en persona</strong>, en lugar de entregarlo por escrito.</li><li>Presentarlo como <strong>esquema, póster o mapa conceptual</strong>, si recoge toda la información.</li><li>Entregarlo <strong>a mano o en digital</strong>, como prefieras.</li></ul>
+<p>Si ninguna te sirve, propón tú otra: si demuestra lo mismo, vale.</p></div></details>
+<details class="rub"><summary>Ver los indicadores de calidad (orientativos: no puntúan)</summary><div class="tabla-env"><table><thead><tr><th>Indicador</th><th>En inicio (1–4)</th><th>Adecuado (5–6)</th><th>Notable (7–8)</th><th>Excelente (9–10)</th></tr></thead><tbody><tr><th>Sistema de control</th><td>No funciona en lazo cerrado.</td><td>Lazo cerrado con respuesta inestable.</td><td>Lazo cerrado estable con dos sensores.</td><td>Estable, con filtrado de lecturas y respuesta bien ajustada.</td></tr><tr><th>Conectividad</th><td>No consigue enviar datos.</td><td>Envía datos de forma intermitente.</td><td>Envía y registra datos de forma fiable.</td><td>Envío fiable y panel de visualización útil y bien diseñado.</td></tr><tr><th>Comportamiento ante fallos</th><td>El sistema queda en estado inseguro.</td><td>Responde al fallo de forma parcial.</td><td>Mantiene un estado seguro sin conexión.</td><td>Estado seguro, aviso del fallo y sincronización posterior de los datos.</td></tr><tr><th>Seguridad del dispositivo</th><td>No la considera.</td><td>Aplica alguna medida básica.</td><td>Contraseña propia, actualizaciones y exposición mínima.</td><td>Además documenta los riesgos residuales del dispositivo conectado.</td></tr></tbody></table></div></details>
+<label class="marcar"><input type="checkbox" data-tarea="e3"> Marcar como hecho</label>
+</article>
+<section class="resumen"><h2>Lo esencial de esta unidad</h2><ul><li>Subprogramas y funciones: trocear para poder entender, probar y arreglar.</li><li>Listas y filtrado de lecturas: decidir con la tendencia, no con el dato suelto.</li><li>Cuándo la IA aporta y cuándo un simple condicional es la mejor solución.</li><li>Arquitectura IoT en cuatro capas y diseño seguro ante la caída de la red.</li><li>Pruebas por casos: normal, límite e imposible; la tabla de pruebas como documentación.</li></ul></section>
+<nav class="nav-ud"><a href="3eso-ud07.html"><small>← Unidad anterior</small>UD7. Fabricación y difusión avanzada</a><a href="3eso-ud09.html" style="text-align:right"><small>Unidad siguiente →</small>UD9. Proyecto de digitalización segura</a></nav>
+</main>
+<footer>
+  <div class="pie-int">
+    <span>Tecnología y Digitalización · 3.º ESO · Coria del Río (Sevilla)</span>
+    <span><a href="index.html">Inicio</a> · <a href="glosario.html">Glosario</a></span>
+  </div>
+  <div class="pie-lic">
+<p><strong>Tecnología y Digitalización · 3.º ESO</strong>, de Emilio Rubio, está bajo licencia
+<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" rel="license">CC BY-NC-SA 4.0</a>. Puedes copiarlo, distribuirlo y adaptarlo
+<strong>sin fines comerciales</strong>, siempre que cites la autoría y compartas el resultado con
+esta misma licencia.</p>
+<p class="lic-nota">Quedan fuera de esta licencia los textos literales del currículo oficial, que
+proceden de la normativa de la Junta de Andalucía, y cualquier material de terceros que aparezca
+citado con su propia licencia.</p>
+</div>
+</footer>
+<script src="script.js"></script>
+<script src="vivo.js"></script>
+</body>
+</html>
